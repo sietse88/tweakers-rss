@@ -65,28 +65,6 @@
   "pubDate": "Fri, 20 Nov 2026 10:00:00 +0100",
   "title": "Best Buy Guide - Beste oledtelevisies"
  },
- "https://tweakers.net/nieuws/253932": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / IT Pro / Onderwijs en werkgelegenheid",
-  "comments": "https://tweakers.net/nieuws/253932/meerderheid-van-nederlandse-kamer-wil-verbod-op-ai-in-het-basisonderwijs.html#reacties",
-  "description": "Een meerderheid van de Nederlandse Tweede Kamer wil dat scholieren in het basisonderwijs geen generatieve AI mogen gebruiken. Onder andere regeringspartij D66 en oppositiepartijen van alle kanten van het politieke spectrum hebben een motie van volt mede-ingediend. De verantwoordelijke staatssecretaris wil eerst onderzoek naar het plan. Het kabinet hoeft een motie niet direct uit te voeren.",
-  "first": "Fri, 30 Oct 2026 09:03:45 +0000",
-  "guid": "https://tweakers.net/nieuws/253932",
-  "link": "https://tweakers.net/nieuws/253932/meerderheid-van-nederlandse-kamer-wil-verbod-op-ai-in-het-basisonderwijs.html",
-  "pubDate": "Fri, 30 Oct 2026 09:55:14 +0100",
-  "title": "Meerderheid van Nederlandse Kamer wil verbod op AI in het basisonderwijs"
- },
- "https://tweakers.net/nieuws/253936": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / Gaming / Games",
-  "comments": "https://tweakers.net/nieuws/253936/the-duskbloods-komt-pas-in-2027-uit.html#reacties",
-  "description": "FromSoftware heeft Switch-game The Duskbloods uitgesteld. De ontwikkelaar heeft meer tijd nodig om de game af te maken. The Duskbloods zou aanvankelijk nog dit jaar moeten verschijnen.",
-  "first": "Fri, 30 Oct 2026 10:03:51 +0000",
-  "guid": "https://tweakers.net/nieuws/253936",
-  "link": "https://tweakers.net/nieuws/253936/the-duskbloods-komt-pas-in-2027-uit.html",
-  "pubDate": "Fri, 30 Oct 2026 10:52:29 +0100",
-  "title": "The Duskbloods komt pas in 2027 uit"
- },
  "https://tweakers.net/nieuws/253940": {
   "author": "Yannick Spinner",
   "category": "Nieuws / Gaming / Games",
@@ -97,28 +75,6 @@
   "link": "https://tweakers.net/nieuws/253940/dune-awakening-krijgt-offline-singleplayer-en-crossplay.html",
   "pubDate": "Fri, 30 Oct 2026 12:25:05 +0100",
   "title": "Dune: Awakening krijgt offline singleplayer en crossplay"
- },
- "https://tweakers.net/nieuws/253944": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / Beeld en geluid / Smarthome",
-  "comments": "https://tweakers.net/nieuws/253944/automatiseringsdienst-if-this-then-that-werkt-voortaan-met-credits.html#reacties",
-  "description": "Automatiseringsdienst If This Then That verandert zijn prijzen. De dienst stapt over op een systeem waarbij gebruikers onbeperkt applets kunnen maken, maar betalen naar gebruik. IFTTT integreert daarnaast verschillende AI-functies. Zo wordt het mogelijk met gewone taal applets te maken, maar applets kunnen ook bijvoorbeeld websites in de gaten houden en ze kunnen worden geïntegreerd in andere llm's.",
-  "first": "Fri, 30 Oct 2026 10:48:56 +0000",
-  "guid": "https://tweakers.net/nieuws/253944",
-  "link": "https://tweakers.net/nieuws/253944/automatiseringsdienst-if-this-then-that-werkt-voortaan-met-credits.html",
-  "pubDate": "Fri, 30 Oct 2026 11:39:14 +0100",
-  "title": "Automatiseringsdienst If This Then That werkt voortaan met credits"
- },
- "https://tweakers.net/nieuws/253948": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / Computers / Beveiliging en antivirus",
-  "comments": "https://tweakers.net/nieuws/253948/synology-waarschuwt-voor-ransomware-op-nasen-die-op-verouderde-firmware-draaien.html#reacties",
-  "description": "Synology waarschuwt gebruikers die nog op oude versies van het nas-besturingssysteem DSM zitten voor actieve ransomware-aanvallen. Het bedrijf ziet dat een kwetsbaarheid uit december 2024 actief wordt uitgebuit en raadt gebruikers aan om te upgraden.",
-  "first": "Fri, 30 Oct 2026 11:03:59 +0000",
-  "guid": "https://tweakers.net/nieuws/253948",
-  "link": "https://tweakers.net/nieuws/253948/synology-waarschuwt-voor-ransomware-op-nasen-die-op-verouderde-firmware-draaien.html",
-  "pubDate": "Fri, 30 Oct 2026 11:57:16 +0100",
-  "title": "Synology waarschuwt voor ransomware op nas'en die op verouderde firmware draaien"
  },
  "https://tweakers.net/nieuws/253950": {
   "author": "Lumen Heijdendael",
@@ -4897,13 +4853,35 @@
  "https://tweakers.net/nieuws/255034": {
   "author": "Arnoud Wokke",
   "category": "Nieuws / Beeld en geluid / Thermostaten",
-  "comments": "https://tweakers.net/nieuws/255034/ikea-radiatorknop-met-matter-is-uit-in-belgie-kwart-duurder-dan-in-duitsland.html#reacties",
+  "comments": "https://tweakers.net/nieuws/255034/ikea-radiatorknop-met-matter-is-uit-in-belgie-5-euro-duurder-dan-in-duitsland.html#reacties",
   "description": "IKEA heeft zijn slimme radiatorknop met Matter uitgebracht in België. De knop kost 19,99 euro. In Duitsland is de knop al uit voor 14,99 euro. Het is onbekend waar het prijsverschil vandaan komt. De knop komt in januari in Nederland uit, ook voor 19,99 euro.",
   "first": "Sun, 29 Nov 2026 08:18:38 +0000",
   "guid": "https://tweakers.net/nieuws/255034",
-  "link": "https://tweakers.net/nieuws/255034/ikea-radiatorknop-met-matter-is-uit-in-belgie-kwart-duurder-dan-in-duitsland.html",
+  "link": "https://tweakers.net/nieuws/255034/ikea-radiatorknop-met-matter-is-uit-in-belgie-5-euro-duurder-dan-in-duitsland.html",
   "pubDate": "Sun, 29 Nov 2026 09:09:00 +0100",
-  "title": "IKEA-radiatorknop met Matter is uit in België, kwart duurder dan in Duitsland"
+  "title": "IKEA-radiatorknop met Matter is uit in België, 5 euro duurder dan in Duitsland"
+ },
+ "https://tweakers.net/nieuws/255036": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Computers / Games en strategy guides",
+  "comments": "https://tweakers.net/nieuws/255036/runescape-was-korte-tijd-niet-toegankelijk-na-hack.html#reacties",
+  "description": "De game RuneScape is korte tijd niet toegankelijk geweest na een hack bij maker Jagex. Het bedrijf haalde loginsystemen offline. Bij die hack zijn gebruikersnamen en gehashte wachtwoorden buitgemaakt, zo meldt de gameontwikkelaar. Alle systemen werken weer.",
+  "first": "Sun, 29 Nov 2026 11:04:26 +0000",
+  "guid": "https://tweakers.net/nieuws/255036",
+  "link": "https://tweakers.net/nieuws/255036/runescape-was-korte-tijd-niet-toegankelijk-na-hack.html",
+  "pubDate": "Sun, 29 Nov 2026 11:17:00 +0100",
+  "title": "RuneScape was korte tijd niet toegankelijk na hack"
+ },
+ "https://tweakers.net/nieuws/255038": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Beeld en geluid / Cartech",
+  "comments": "https://tweakers.net/nieuws/255038/rdw-geen-relevante-meldingen-over-teslas-zelfrijdende-functie-in-nederland.html#reacties",
+  "description": "Er zijn in Nederland bij de Rijksdienst voor het Wegverkeer geen 'relevante incidenten' geweest met de zelfrijdende functie van Tesla's sinds de goedkeuring eerder dit jaar. De RDW monitort wat er gebeurt met de Tesla's 'vrijwel in real time'.",
+  "first": "Sun, 29 Nov 2026 11:04:26 +0000",
+  "guid": "https://tweakers.net/nieuws/255038",
+  "link": "https://tweakers.net/nieuws/255038/rdw-geen-relevante-meldingen-over-teslas-zelfrijdende-functie-in-nederland.html",
+  "pubDate": "Sun, 29 Nov 2026 10:11:00 +0100",
+  "title": "RDW: geen relevante meldingen over Tesla's zelfrijdende functie in Nederland"
  },
  "https://tweakers.net/reviews/15416": {
   "author": "Dennis de Vries",

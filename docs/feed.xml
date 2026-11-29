@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 29 Nov 2026 13:49:44 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 14:19:47 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4964,16 +4964,6 @@
     <dc:creator>Tijs Hofmans</dc:creator>
     <category>Nieuws / IT Pro / Websites en community's</category>
     <comments>https://tweakers.net/nieuws/253976/videoland-krijgt-volgend-jaar-losse-abonnementen-voor-sport-na-viaplay-overname.html#reacties</comments>
-  </item>
-  <item>
-    <title>'Nvidia wil RTX 5080 met 24GB eerder uitbrengen dan verwacht en 16GB uitfaseren'</title>
-    <link>https://tweakers.net/nieuws/253974/nvidia-wil-rtx-5080-met-24gb-eerder-uitbrengen-dan-verwacht-en-16gb-uitfaseren.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/253974</guid>
-    <pubDate>Fri, 30 Oct 2026 15:08:25 +0100</pubDate>
-    <description>Nvidia zou de GeForce RTX 5080 met 24GB eerder uitbrengen dan gedacht. De kaart zou volgend jaar worden aangekondigd, maar lijkt volgens bronnen van ChannelGate in ieder geval in China al in december van dit jaar uit te komen. De kaart vervangt dan de huidige 16GB-versie en wordt de krachtigste videokaart die in China te koop komt. Het is niet duidelijk of de kaart ook in andere regio's de 16GB-versie vervangt.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Videokaarten</category>
-    <comments>https://tweakers.net/nieuws/253974/nvidia-wil-rtx-5080-met-24gb-eerder-uitbrengen-dan-verwacht-en-16gb-uitfaseren.html#reacties</comments>
   </item>
 </channel>
 </rss>

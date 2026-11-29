@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 29 Nov 2026 13:34:42 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 13:49:44 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4974,36 +4974,6 @@
     <dc:creator>Tijs Hofmans</dc:creator>
     <category>Nieuws / Computers / Videokaarten</category>
     <comments>https://tweakers.net/nieuws/253974/nvidia-wil-rtx-5080-met-24gb-eerder-uitbrengen-dan-verwacht-en-16gb-uitfaseren.html#reacties</comments>
-  </item>
-  <item>
-    <title>Britse inlichtingendienst is duizenden gevoelige opslagapparaten kwijt</title>
-    <link>https://tweakers.net/nieuws/253950/britse-inlichtingendienst-is-duizenden-gevoelige-opslagapparaten-kwijt.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/253950</guid>
-    <pubDate>Fri, 30 Oct 2026 14:47:16 +0100</pubDate>
-    <description>De Britse inlichtingendienst GCHQ is duizenden opslagapparaten kwijt waarop mogelijk gevoelig materiaal staat. Apparaten zoals USB-sticks, sd-kaartjes en externe ssd's zijn spoorloos, zegt een toezichthouder.</description>
-    <dc:creator>Lumen Heijdendael</dc:creator>
-    <category>Nieuws / Computers / Geheugenkaarten</category>
-    <comments>https://tweakers.net/nieuws/253950/britse-inlichtingendienst-is-duizenden-gevoelige-opslagapparaten-kwijt.html#reacties</comments>
-  </item>
-  <item>
-    <title>OpenAI verdubbelt gebruikslimieten ChatGPT Pro na kritiek op geplande verlaging</title>
-    <link>https://tweakers.net/nieuws/253960/openai-verdubbelt-gebruikslimieten-chatgpt-pro-na-kritiek-op-geplande-verlaging.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/253960</guid>
-    <pubDate>Fri, 30 Oct 2026 14:45:27 +0100</pubDate>
-    <description>OpenAI gaat de gebruikslimiet voor alle ChatGPT Pro-abonnementen verdubbelen na kritiek op de oorspronkelijke plannen om die limiet juist te halveren. ChatGPT Pro is de duurste abonnementsreeks die OpenAI aanbiedt. De techgigant wilde de gebruikslimiet halveren voor het goedkopere ChatGPT Pro 200-abonnement, terwijl de prijs voor de dienst even hoog zou blijven.</description>
-    <dc:creator>Lumen Heijdendael</dc:creator>
-    <category>Nieuws / IT Pro / Software development</category>
-    <comments>https://tweakers.net/nieuws/253960/openai-verdubbelt-gebruikslimieten-chatgpt-pro-na-kritiek-op-geplande-verlaging.html#reacties</comments>
-  </item>
-  <item>
-    <title>Mistrals grootste openweightmodel Le Chonk is uit</title>
-    <link>https://tweakers.net/nieuws/253970/mistrals-grootste-openweightmodel-le-chonk-is-uit.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/253970</guid>
-    <pubDate>Fri, 30 Oct 2026 14:41:27 +0100</pubDate>
-    <description>Het Franse AI-bedrijf Mistral heeft de weights van zijn Large 4-model openbaar gemaakt. Het bedrijf kondigde het krachtigste model, ook wel 'Le Chonk' genoemd, eerder deze maand aan. Het model bestaat uit een biljoen parameters en is daarmee het grootste openweightmodel buiten China.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/253970/mistrals-grootste-openweightmodel-le-chonk-is-uit.html#reacties</comments>
   </item>
 </channel>
 </rss>

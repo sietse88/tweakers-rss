@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 29 Nov 2026 11:34:29 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 12:04:32 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Apple repareert nu scherm iPhone Duo in plaats van vervangen exemplaren</title>
+    <link>https://tweakers.net/nieuws/255044/apple-repareert-nu-scherm-iphone-duo-in-plaats-van-vervangen-exemplaren.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255044</guid>
+    <pubDate>Sun, 29 Nov 2026 12:57:00 +0100</pubDate>
+    <description>Apple is begonnen met het repareren van iPhone Duo's met een gebroken scherm, in plaats van een heel nieuw exemplaar te sturen. Bij de reparatie vervangt het bedrijf het scherm, het scharnier en de accu's.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255044/apple-repareert-nu-scherm-iphone-duo-in-plaats-van-vervangen-exemplaren.html#reacties</comments>
+  </item>
   <item>
     <title>Experts: AI heeft mogelijk cryptografie van banksystemen gekraakt</title>
     <link>https://tweakers.net/nieuws/255042/experts-ai-heeft-mogelijk-cryptografie-van-banksystemen-gekraakt.html</link>
@@ -5024,16 +5034,6 @@
     <dc:creator>Tijs Hofmans</dc:creator>
     <category>Nieuws / Beeld en geluid / Gadgets</category>
     <comments>https://tweakers.net/nieuws/253954/digitale-multitool-flipper-one-kost-400-dollar-en-is-nu-in-preorder-te-koop.html#reacties</comments>
-  </item>
-  <item>
-    <title>The Verge: The Elder Scrolls VI gaat Sentinel heten en wordt over maand getoond</title>
-    <link>https://tweakers.net/nieuws/253958/the-verge-the-elder-scrolls-vi-gaat-sentinel-heten-en-wordt-over-maand-getoond.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/253958</guid>
-    <pubDate>Fri, 30 Oct 2026 12:59:32 +0100</pubDate>
-    <description>De nieuwe Elder Scrolls-game gaat Sentinel heten. The Verge schrijft dat Microsoft en Bethesda de langverwachte game over een maand aankondigen. De game speelt zich af in Hammerfell en gaat daadwerkelijk over de geschiedenis van de mysterieuze 'Elder Scrolls'.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/253958/the-verge-the-elder-scrolls-vi-gaat-sentinel-heten-en-wordt-over-maand-getoond.html#reacties</comments>
   </item>
 </channel>
 </rss>

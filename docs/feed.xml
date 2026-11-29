@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 29 Nov 2026 14:19:47 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 14:34:49 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4954,16 +4954,6 @@
     <dc:creator>Lumen Heijdendael</dc:creator>
     <category>Nieuws / IT Pro / Economie en maatschappij</category>
     <comments>https://tweakers.net/nieuws/253962/kwaadaardige-claude-extensie-van-cursor-raakt-5000-gebruikers.html#reacties</comments>
-  </item>
-  <item>
-    <title>Videoland krijgt volgend jaar losse abonnementen voor sport na Viaplay-overname</title>
-    <link>https://tweakers.net/nieuws/253976/videoland-krijgt-volgend-jaar-losse-abonnementen-voor-sport-na-viaplay-overname.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/253976</guid>
-    <pubDate>Fri, 30 Oct 2026 15:23:22 +0100</pubDate>
-    <description>Videoland krijgt in de toekomst een apart sportabonnement. Eigenaar DPG Media heeft de overname van Viaplay definitief afgerond en schrijft aan abonnees dat sport 'een afzonderlijk aanbod naast de bestaande Videoland-abonnementen blijft'.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / IT Pro / Websites en community's</category>
-    <comments>https://tweakers.net/nieuws/253976/videoland-krijgt-volgend-jaar-losse-abonnementen-voor-sport-na-viaplay-overname.html#reacties</comments>
   </item>
 </channel>
 </rss>

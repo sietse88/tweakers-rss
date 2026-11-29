@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 29 Nov 2026 07:48:35 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 08:18:38 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>IKEA-radiatorknop met Matter is uit in België, kwart duurder dan in Duitsland</title>
+    <link>https://tweakers.net/nieuws/255034/ikea-radiatorknop-met-matter-is-uit-in-belgie-kwart-duurder-dan-in-duitsland.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255034</guid>
+    <pubDate>Sun, 29 Nov 2026 09:09:00 +0100</pubDate>
+    <description>IKEA heeft zijn slimme radiatorknop met Matter uitgebracht in België. De knop kost 19,99 euro. In Duitsland is de knop al uit voor 14,99 euro. Het is onbekend waar het prijsverschil vandaan komt. De knop komt in januari in Nederland uit, ook voor 19,99 euro.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Beeld en geluid / Thermostaten</category>
+    <comments>https://tweakers.net/nieuws/255034/ikea-radiatorknop-met-matter-is-uit-in-belgie-kwart-duurder-dan-in-duitsland.html#reacties</comments>
+  </item>
   <item>
     <title>Review - Zendure SolarFlow 2400 AC+ en 3000 Mix AC+ – Modulaire batterij of één knoeperd?</title>
     <link>https://tweakers.net/reviews/15674/zendure-solarflow-2400-ac+-en-3000-mix-ac+-modulaire-batterij-of-een-knoeperd.html</link>

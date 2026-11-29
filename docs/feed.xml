@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 29 Nov 2026 11:04:26 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 11:19:28 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Experts: AI heeft mogelijk cryptografie van banksystemen gekraakt</title>
+    <link>https://tweakers.net/nieuws/255042/experts-ai-heeft-mogelijk-cryptografie-van-banksystemen-gekraakt.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255042</guid>
+    <pubDate>Sun, 29 Nov 2026 12:02:00 +0100</pubDate>
+    <description>AI-systemen hebben mogelijk de cryptografie achter banksystemen en andere vormen van encryptie gekraakt, of bewezen dat het niet kan. Dat denken experts op basis van recente aankondigingen van AI-bedrijven.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / IT Pro / Wetenschap</category>
+    <comments>https://tweakers.net/nieuws/255042/experts-ai-heeft-mogelijk-cryptografie-van-banksystemen-gekraakt.html#reacties</comments>
+  </item>
   <item>
     <title>RuneScape was korte tijd niet toegankelijk na hack</title>
     <link>https://tweakers.net/nieuws/255036/runescape-was-korte-tijd-niet-toegankelijk-na-hack.html</link>

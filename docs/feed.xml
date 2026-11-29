@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 29 Nov 2026 03:03:08 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 05:03:24 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Review - Zendure SolarFlow 2400 AC+ en 3000 Mix AC+ – Modulaire batterij of één knoeperd?</title>
+    <link>https://tweakers.net/reviews/15674/zendure-solarflow-2400-ac+-en-3000-mix-ac+-modulaire-batterij-of-een-knoeperd.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15674</guid>
+    <pubDate>Sun, 29 Nov 2026 06:00:00 +0100</pubDate>
+    <description>De Zendure 2400 AC+ is makkelijk instappen en de opslagcapaciteit is uitbreidbaar met extra modules. Met de 3000 Mix AC+ koop je in één keer een batterij met 8kWh aan capaciteit.</description>
+    <dc:creator>Willem de Moor</dc:creator>
+    <category>Review / Beeld en geluid / Thuisbatterijen</category>
+    <comments>https://tweakers.net/reviews/15674/zendure-solarflow-2400-ac+-en-3000-mix-ac+-modulaire-batterij-of-een-knoeperd.html#reacties</comments>
+  </item>
   <item>
     <title>TrendForce ziet geheugenprijzen in 2028 dalen, mogelijk iets eerder</title>
     <link>https://tweakers.net/nieuws/255032/trendforce-ziet-geheugenprijzen-in-2028-dalen-mogelijk-iets-eerder.html</link>
@@ -5054,26 +5064,6 @@
     <dc:creator>Tijs Hofmans</dc:creator>
     <category>Nieuws / Computers / Beveiliging en antivirus</category>
     <comments>https://tweakers.net/nieuws/253930/binance-is-gehackt-zeker-6-miljard-dollar-aan-cryptovaluta-is-verdwenen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Review - Philips OLED811-tv – Minder helder voor meer geld</title>
-    <link>https://tweakers.net/reviews/15480/philips-oled811-tv-minder-helder-voor-meer-geld.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15480</guid>
-    <pubDate>Fri, 30 Oct 2026 06:00:00 +0100</pubDate>
-    <description>De Philips OLED811 moet dit jaar de strijd aanbinden met de Samsung S90H en LG C6. Kan dit luxe Ambilight-model een beetje meekomen?</description>
-    <dc:creator>Sjef Weller</dc:creator>
-    <category>Review / Beeld en geluid / Televisies</category>
-    <comments>https://tweakers.net/reviews/15480/philips-oled811-tv-minder-helder-voor-meer-geld.html#reacties</comments>
-  </item>
-  <item>
-    <title>Review - Google Fitbit Edge - Tussen fitnessband en smartwatch</title>
-    <link>https://tweakers.net/reviews/15542/google-fitbit-edge-tussen-fitnessband-en-smartwatch.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15542</guid>
-    <pubDate>Fri, 30 Oct 2026 06:00:00 +0100</pubDate>
-    <description>De Google Fitbit Edge is een kruising tussen de schermloze Fitbit Air-tracker en de Pixel Watch 5: licht en compact, maar mét een scherm en ingebouwde gps.</description>
-    <dc:creator>Eric van Ballegoie</dc:creator>
-    <category>Review / Tablets en telefoons / Smartwatches</category>
-    <comments>https://tweakers.net/reviews/15542/google-fitbit-edge-tussen-fitnessband-en-smartwatch.html#reacties</comments>
   </item>
 </channel>
 </rss>

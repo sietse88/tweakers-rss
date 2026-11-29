@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 29 Nov 2026 11:19:28 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 11:34:29 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -5034,16 +5034,6 @@
     <dc:creator>Tijs Hofmans</dc:creator>
     <category>Nieuws / Gaming / Games</category>
     <comments>https://tweakers.net/nieuws/253958/the-verge-the-elder-scrolls-vi-gaat-sentinel-heten-en-wordt-over-maand-getoond.html#reacties</comments>
-  </item>
-  <item>
-    <title>Dune: Awakening krijgt offline singleplayer en crossplay</title>
-    <link>https://tweakers.net/nieuws/253940/dune-awakening-krijgt-offline-singleplayer-en-crossplay.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/253940</guid>
-    <pubDate>Fri, 30 Oct 2026 12:25:05 +0100</pubDate>
-    <description>Dune: Awakening krijgt de komende maanden verschillende nieuwe functies. Zo kunnen spelers de singleplayermodus in november offline spelen. Vanaf januari 2027 kunnen ze bovendien met spelers op andere platforms spelen. Daarnaast komt er op 1 december een gratis uitbreiding met 35 uur gameplay uit. De ontwikkelaar wil de doorontwikkeling van de game bekostigen met een nieuwe in-gamewinkel voor cosmetische items.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/253940/dune-awakening-krijgt-offline-singleplayer-en-crossplay.html#reacties</comments>
   </item>
 </channel>
 </rss>

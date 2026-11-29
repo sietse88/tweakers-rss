@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 29 Nov 2026 14:49:51 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 15:19:54 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4934,16 +4934,6 @@
     <dc:creator>Lumen Heijdendael</dc:creator>
     <category>Nieuws / Gaming / Games</category>
     <comments>https://tweakers.net/nieuws/253980/bloomberg-ea-sloot-bioware-om-te-focussen-op-star-wars-battlefront-3.html#reacties</comments>
-  </item>
-  <item>
-    <title>Apple heeft agentische-AI-start-up Ascend.io overgenomen</title>
-    <link>https://tweakers.net/nieuws/253978/apple-heeft-agentische-ai-start-up-ascend-punt-io-overgenomen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/253978</guid>
-    <pubDate>Fri, 30 Oct 2026 16:16:09 +0100</pubDate>
-    <description>Apple heeft eerder dit jaar de AI-start-up Ascend.io overgenomen. Dat valt te lezen op de website van de Europese Commissie. Door de Digital Markets Act moeten bedrijven overnames boven een bepaald bedrag openbaar maken. Wat Apple precies heeft betaald voor de start-up, is niet bekend.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/253978/apple-heeft-agentische-ai-start-up-ascend-punt-io-overgenomen.html#reacties</comments>
   </item>
 </channel>
 </rss>

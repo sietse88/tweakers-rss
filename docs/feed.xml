@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 30 Nov 2026 06:43:46 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 10:31:20 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,46 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Amerikaanse grondlegger van cd-technologie overlijdt op 95-jarige leeftijd</title>
+    <link>https://tweakers.net/nieuws/255056/amerikaanse-grondlegger-van-cd-technologie-overlijdt-op-95-jarige-leeftijd.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255056</guid>
+    <pubDate>Mon, 30 Nov 2026 10:16:13 +0100</pubDate>
+    <description>De Amerikaanse uitvinder James T. Russell is 25 november op 95-jarige leeftijd overleden. Hij stond aan de wieg van cd-technologie, waarbij een laser digitale informatie uitleest van optische schijven. Philips en Sony ontwikkelden dit later ook. Russell is nooit rijk geworden van zijn uitvinding.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / Computers / Backup drives en removable storage</category>
+    <comments>https://tweakers.net/nieuws/255056/amerikaanse-grondlegger-van-cd-technologie-overlijdt-op-95-jarige-leeftijd.html#reacties</comments>
+  </item>
+  <item>
+    <title>Lenovo zet ChatGPT naast Copilot op zakelijke pc's</title>
+    <link>https://tweakers.net/nieuws/255050/lenovo-zet-chatgpt-naast-copilot-op-zakelijke-pcs.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255050</guid>
+    <pubDate>Mon, 30 Nov 2026 09:16:36 +0100</pubDate>
+    <description>Lenovo installeert ChatGPT op bepaalde pc's voor de bedrijfsmarkt voordat het die levert aan klanten. De grootste pc-maker van de wereld zet OpenAI's chatbot naast Copilot van Microsoft, dat al standaard meekomt met Windows 11. OpenAI biedt zakelijke Lenovo-gebruikers 100 dollar aan AI-tegoed per pc.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / Computers / Pc's</category>
+    <comments>https://tweakers.net/nieuws/255050/lenovo-zet-chatgpt-naast-copilot-op-zakelijke-pcs.html#reacties</comments>
+  </item>
+  <item>
+    <title>Fairphone Gen 6-serie krijgt Android 17, Fairphone 5 volgend jaar - update</title>
+    <link>https://tweakers.net/nieuws/255016/fairphone-gen-6-serie-krijgt-android-17-fairphone-5-volgend-jaar.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255016</guid>
+    <pubDate>Mon, 30 Nov 2026 09:00:00 +0100</pubDate>
+    <description>De Fairphone Gen 6-serie krijgt vanaf nu de upgrade naar Android 17. De Fairphone 5 krijgt die upgrade pas in de eerste helft van 2027. De Fairphone 4 krijgt nu Android 16, maar de uitrol verloopt geleidelijk en kan nog weken duren.</description>
+    <dc:creator>Yannick Spinner</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255016/fairphone-gen-6-serie-krijgt-android-17-fairphone-5-volgend-jaar.html#reacties</comments>
+  </item>
+  <item>
+    <title>Trump spreekt eigen ministerie tegen: Iran gebruikte mogelijk Starlink</title>
+    <link>https://tweakers.net/nieuws/255054/trump-spreekt-eigen-ministerie-tegen-iran-gebruikte-mogelijk-starlink.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255054</guid>
+    <pubDate>Mon, 30 Nov 2026 08:16:11 +0100</pubDate>
+    <description>De Amerikaanse president Donald Trump spreekt zijn ministerie van Buitenlandse Zaken en Elon Musks bedrijf SpaceX tegen. Volgens hem heeft Iran mogelijk Starlink gebruikt voor aanvallen op het Amerikaanse leger. Ook de VS zou de satellietdienst hebben gebruikt om militaire drones te besturen.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255054/trump-spreekt-eigen-ministerie-tegen-iran-gebruikte-mogelijk-starlink.html#reacties</comments>
+  </item>
   <item>
     <title>Quicktest - Apple iPad Mini (2026) - Klein experiment inclusief oledscherm</title>
     <link>https://tweakers.net/reviews/15640/apple-ipad-mini-2026-klein-experiment-inclusief-oledscherm.html</link>
@@ -4854,26 +4894,6 @@
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / Beeld en geluid / Cartech</category>
     <comments>https://tweakers.net/nieuws/253998/nederlandse-thuisladers-die-stroom-terugleveren-krijgen-minder-ere-certificaten.html#reacties</comments>
-  </item>
-  <item>
-    <title>Anthropic sloopt vijfuurslimiet uit duurste Claude-abonnement</title>
-    <link>https://tweakers.net/nieuws/253996/anthropic-sloopt-vijfuurslimiet-uit-duurste-claude-abonnement.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/253996</guid>
-    <pubDate>Sat, 31 Oct 2026 10:20:23 +0100</pubDate>
-    <description>Anthropic verandert de namen van zijn twee duurste abonnementen. Het Max 20x-abonnement heet vanaf nu Ultra en het voormalige Max 5x wordt Max. Ook schrapt het bedrijf de vijfuurslimiet bij het Ultra-abonnement.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Software development</category>
-    <comments>https://tweakers.net/nieuws/253996/anthropic-sloopt-vijfuurslimiet-uit-duurste-claude-abonnement.html#reacties</comments>
-  </item>
-  <item>
-    <title>Disney+ lijkt HDR10 weer te ondersteunen via VP9-Profile 2</title>
-    <link>https://tweakers.net/nieuws/253994/disney+-lijkt-hdr10-weer-te-ondersteunen-via-vp9-profile-2.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/253994</guid>
-    <pubDate>Sat, 31 Oct 2026 09:53:16 +0100</pubDate>
-    <description>Disney+ lijkt opnieuw HDR10 te ondersteunen in Europa. De streamingdienst verwijderde de mogelijkheid om in hdr te streamen in bepaalde landen, waaronder Nederland en België, na een patentzaak van InterDigital over het gebruik van de HEVC-codec. Disney+ stapt volgens FlatPanelsHD nu over naar VP9-Profile 2.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Beeld en geluid / Mediaspelers</category>
-    <comments>https://tweakers.net/nieuws/253994/disney+-lijkt-hdr10-weer-te-ondersteunen-via-vp9-profile-2.html#reacties</comments>
   </item>
 </channel>
 </rss>

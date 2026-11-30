@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 30 Nov 2026 15:47:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 23:39:33 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,66 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Nederlands bedrijf verkoopt kantoorsuite op basis van Franse overheidssoftware</title>
+    <link>https://tweakers.net/nieuws/255072/nederlands-bedrijf-verkoopt-kantoorsuite-op-basis-van-franse-overheidssoftware.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255072</guid>
+    <pubDate>Mon, 30 Nov 2026 20:59:44 +0100</pubDate>
+    <description>Het Nederlandse mosa.cloud introduceerde deze zomer een kantoorsoftwarepakket op basis van LaSuite, opensourcesoftware van de Franse overheid. Voor zover bekend is mosa.cloud de eerste Nederlandse partij die een eigen versie van de Franse software aan bedrijven verkoopt. De software wordt in Finland gehost en moet een alternatief voor Microsoft 365 en Google Workspace zijn.</description>
+    <dc:creator>Yannick Spinner</dc:creator>
+    <category>Nieuws / Computers / Business software</category>
+    <comments>https://tweakers.net/nieuws/255072/nederlands-bedrijf-verkoopt-kantoorsuite-op-basis-van-franse-overheidssoftware.html#reacties</comments>
+  </item>
+  <item>
+    <title>Freedom verhoogt prijzen van vrijwel al zijn diensten</title>
+    <link>https://tweakers.net/nieuws/255092/freedom-verhoogt-prijzen-van-vrijwel-al-zijn-diensten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255092</guid>
+    <pubDate>Mon, 30 Nov 2026 19:44:03 +0100</pubDate>
+    <description>Freedom Internet verhoogt de prijzen van vrijwel al zijn diensten en producten. De laatste prijswijziging was in februari 2025. De nieuwe prijzen gelden vanaf 1 december voor nieuwe klanten en vanaf 1 januari 2027 voor bestaande klanten. Bestaande klanten kunnen tot 31 januari 2027 kosteloos hun lopende contract opzeggen.</description>
+    <dc:creator>Yannick Spinner</dc:creator>
+    <category>Nieuws / IT Pro / Internettoegang</category>
+    <comments>https://tweakers.net/nieuws/255092/freedom-verhoogt-prijzen-van-vrijwel-al-zijn-diensten.html#reacties</comments>
+  </item>
+  <item>
+    <title>Anthropic trapt op de rem en stelt training volgend AI-model uit tot 2027</title>
+    <link>https://tweakers.net/nieuws/255090/anthropic-trapt-op-de-rem-en-stelt-training-volgend-ai-model-uit-tot-2027.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255090</guid>
+    <pubDate>Mon, 30 Nov 2026 19:04:27 +0100</pubDate>
+    <description>Anthropic-ceo Dario Amodei claimt dat zijn bedrijf het ontwikkelproces op verschillende punten vrijwillig vertraagt van zijn geavanceerdste AI-modellen. Zo stelt het bedrijf de 'pre-training' van het volgende model uit van november naar januari 2027. Ook stelt het bedrijf een wachtperiode in voor het trainen van nieuwe modellen met huidige frontiermodellen.</description>
+    <dc:creator>Yannick Spinner</dc:creator>
+    <category>Nieuws / IT Pro / Wetenschap</category>
+    <comments>https://tweakers.net/nieuws/255090/anthropic-trapt-op-de-rem-en-stelt-training-volgend-ai-model-uit-tot-2027.html#reacties</comments>
+  </item>
+  <item>
+    <title>Raspberry Pi werkt downloads van Pi OS voortaan dagelijks bij voor veiligheid</title>
+    <link>https://tweakers.net/nieuws/255086/raspberry-pi-werkt-downloads-van-pi-os-voortaan-dagelijks-bij-voor-veiligheid.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255086</guid>
+    <pubDate>Mon, 30 Nov 2026 17:35:54 +0100</pubDate>
+    <description>Raspberry Pi gaat de downloadversies van Raspberry Pi OS op zijn website voortaan dagelijks bijwerken zodat nieuwe gebruikers meteen de nieuwste patches krijgen. Tot dusver gebeurde dat eens in de paar maanden. In het verlengde daarvan stopt het bedrijf met het standaard aanbieden van Chromium of Firefox.</description>
+    <dc:creator>Yannick Spinner</dc:creator>
+    <category>Nieuws / Computers / Besturingssystemen</category>
+    <comments>https://tweakers.net/nieuws/255086/raspberry-pi-werkt-downloads-van-pi-os-voortaan-dagelijks-bij-voor-veiligheid.html#reacties</comments>
+  </item>
+  <item>
+    <title>GTA VI-spelers krijgen na update ander weer dan alleen zon</title>
+    <link>https://tweakers.net/nieuws/255078/gta-vi-spelers-krijgen-na-update-ander-weer-dan-alleen-zon.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255078</guid>
+    <pubDate>Mon, 30 Nov 2026 17:10:51 +0100</pubDate>
+    <description>Rockstar Games heeft de eerste grote update voor GTA VI uitgebracht. Die moet 117 technische problemen oplossen. Zo moet het weersysteem weer naar behoren functioneren. Ook kunnen gebruikers de framerate van GTA VI niet meer ontgrendelen via een Quick Resume-glitch op de XBOX Series X|S-consoles.</description>
+    <dc:creator>Lumen Heijdendael</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255078/gta-vi-spelers-krijgen-na-update-ander-weer-dan-alleen-zon.html#reacties</comments>
+  </item>
+  <item>
+    <title>Amazon daagt Microsoft uit met alternatieven voor Word, Excel en PowerPoint</title>
+    <link>https://tweakers.net/nieuws/255060/amazon-daagt-microsoft-uit-met-alternatieven-voor-word-excel-en-powerpoint.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255060</guid>
+    <pubDate>Mon, 30 Nov 2026 17:07:57 +0100</pubDate>
+    <description>Amazon gaat kantoorsoftware uitbrengen met AI-integratie om te concurreren met Microsoft. De techgigant onthult alternatieven voor Word, Excel en PowerPoint. Amazon noemt ze Quick Docs, Quick Sheets en Quick Slides. Quick Docs is vanaf december als preview beschikbaar. De overige programma's volgen in januari volgend jaar.</description>
+    <dc:creator>Lumen Heijdendael</dc:creator>
+    <category>Nieuws / Computers / Officesoftware en suites</category>
+    <comments>https://tweakers.net/nieuws/255060/amazon-daagt-microsoft-uit-met-alternatieven-voor-word-excel-en-powerpoint.html#reacties</comments>
+  </item>
   <item>
     <title>Siri AI gaat content van lokale nieuwsuitgevers verwerken in antwoorden</title>
     <link>https://tweakers.net/nieuws/255084/siri-ai-gaat-content-van-lokale-nieuwsuitgevers-verwerken-in-antwoorden.html</link>

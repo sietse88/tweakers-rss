@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 30 Nov 2026 11:01:25 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 11:16:28 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Toezichthouders maken leidraad voor chatbots als klantenservice na klachten</title>
+    <link>https://tweakers.net/nieuws/255062/toezichthouders-maken-leidraad-voor-chatbots-als-klantenservice-na-klachten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255062</guid>
+    <pubDate>Mon, 30 Nov 2026 12:09:54 +0100</pubDate>
+    <description>De Nederlandse toezichthouders Autoriteit Persoonsgegevens (AP) en Autoriteit Consument en Markt (ACM) hebben een leidraad opgesteld voor bedrijven en overheidsorganisaties die chatbots inzetten bij de klantenservice. Er kwamen klachten binnen over chatbots die klanten van het kastje naar de muur stuurden.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/255062/toezichthouders-maken-leidraad-voor-chatbots-als-klantenservice-na-klachten.html#reacties</comments>
+  </item>
   <item>
     <title>Telegraaf-app gaf onbedoeld ruim 20 nachtelijke pushmeldingen</title>
     <link>https://tweakers.net/nieuws/255058/telegraaf-app-gaf-onbedoeld-ruim-20-nachtelijke-pushmeldingen.html</link>

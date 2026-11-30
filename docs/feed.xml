@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 30 Nov 2026 00:27:45 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 05:13:35 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Quicktest - Apple iPad Mini (2026) - Klein experiment inclusief oledscherm</title>
+    <link>https://tweakers.net/reviews/15640/apple-ipad-mini-2026-klein-experiment-inclusief-oledscherm.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15640</guid>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+    <description>De iPad Mini is altijd een beetje een vreemde eend in de bijt geweest. Deze keer krijgt hij behoorlijk wat upgrades. Maakt dat van Apples nieuwe minitablet een goede koop?</description>
+    <dc:creator>Dennis de Vries</dc:creator>
+    <category>Quicktest / Tablets en telefoons / Tablets</category>
+    <comments>https://tweakers.net/reviews/15640/apple-ipad-mini-2026-klein-experiment-inclusief-oledscherm.html#reacties</comments>
+  </item>
   <item>
     <title>Gerucht: Samsung presenteert in januari eerste humanoïde robot</title>
     <link>https://tweakers.net/nieuws/255048/gerucht-samsung-presenteert-in-januari-eerste-humanoide-robot.html</link>
@@ -4864,16 +4874,6 @@
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / Beeld en geluid / Mediaspelers</category>
     <comments>https://tweakers.net/nieuws/253994/disney+-lijkt-hdr10-weer-te-ondersteunen-via-vp9-profile-2.html#reacties</comments>
-  </item>
-  <item>
-    <title>Review - Apple iPhone Duo - Eerste vouw is meteen raak</title>
-    <link>https://tweakers.net/reviews/15516/apple-iphone-duo-eerste-vouw-is-meteen-raak.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15516</guid>
-    <pubDate>Sat, 31 Oct 2026 06:00:00 +0100</pubDate>
-    <description>Apple heeft zijn eerste vouwbare telefoon uitgebracht: de iPhone Duo. De hoge prijs is geen verrassing, maar hoe goed is Apples vouwtelefoon van de eerste generatie?</description>
-    <dc:creator>Dennis de Vries</dc:creator>
-    <category>Review / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/reviews/15516/apple-iphone-duo-eerste-vouw-is-meteen-raak.html#reacties</comments>
   </item>
 </channel>
 </rss>

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 30 Nov 2026 10:31:20 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 11:01:25 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Telegraaf-app gaf onbedoeld ruim 20 nachtelijke pushmeldingen</title>
+    <link>https://tweakers.net/nieuws/255058/telegraaf-app-gaf-onbedoeld-ruim-20-nachtelijke-pushmeldingen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255058</guid>
+    <pubDate>Mon, 30 Nov 2026 11:50:36 +0100</pubDate>
+    <description>Gebruikers van de Telegraaf-app kregen in de nacht van zondag op maandag meer dan twintig pushberichten met systeemcodes van het door Mediahuis gebruikte redactiesysteem. Het probleem is inmiddels verholpen.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
+    <comments>https://tweakers.net/nieuws/255058/telegraaf-app-gaf-onbedoeld-ruim-20-nachtelijke-pushmeldingen.html#reacties</comments>
+  </item>
   <item>
     <title>Amerikaanse grondlegger van cd-technologie overlijdt op 95-jarige leeftijd</title>
     <link>https://tweakers.net/nieuws/255056/amerikaanse-grondlegger-van-cd-technologie-overlijdt-op-95-jarige-leeftijd.html</link>
@@ -4884,16 +4894,6 @@
     <dc:creator>Daan van Monsjou</dc:creator>
     <category>Achtergrond / Gaming / Consoles</category>
     <comments>https://tweakers.net/reviews/15538/een-console-kopen-voor-gta-vi-dit-betaal-je-voor-een-ps5-of-xbox.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nederlandse thuisladers die stroom terugleveren, krijgen minder ERE-certificaten</title>
-    <link>https://tweakers.net/nieuws/253998/nederlandse-thuisladers-die-stroom-terugleveren-krijgen-minder-ere-certificaten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/253998</guid>
-    <pubDate>Sat, 31 Oct 2026 11:48:46 +0100</pubDate>
-    <description>Nederlanders die hun auto opladen bij hun thuislader, krijgen maximaal een ERE-vergoeding op basis van hun nettoafname van het net. Dat heeft de Nederlandse Emissieautoriteit eind oktober bekendgemaakt. Dat is ongunstig voor mensen die met zonnepanelen veel stroom terugleveren aan het net.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Beeld en geluid / Cartech</category>
-    <comments>https://tweakers.net/nieuws/253998/nederlandse-thuisladers-die-stroom-terugleveren-krijgen-minder-ere-certificaten.html#reacties</comments>
   </item>
 </channel>
 </rss>

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 30 Nov 2026 14:16:46 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 14:46:51 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -16,14 +16,24 @@
     <height>192</height>
   </image>
   <item>
-    <title>Wolters Kluwer onderzoekt mogelijke ransomwareaanval met 18TB als databuit</title>
-    <link>https://tweakers.net/nieuws/255068/wolters-kluwer-onderzoekt-mogelijke-ransomwareaanval-met-18tb-als-databuit.html</link>
+    <title>Meta maakt illegale content melden op Facebook en Instagram simpeler na EU-druk</title>
+    <link>https://tweakers.net/nieuws/255066/meta-maakt-illegale-content-melden-op-facebook-en-instagram-simpeler-na-eu-druk.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255066</guid>
+    <pubDate>Mon, 30 Nov 2026 15:43:28 +0100</pubDate>
+    <description>Meta maakt het voor gebruikers makkelijker om illegale content op Facebook en Instagram te melden. Straks kan dat met twee klikken in plaats van elf tot twintig. Dit is een van de verbeteringen die Meta binnen vier maanden doorvoert na druk van de Europese Unie vanwege de Digital Services Act (DSA).</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255066/meta-maakt-illegale-content-melden-op-facebook-en-instagram-simpeler-na-eu-druk.html#reacties</comments>
+  </item>
+  <item>
+    <title>Ransomwaregroep claimt datadiefstal van 18TB bij Wolters Kluwer</title>
+    <link>https://tweakers.net/nieuws/255068/ransomwaregroep-claimt-datadiefstal-van-18tb-bij-wolters-kluwer.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255068</guid>
     <pubDate>Mon, 30 Nov 2026 15:08:02 +0100</pubDate>
     <description>Wolters Kluwer onderzoekt met interne teams en externe specialisten een mogelijk groot cybersecurityincident. Een ransomwaregroep claimt zo'n 18TB aan data te hebben gestolen bij het Nederlandse informatie- en softwarebedrijf. De digitale dienstverlening zou niet zijn verstoord.</description>
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/255068/wolters-kluwer-onderzoekt-mogelijke-ransomwareaanval-met-18tb-als-databuit.html#reacties</comments>
+    <comments>https://tweakers.net/nieuws/255068/ransomwaregroep-claimt-datadiefstal-van-18tb-bij-wolters-kluwer.html#reacties</comments>
   </item>
   <item>
     <title>Netbeheerders laten Nokia eigen LTE-M-netwerk aanleggen in heel Nederland</title>

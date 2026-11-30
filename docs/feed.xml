@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 30 Nov 2026 15:16:55 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 15:47:00 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Siri AI gaat content van lokale nieuwsuitgevers verwerken in antwoorden</title>
+    <link>https://tweakers.net/nieuws/255084/siri-ai-gaat-content-van-lokale-nieuwsuitgevers-verwerken-in-antwoorden.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255084</guid>
+    <pubDate>Mon, 30 Nov 2026 16:45:23 +0100</pubDate>
+    <description>Siri AI gaat artikelen en informatie van lokale en wereldwijde media verwerken in antwoorden. Dat heeft Apple bekendgemaakt. Het bedrijf heeft daarvoor al contracten afgesloten met onder meer de BBC, CNN en The Chosun Daily.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Computers / Software</category>
+    <comments>https://tweakers.net/nieuws/255084/siri-ai-gaat-content-van-lokale-nieuwsuitgevers-verwerken-in-antwoorden.html#reacties</comments>
+  </item>
   <item>
     <title>Moto G-telefoons krijgen Lenovo-software voor samenwerking met laptop niet</title>
     <link>https://tweakers.net/nieuws/255080/moto-g-telefoons-krijgen-lenovo-software-voor-samenwerking-met-laptop-niet.html</link>

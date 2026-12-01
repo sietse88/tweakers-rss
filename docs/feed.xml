@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 01 Dec 2026 16:07:23 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 16:37:28 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Topman OpenAI kopieerde volgens Apple voor vertrek tienduizenden documenten</title>
+    <link>https://tweakers.net/nieuws/255146/topman-openai-kopieerde-volgens-apple-voor-vertrek-tienduizenden-documenten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255146</guid>
+    <pubDate>Tue, 01 Dec 2026 17:32:42 +0100</pubDate>
+    <description>De hardwaretopman van OpenAI kopieerde voor zijn vertrek bij Apple in 2024 tienduizenden documenten op een persoonlijke MacBook Air, zo zegt Apple in een gewijzigde versie van zijn aanklacht in de rechtszaak tegen OpenAI. Dat was nog niet bekend.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255146/topman-openai-kopieerde-volgens-apple-voor-vertrek-tienduizenden-documenten.html#reacties</comments>
+  </item>
   <item>
     <title>Jensen Huang ontkent tegen Congres beschuldigingen rond zijn affaire met 'spion'</title>
     <link>https://tweakers.net/nieuws/255144/jensen-huang-ontkent-tegen-congres-beschuldigingen-rond-zijn-affaire-met-spion.html</link>

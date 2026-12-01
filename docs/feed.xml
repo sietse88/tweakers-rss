@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 01 Dec 2026 04:54:55 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 12:21:56 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -16,14 +16,84 @@
     <height>192</height>
   </image>
   <item>
-    <title>Nederlands bedrijf verkoopt kantoorsuite op basis van Franse overheidssoftware</title>
-    <link>https://tweakers.net/nieuws/255072/nederlands-bedrijf-verkoopt-kantoorsuite-op-basis-van-franse-overheidssoftware.html</link>
+    <title>Intel houdt 6 januari CES-keynote, waarschijnlijk voor nieuwe desktop-cpu's</title>
+    <link>https://tweakers.net/nieuws/255114/intel-houdt-6-januari-ces-keynote-waarschijnlijk-voor-nieuwe-desktop-cpus.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255114</guid>
+    <pubDate>Tue, 01 Dec 2026 13:16:44 +0100</pubDate>
+    <description>Intel houdt op woensdag 6 januari een keynote tijdens de CES. Het bedrijf praat daar over 'de toekomst van zijn chips'. Naar verwachting deelt Intel voor het eerst details over Nova Lake, zijn nieuwe desktopprocessors.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Computers / Processors</category>
+    <comments>https://tweakers.net/nieuws/255114/intel-houdt-6-januari-ces-keynote-waarschijnlijk-voor-nieuwe-desktop-cpus.html#reacties</comments>
+  </item>
+  <item>
+    <title>Nvidia voorziet RTX Spark-laptops van experimentele Linux-ondersteuning</title>
+    <link>https://tweakers.net/nieuws/255112/nvidia-voorziet-rtx-spark-laptops-van-experimentele-linux-ondersteuning.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255112</guid>
+    <pubDate>Tue, 01 Dec 2026 12:35:23 +0100</pubDate>
+    <description>Nvidia's RTX Spark-laptops hebben vanaf nu experimentele ondersteuning voor Linux. Gebruikers kunnen voorlopig kiezen uit twee opties: Ubuntu en Omarchy. Het lag al voor de hand dat Nvidia's RTX Spark-systemen Linux zouden ondersteunen, al bevestigde het bedrijf dat niet eerder.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Computers / Besturingssystemen</category>
+    <comments>https://tweakers.net/nieuws/255112/nvidia-voorziet-rtx-spark-laptops-van-experimentele-linux-ondersteuning.html#reacties</comments>
+  </item>
+  <item>
+    <title>MSI laat voor het eerst Intel Z990-moederbord met nieuw socketontwerp zien</title>
+    <link>https://tweakers.net/nieuws/255110/msi-laat-voor-het-eerst-intel-z990-moederbord-met-nieuw-socketontwerp-zien.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255110</guid>
+    <pubDate>Tue, 01 Dec 2026 11:37:33 +0100</pubDate>
+    <description>MSI heeft voor het eerst een Intel Z990-teaser online gezet. De fabrikant laat een Tomahawk-moederbord zien, dat bedoeld is voor Intels aanstaande Nova Lake-cpu's. De beelden bevestigen eerdere geruchten dat de moederborden optioneel een tweede 'hendeltje' bij de socket krijgen.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Computers / Processors</category>
+    <comments>https://tweakers.net/nieuws/255110/msi-laat-voor-het-eerst-intel-z990-moederbord-met-nieuw-socketontwerp-zien.html#reacties</comments>
+  </item>
+  <item>
+    <title>TrendForce: geheugenfabrikanten draaiden vorig kwartaal 192 miljard dollar omzet</title>
+    <link>https://tweakers.net/nieuws/255102/trendforce-geheugenfabrikanten-draaiden-vorig-kwartaal-192-miljard-dollar-omzet.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255102</guid>
+    <pubDate>Tue, 01 Dec 2026 10:20:02 +0100</pubDate>
+    <description>Geheugenfabrikanten draaiden in het derde kwartaal 192,6 miljard dollar aan omzet. Dat meldt analistenbureau TrendForce. Dat komt neer op een stijging van 24,5 procent ten opzichte van een kwartaal eerder. De stijging komt vooral door een grote vraag vanuit cloudproviders.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Computers / Geheugen intern</category>
+    <comments>https://tweakers.net/nieuws/255102/trendforce-geheugenfabrikanten-draaiden-vorig-kwartaal-192-miljard-dollar-omzet.html#reacties</comments>
+  </item>
+  <item>
+    <title>Anthropic deelt paper over postquantumencryptie: geen gevolgen voor veiligheid</title>
+    <link>https://tweakers.net/nieuws/255096/anthropic-deelt-paper-over-postquantumencryptie-geen-gevolgen-voor-veiligheid.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255096</guid>
+    <pubDate>Tue, 01 Dec 2026 09:22:56 +0100</pubDate>
+    <description>Anthropic publiceerde vrijdagnacht verschillende wiskundige papers over lattice-cryptografie. Daarin onthulde het AI-bedrijf nieuwe strategieën die mogelijk kunnen bijdragen aan het kraken van bepaalde postquantumcryptografie. Die strategieën zijn in de praktijk echter onuitvoerbaar.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255096/anthropic-deelt-paper-over-postquantumencryptie-geen-gevolgen-voor-veiligheid.html#reacties</comments>
+  </item>
+  <item>
+    <title>Valve schrapt volgende Next Fest terwijl Steam wordt overspoeld met nieuwe games</title>
+    <link>https://tweakers.net/nieuws/255098/valve-schrapt-volgende-next-fest-terwijl-steam-wordt-overspoeld-met-nieuwe-games.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255098</guid>
+    <pubDate>Tue, 01 Dec 2026 08:14:19 +0100</pubDate>
+    <description>Valve annuleert de volgende editie van Steam Next Fest in februari 2027, een evenement waarbij allerlei indieontwikkelaars de kans krijgen om demo's van hun games te delen. De reden daarvoor is een gigantische hoeveelheid ingediende games. Valve wil daar eerst beter mee kunnen omgaan.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255098/valve-schrapt-volgende-next-fest-terwijl-steam-wordt-overspoeld-met-nieuwe-games.html#reacties</comments>
+  </item>
+  <item>
+    <title>Best Buy Guide - Beste USB-C-laders</title>
+    <link>https://tweakers.net/best-buy-guide/opladers/beste-usb-c-laders</link>
+    <guid isPermaLink="false">https://tweakers.net/best-buy-guide/opladers/beste-usb-c-laders</guid>
+    <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+    <description>In deze Best Buy Guide geven we advies over de beste USB-C-laders van 65, 100 en 140 watt.</description>
+    <dc:creator>Jelle Stuip</dc:creator>
+    <category>Best Buy Guide / Tablets en telefoons / Opladers</category>
+    <comments>https://tweakers.net/best-buy-guide/opladers/beste-usb-c-laders/4/beste-usb-c-laders-testresultaten-65w#reacties</comments>
+  </item>
+  <item>
+    <title>Nederlands 365-alternatief draait op Franse overheidssoftware - update</title>
+    <link>https://tweakers.net/nieuws/255072/nederlands-365-alternatief-draait-op-franse-overheidssoftware.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255072</guid>
     <pubDate>Mon, 30 Nov 2026 20:59:44 +0100</pubDate>
-    <description>Het Nederlandse mosa.cloud introduceerde deze zomer een kantoorsoftwarepakket op basis van LaSuite, opensourcesoftware van de Franse overheid. Voor zover bekend is mosa.cloud de eerste Nederlandse partij die een eigen versie van de Franse software aan bedrijven verkoopt. De software wordt in Finland gehost en moet een alternatief voor Microsoft 365 en Google Workspace zijn.</description>
+    <description>Het Nederlandse mosa.cloud introduceerde deze zomer een kantoorsoftwarepakket op basis van LaSuite, opensourcesoftware van de Franse overheid. Voor zover bekend is mosa.cloud de eerste Nederlandse partij die een eigen versie van de Franse software aan bedrijven verkoopt. De software wordt in Nederland gehost en moet een alternatief voor Microsoft 365 en Google Workspace zijn.</description>
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / Computers / Business software</category>
-    <comments>https://tweakers.net/nieuws/255072/nederlands-bedrijf-verkoopt-kantoorsuite-op-basis-van-franse-overheidssoftware.html#reacties</comments>
+    <comments>https://tweakers.net/nieuws/255072/nederlands-365-alternatief-draait-op-franse-overheidssoftware.html#reacties</comments>
   </item>
   <item>
     <title>Freedom verhoogt prijzen van vrijwel al zijn diensten</title>
@@ -4934,96 +5004,6 @@
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / IT Pro / E-commerce</category>
     <comments>https://tweakers.net/nieuws/254024/openai-laat-chatgpt-gebruik-vanaf-december-meetellen-voor-codex-limiet.html#reacties</comments>
-  </item>
-  <item>
-    <title>Google ontvangt haiku vanuit satelliet in eerste stap naar ruimte-datacenter</title>
-    <link>https://tweakers.net/nieuws/254020/google-ontvangt-haiku-vanuit-satelliet-in-eerste-stap-naar-ruimte-datacenter.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254020</guid>
-    <pubDate>Sun, 01 Nov 2026 12:53:10 +0100</pubDate>
-    <description>Google heeft voor het eerst data vanuit een tpu ontvangen die in een satelliet in de ruimte is gebouwd. Google wil met Project Suncatcher meeliften op het idee om datacenters in de ruimte te bouwen en zegt daar met een eerste, toepasselijke 'Hello world' een belangrijke mijlpaal in te hebben behaald.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Servers</category>
-    <comments>https://tweakers.net/nieuws/254020/google-ontvangt-haiku-vanuit-satelliet-in-eerste-stap-naar-ruimte-datacenter.html#reacties</comments>
-  </item>
-  <item>
-    <title>Linux Mint krijgt weer een Hibernate-modus</title>
-    <link>https://tweakers.net/nieuws/254014/linux-mint-krijgt-weer-een-hibernate-modus.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254014</guid>
-    <pubDate>Sun, 01 Nov 2026 11:56:17 +0100</pubDate>
-    <description>De makers van Linux Mint werken aan een Hibernate-modus voor het besturingssysteem. Mint ondersteunt nu alleen nog Suspend. Ubuntu, waar Mint op is gebaseerd, verwijderde Hibernation juist ooit omdat het zo ingewikkeld was om goed te implementeren.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Besturingssystemen</category>
-    <comments>https://tweakers.net/nieuws/254014/linux-mint-krijgt-weer-een-hibernate-modus.html#reacties</comments>
-  </item>
-  <item>
-    <title>E Thermostaat van Essent is vanaf februari ook niet meer betaald te gebruiken</title>
-    <link>https://tweakers.net/nieuws/254012/e-thermostaat-van-essent-is-vanaf-februari-ook-niet-meer-betaald-te-gebruiken.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254012</guid>
-    <pubDate>Sun, 01 Nov 2026 11:38:44 +0100</pubDate>
-    <description>Essent-klanten die de E-Thermostaat nog steeds op afstand gebruikten, kunnen dat vanaf februari niet meer doen. De maker van het apparaat, ICY, bood betaalde ondersteuning aan nadat Essent daar zelf in 2019 mee stopte. Die ondersteuning stopt nu helemaal, zegt ICY. Het beheer van de servers wordt te duur.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Beeld en geluid / Thermostaten</category>
-    <comments>https://tweakers.net/nieuws/254012/e-thermostaat-van-essent-is-vanaf-februari-ook-niet-meer-betaald-te-gebruiken.html#reacties</comments>
-  </item>
-  <item>
-    <title>Imec gaat onderzoek doen naar toepassingen voor Belgisch leger</title>
-    <link>https://tweakers.net/nieuws/254010/imec-gaat-onderzoek-doen-naar-toepassingen-voor-belgisch-leger.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254010</guid>
-    <pubDate>Sun, 01 Nov 2026 11:24:37 +0100</pubDate>
-    <description>Het Belgische onderzoeksinstituut imec gaat samenwerken met het ministerie van Defensie. Imec gaat onder andere onderzoek doen op gebieden waar het leger behoefte aan heeft, zoals communicatie, AI, locatiegegevens en sensoren.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / IT Pro / Wetenschap</category>
-    <comments>https://tweakers.net/nieuws/254010/imec-gaat-onderzoek-doen-naar-toepassingen-voor-belgisch-leger.html#reacties</comments>
-  </item>
-  <item>
-    <title>Ook Grok gaat watermerken toevoegen aan tekst</title>
-    <link>https://tweakers.net/nieuws/254008/ook-grok-gaat-watermerken-toevoegen-aan-tekst.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254008</guid>
-    <pubDate>Sun, 01 Nov 2026 11:07:31 +0100</pubDate>
-    <description>AI-model Grok gaat onzichtbare watermerken toevoegen aan tekstoutput. Dat doet ontwikkelaar SpaceXSI vanwege de Europese AI-verordening. Zakelijke gebruikers kunnen het watermerk wel uitzetten. De api krijgt een optie om watermerken te herkennen.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / IT Pro / Software development</category>
-    <comments>https://tweakers.net/nieuws/254008/ook-grok-gaat-watermerken-toevoegen-aan-tekst.html#reacties</comments>
-  </item>
-  <item>
-    <title>Claude mag geen bestaande games meer bewerken of repliceren</title>
-    <link>https://tweakers.net/nieuws/254004/claude-mag-geen-bestaande-games-meer-bewerken-of-repliceren.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254004</guid>
-    <pubDate>Sun, 01 Nov 2026 09:53:50 +0100</pubDate>
-    <description>Anthropic heeft strengere regels toegevoegd aan Claude voor het herschrijven of aanpassen van games. In de basisprompt van de llm staat een nieuwe regel waarin staat dat Claude geen specifieke bestaande games mag herschrijven. Meerdere ontwikkelaars melden dat ook op GitHub. Steeds meer gamemakers gebruiken Claude om bestaande games te verbeteren, maar dat knijpt Anthropic nu af.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / IT Pro / Software development</category>
-    <comments>https://tweakers.net/nieuws/254004/claude-mag-geen-bestaande-games-meer-bewerken-of-repliceren.html#reacties</comments>
-  </item>
-  <item>
-    <title>FBI wijst naar Noord-Korea als Binance-hackers</title>
-    <link>https://tweakers.net/nieuws/254002/fbi-wijst-naar-noord-korea-als-binance-hackers.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254002</guid>
-    <pubDate>Sun, 01 Nov 2026 09:17:19 +0100</pubDate>
-    <description>De Amerikaanse FBI zegt dat Noord-Koreaanse hackers bij Binance hebben ingebroken. De federale politiedienst wijst naar een bende genaamd TraderTraitor, een ransomwarebende die sinds 2022 actief is en namens Noord-Korea blockchainbedrijven hackt. Andere beveiligingsbedrijven wezen die bende eerder ook aan.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254002/fbi-wijst-naar-noord-korea-als-binance-hackers.html#reacties</comments>
-  </item>
-  <item>
-    <title>Quicktest - Philips 34B2U5900C - Extra scherpe ultrawide voor je werkplek</title>
-    <link>https://tweakers.net/reviews/15534/philips-34b2u5900c-extra-scherpe-ultrawide-voor-je-werkplek.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15534</guid>
-    <pubDate>Sun, 01 Nov 2026 06:00:00 +0100</pubDate>
-    <description>De Philips 34B2U5900C is met zijn 5k2k-resolutie scherper dan de reguliere 34"-ultrawide. Het (thuis)kantoorscherm heeft bovendien een erg hoge refreshrate en ondersteunt dualmode.</description>
-    <dc:creator>Friso Weijers</dc:creator>
-    <category>Quicktest / Computers / Monitors</category>
-    <comments>https://tweakers.net/reviews/15534/philips-34b2u5900c-extra-scherpe-ultrawide-voor-je-werkplek.html#reacties</comments>
-  </item>
-  <item>
-    <title>Achtergrond - Een console kopen voor GTA VI? Dit betaal je voor een PS5 of XBOX</title>
-    <link>https://tweakers.net/reviews/15538/een-console-kopen-voor-gta-vi-dit-betaal-je-voor-een-ps5-of-xbox.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15538</guid>
-    <pubDate>Sun, 01 Nov 2026 06:00:00 +0100</pubDate>
-    <description>Na 13 jaar wachten komt GTA VI op 19 november uit. Voorlopig gebeurt dat alleen op de PS5 en XBOX Series X/S. Wat betaal je daar tegenwoordig voor?</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Achtergrond / Gaming / Consoles</category>
-    <comments>https://tweakers.net/reviews/15538/een-console-kopen-voor-gta-vi-dit-betaal-je-voor-een-ps5-of-xbox.html#reacties</comments>
   </item>
 </channel>
 </rss>

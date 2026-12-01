@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 01 Dec 2026 13:37:05 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 14:22:09 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>IKEA brengt sculptuurachtige Kulturell-speaker uit, kost in Duitsland 70 euro</title>
+    <link>https://tweakers.net/nieuws/255128/ikea-brengt-sculptuurachtige-kulturell-speaker-uit-kost-in-duitsland-70-euro.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255128</guid>
+    <pubDate>Tue, 01 Dec 2026 15:12:30 +0100</pubDate>
+    <description>IKEA komt met zijn Kulturell-bluetoothspeaker. Die lijkt op een soort sculptuur met een gebogen ontwerp. IKEA zegt dat de speaker vanaf december uitkomt, al zijn de releasedatum en exacte adviesprijzen in Nederland en België nog niet bekend. In Duitsland kost het apparaat 70 euro.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Beeld en geluid / Speakers</category>
+    <comments>https://tweakers.net/nieuws/255128/ikea-brengt-sculptuurachtige-kulturell-speaker-uit-kost-in-duitsland-70-euro.html#reacties</comments>
+  </item>
   <item>
     <title>Foto's tonen Motorola Razr Flex-foldable met breder scherm</title>
     <link>https://tweakers.net/nieuws/255126/fotos-tonen-motorola-razr-flex-foldable-met-breder-scherm.html</link>

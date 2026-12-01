@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 01 Dec 2026 13:07:01 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 13:37:05 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,26 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Foto's tonen Motorola Razr Flex-foldable met breder scherm</title>
+    <link>https://tweakers.net/nieuws/255126/fotos-tonen-motorola-razr-flex-foldable-met-breder-scherm.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255126</guid>
+    <pubDate>Tue, 01 Dec 2026 14:34:28 +0100</pubDate>
+    <description>Android Headlines heeft de eerste echte foto's van Motorola's aanstaande Razr Flex-foldable gepubliceerd. Die telefoon krijgt een breed scherm, net als bijvoorbeeld de iPhone Duo en Galaxy Z Fold8. De releasedatum van het toestel is nog niet bekend; vermoedelijk verschijnt hij begin 2027.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255126/fotos-tonen-motorola-razr-flex-foldable-met-breder-scherm.html#reacties</comments>
+  </item>
+  <item>
+    <title>IFixit: Europese spelers kunnen Switch 2-accu na revisie makkelijker vervangen</title>
+    <link>https://tweakers.net/nieuws/255106/ifixit-europese-spelers-kunnen-switch-2-accu-na-revisie-makkelijker-vervangen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255106</guid>
+    <pubDate>Tue, 01 Dec 2026 14:29:24 +0100</pubDate>
+    <description>Volgens reparatiewebsite iFixit kunnen eigenaren van het nieuwe Nintendo Switch 2-model de accu van de gameconsole makkelijker vervangen. Dat was ook de bedoeling van het nieuwe model. Volgend jaar treedt er in de EU een nieuwe wet in werking die makkelijk vervangbare accu's voor draagbare elektronica verplicht.</description>
+    <dc:creator>Lumen Heijdendael</dc:creator>
+    <category>Nieuws / Gaming / Consoles</category>
+    <comments>https://tweakers.net/nieuws/255106/ifixit-europese-spelers-kunnen-switch-2-accu-na-revisie-makkelijker-vervangen.html#reacties</comments>
+  </item>
   <item>
     <title>'Nvidia maakt interne releaseplanning voor RTX 60-gpu's, niet duidelijk wanneer'</title>
     <link>https://tweakers.net/nieuws/255122/nvidia-maakt-interne-releaseplanning-voor-rtx-60-gpus-niet-duidelijk-wanneer.html</link>

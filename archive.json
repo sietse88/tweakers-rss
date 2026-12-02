@@ -87,28 +87,6 @@
   "pubDate": "Tue, 03 Nov 2026 13:00:00 +0100",
   "title": "Gamingsmartphone Redmagic 12 Pro heeft bumpers en waterkoeling"
  },
- "https://tweakers.net/nieuws/254024": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / IT Pro / E-commerce",
-  "comments": "https://tweakers.net/nieuws/254024/openai-laat-chatgpt-gebruik-vanaf-december-meetellen-voor-codex-limiet.html#reacties",
-  "description": "OpenAI telt ChatGPT-gebruik vanaf december mee voor de gebruikslimieten van zijn programmeerhulp Codex. Daarnaast stelt het grenzen aan het aantal betaalde ChatGPT-accounts per apparaat en per betaalkaart. Gebruikers kunnen extra tegoed kopen voor bestaande accounts.",
-  "first": "Mon, 02 Nov 2026 07:49:20 +0000",
-  "guid": "https://tweakers.net/nieuws/254024",
-  "link": "https://tweakers.net/nieuws/254024/openai-laat-chatgpt-gebruik-vanaf-december-meetellen-voor-codex-limiet.html",
-  "pubDate": "Mon, 02 Nov 2026 08:39:36 +0100",
-  "title": "OpenAI laat ChatGPT-gebruik vanaf december meetellen voor Codex-limiet"
- },
- "https://tweakers.net/nieuws/254028": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / IT Pro / Netwerk en systeembeheer",
-  "comments": "https://tweakers.net/nieuws/254028/oekrainers-krijgen-na-hack-valse-meldingen-over-nucleaire-aanval.html#reacties",
-  "description": "Het luchtalarmsysteem van Oekraïne is zondagavond gehackt, waardoor sirenes ten onrechte afgaan en de officiële luchtalarmapp valse meldingen geeft. De meldingen waarschuwen voor nucleaire en chemische aanvallen en voor straatgevechten in de hoofdstad Kyiv. Dit meldt de Oekraïense luchtmacht.",
-  "first": "Mon, 02 Nov 2026 08:34:28 +0000",
-  "guid": "https://tweakers.net/nieuws/254028",
-  "link": "https://tweakers.net/nieuws/254028/oekrainers-krijgen-na-hack-valse-meldingen-over-nucleaire-aanval.html",
-  "pubDate": "Mon, 02 Nov 2026 09:16:08 +0100",
-  "title": "Oekraïners krijgen na hack valse meldingen over nucleaire aanval"
- },
  "https://tweakers.net/nieuws/254030": {
   "author": "Jasper Bakker",
   "category": "Nieuws / Computers / Besturingssystemen",
@@ -130,28 +108,6 @@
   "link": "https://tweakers.net/nieuws/254032/rocky-linux-maker-bouwt-met-ai-in-elf-dagen-linux-compatibele-kernel.html",
   "pubDate": "Mon, 02 Nov 2026 15:36:05 +0100",
   "title": "Rocky Linux-maker bouwt met AI in elf dagen Linux-compatibele kernel"
- },
- "https://tweakers.net/nieuws/254034": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / IT Pro / Netwerk en systeembeheer",
-  "comments": "https://tweakers.net/nieuws/254034/hackers-verhogen-op-afstand-koeltemperaturen-bij-belgische-supermarkten.html#reacties",
-  "description": "Aanvallers hebben maandagochtend diepvriezers en koelkasten in Belgische supermarkten van Delhaize en Carrefour gehackt en daarbij de temperaturen verhoogd. Naast zeker 40 winkels van Delhaize en 15 winkels van Carrefour zijn ook slagerijen in België geraakt.",
-  "first": "Mon, 02 Nov 2026 09:49:38 +0000",
-  "guid": "https://tweakers.net/nieuws/254034",
-  "link": "https://tweakers.net/nieuws/254034/hackers-verhogen-op-afstand-koeltemperaturen-bij-belgische-supermarkten.html",
-  "pubDate": "Mon, 02 Nov 2026 10:31:42 +0100",
-  "title": "Hackers verhogen op afstand koeltemperaturen bij Belgische supermarkten"
- },
- "https://tweakers.net/nieuws/254038": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / IT Pro / Netwerk en systeembeheer",
-  "comments": "https://tweakers.net/nieuws/254038/hackers-verhogen-koeltemperaturen-ook-bij-luxemburgse-en-zweedse-supermarkten.html#reacties",
-  "description": "De hackaanval van maandagochtend op vries- en koelsystemen in supermarkten en slagerijen bleef niet beperkt tot België, maar trof ook supermarkten en slagerijen in Luxemburg en Zweden. Koeltemperaturen werden verhoogd in winkels van Delhaize, Carrefour, Spar, ICA en Coop. De schade loopt al in de tonnen.",
-  "first": "Mon, 02 Nov 2026 11:19:46 +0000",
-  "guid": "https://tweakers.net/nieuws/254038",
-  "link": "https://tweakers.net/nieuws/254038/hackers-verhogen-koeltemperaturen-ook-bij-luxemburgse-en-zweedse-supermarkten.html",
-  "pubDate": "Mon, 02 Nov 2026 12:11:27 +0100",
-  "title": "Hackers verhogen koeltemperaturen ook bij Luxemburgse en Zweedse supermarkten"
  },
  "https://tweakers.net/nieuws/254040": {
   "author": "Jasper Bakker",
@@ -4982,6 +4938,116 @@
   "pubDate": "Tue, 01 Dec 2026 17:32:42 +0100",
   "title": "Topman OpenAI kopieerde volgens Apple voor vertrek tienduizenden documenten"
  },
+ "https://tweakers.net/nieuws/255152": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Computers / Beveiliging en antivirus",
+  "comments": "https://tweakers.net/nieuws/255152/gegevens-klanten-hema-en-hornbach-zijn-gelekt-door-hack-server-toeleverancier.html#reacties",
+  "description": "Gegevens van klanten van de Nederlanse takken van HEMA en Hornbach zijn uitgelekt in een hack van een server van Bazaarvoice, een bedrijf dat klanten na de bestelling mailt om feedback daarover. Exacte orders, wachtwoorden en betaalgegevens zaten er niet tussen.",
+  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
+  "guid": "https://tweakers.net/nieuws/255152",
+  "link": "https://tweakers.net/nieuws/255152/gegevens-klanten-hema-en-hornbach-zijn-gelekt-door-hack-server-toeleverancier.html",
+  "pubDate": "Tue, 01 Dec 2026 19:24:00 +0100",
+  "title": "Gegevens klanten HEMA en Hornbach zijn gelekt door hack server toeleverancier"
+ },
+ "https://tweakers.net/nieuws/255154": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / IT Pro / Politiek en recht",
+  "comments": "https://tweakers.net/nieuws/255154/app-moet-wachttijden-bij-europese-grens-korter-maken-door-checks-vooraf-te-doen.html#reacties",
+  "description": "Nederlanders, Belgen en andere EU-burgers kunnen hun wachttijd aan de grens verkorten door vooraf in een app aan te geven dat zij de EU tijdelijk verlaten of juist terugkomen. Daardoor kunnen grensbewakers controles die nu bij de grens plaatsvinden al vooraf doen.",
+  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
+  "guid": "https://tweakers.net/nieuws/255154",
+  "link": "https://tweakers.net/nieuws/255154/app-moet-wachttijden-bij-europese-grens-korter-maken-door-checks-vooraf-te-doen.html",
+  "pubDate": "Tue, 01 Dec 2026 20:41:00 +0100",
+  "title": "App moet wachttijden bij Europese grens korter maken door checks vooraf te doen"
+ },
+ "https://tweakers.net/nieuws/255156": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Tablets en telefoons / Smartphones",
+  "comments": "https://tweakers.net/nieuws/255156/russische-app-vkontakte-vermomde-zich-als-huisdierapp-na-app-store-blokkade.html#reacties",
+  "description": "VKontakte, het grootste sociale netwerk van Rusland, heeft geprobeerd zijn app terug te krijgen op iOS na een blokkade eerder dit jaar. Dat deed het bedrijf door de app te vermommen als app voor eigenaren van huisdieren.",
+  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
+  "guid": "https://tweakers.net/nieuws/255156",
+  "link": "https://tweakers.net/nieuws/255156/russische-app-vkontakte-vermomde-zich-als-huisdierapp-na-app-store-blokkade.html",
+  "pubDate": "Tue, 01 Dec 2026 19:54:01 +0100",
+  "title": "Russische app VKontakte vermomde zich als huisdierapp na App Store-blokkade"
+ },
+ "https://tweakers.net/nieuws/255158": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Tablets en telefoons / Smartphones",
+  "comments": "https://tweakers.net/nieuws/255158/google-geeft-kinderaccountbeheersoftware-family-link-ingebouwde-ai-chatbot.html#reacties",
+  "description": "Google heeft een AI-chatbot in Family Link gezet. De Gemini-integratie maakt het mogelijk om in natuurlijke taal te vragen hoeveel schermtijd een kind heeft gehad of om de beheertools van de software te gebruiken.",
+  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
+  "guid": "https://tweakers.net/nieuws/255158",
+  "link": "https://tweakers.net/nieuws/255158/google-geeft-kinderaccountbeheersoftware-family-link-ingebouwde-ai-chatbot.html",
+  "pubDate": "Tue, 01 Dec 2026 20:12:00 +0100",
+  "title": "Google geeft kinderaccountbeheersoftware Family Link ingebouwde AI-chatbot"
+ },
+ "https://tweakers.net/nieuws/255162": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Beeld en geluid / Thermostaten",
+  "comments": "https://tweakers.net/nieuws/255162/ikea-radiatorknop-met-matter-komt-uit-in-nederland-en-is-alleen-fysiek-te-koop.html#reacties",
+  "description": "IKEA heeft de met Matter uitgeruste radiatorknop Liljebagge nadat die beschikbaar was in België ook in Nederland in winkels gelegd. De knop ligt in diverse vestigingen in Nederland, zo melden Tweakers op GoT. Per vestiging zijn er honderden op voorraad.",
+  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
+  "guid": "https://tweakers.net/nieuws/255162",
+  "link": "https://tweakers.net/nieuws/255162/ikea-radiatorknop-met-matter-komt-uit-in-nederland-en-is-alleen-fysiek-te-koop.html",
+  "pubDate": "Tue, 01 Dec 2026 21:05:00 +0100",
+  "title": "IKEA-radiatorknop met Matter komt uit in Nederland en is alleen fysiek te koop"
+ },
+ "https://tweakers.net/nieuws/255164": {
+  "author": "Jasper Bakker",
+  "category": "Nieuws / IT Pro / Netwerk en systeembeheer",
+  "comments": "https://tweakers.net/nieuws/255164/365-storing-kan-microsoft-tot-een-half-miljard-dollar-aan-compensatie-kosten.html#reacties",
+  "description": "De grote cloudstoring die in november Microsoft 365-diensten als Outlook en Teams raakte, kan Microsoft bijna 500 miljoen dollar aan verloren omzet kosten. Het gaat om cloudtegoed waarop zakelijke klanten recht hebben omdat Microsoft het contractueel verplichte serviceniveau niet haalde.",
+  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
+  "guid": "https://tweakers.net/nieuws/255164",
+  "link": "https://tweakers.net/nieuws/255164/365-storing-kan-microsoft-tot-een-half-miljard-dollar-aan-compensatie-kosten.html",
+  "pubDate": "Wed, 02 Dec 2026 08:03:12 +0100",
+  "title": "365-storing kan Microsoft tot een half miljard dollar aan compensatie kosten"
+ },
+ "https://tweakers.net/nieuws/255166": {
+  "author": "Jasper Bakker",
+  "category": "Nieuws / IT Pro / Bedrijfsnieuws",
+  "comments": "https://tweakers.net/nieuws/255166/onbekende-partij-biedt-10-miljoen-dollar-voor-chatdata-character-punt-ai-gebruikers.html#reacties",
+  "description": "Een anonieme bieder wil via een tussenpartij 10 miljoen dollar betalen voor de gebruikersdata van Character.AI. Dat AI-bedrijf vroeg in oktober faillissement aan en zocht een koper. Het bedrijf lijkt geen koper te hebben gevonden, maar er is wel interesse in de data van zijn 21 miljoen Amerikaanse gebruikersaccounts.",
+  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
+  "guid": "https://tweakers.net/nieuws/255166",
+  "link": "https://tweakers.net/nieuws/255166/onbekende-partij-biedt-10-miljoen-dollar-voor-chatdata-character-punt-ai-gebruikers.html",
+  "pubDate": "Wed, 02 Dec 2026 10:13:43 +0100",
+  "title": "Onbekende partij biedt 10 miljoen dollar voor chatdata Character.AI-gebruikers"
+ },
+ "https://tweakers.net/nieuws/255170": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / Beeld en geluid / Smarthome",
+  "comments": "https://tweakers.net/nieuws/255170/home-assistant-stopt-met-opnemen-van-integraties-van-externe-ontwikkelaars.html#reacties",
+  "description": "Home Assistant neemt standaard geen nieuwe integraties van derde partijen meer op. Ontwikkelaars die zelf apps maken voor het smarthomeplatform kunnen die voortaan alleen nog in de Marketplace publiceren.",
+  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
+  "guid": "https://tweakers.net/nieuws/255170",
+  "link": "https://tweakers.net/nieuws/255170/home-assistant-stopt-met-opnemen-van-integraties-van-externe-ontwikkelaars.html",
+  "pubDate": "Wed, 02 Dec 2026 11:34:38 +0100",
+  "title": "Home Assistant stopt met opnemen van integraties van externe ontwikkelaars"
+ },
+ "https://tweakers.net/nieuws/255174": {
+  "author": "Yannick Spinner",
+  "category": "Nieuws / Computers / Processors",
+  "comments": "https://tweakers.net/nieuws/255174/huang-geeft-onder-ede-toch-toe-dat-er-nvidia-chips-naar-china-zijn-doorgesluisd.html#reacties",
+  "description": "Jensen Huang geeft onder ede tegenover het Amerikaanse Congres toch toe dat er Nvidia-chips naar China zijn doorgesluisd. In zijn openingsstatement zei hij nog dat dit 'naar mijn beste weten' niet gebeurde. De Nvidia-ceo moet zich verantwoorden omdat het bedrijf mogelijk Amerikaanse exportrestricties heeft geschonden.",
+  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
+  "guid": "https://tweakers.net/nieuws/255174",
+  "link": "https://tweakers.net/nieuws/255174/huang-geeft-onder-ede-toch-toe-dat-er-nvidia-chips-naar-china-zijn-doorgesluisd.html",
+  "pubDate": "Wed, 02 Dec 2026 09:57:48 +0100",
+  "title": "Huang geeft onder ede toch toe dat er Nvidia-chips naar China zijn doorgesluisd"
+ },
+ "https://tweakers.net/nieuws/255176": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / IT Pro / Economie en maatschappij",
+  "comments": "https://tweakers.net/nieuws/255176/liberty-global-heeft-zendmasten-van-vodafoneziggo-en-telenet-volledig-verkocht.html#reacties",
+  "description": "VodafoneZiggo's moederbedrijf Liberty Global heeft de zendmasten van de provider definitief verkocht aan een aantal investeringsmaatschappijen. Liberty maakte eerder dit jaar al bekend dat te willen doen om geld op te halen voor het afstoten van Ziggo Group. De verkoop is nu afgerond.",
+  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
+  "guid": "https://tweakers.net/nieuws/255176",
+  "link": "https://tweakers.net/nieuws/255176/liberty-global-heeft-zendmasten-van-vodafoneziggo-en-telenet-volledig-verkocht.html",
+  "pubDate": "Wed, 02 Dec 2026 11:50:56 +0100",
+  "title": "Liberty Global heeft zendmasten van VodafoneZiggo en Telenet volledig verkocht"
+ },
  "https://tweakers.net/reviews/15416": {
   "author": "Dennis de Vries",
   "category": "Review / Tablets en telefoons / Tablets",
@@ -5454,6 +5520,17 @@
   "link": "https://tweakers.net/reviews/15644/black-friday-tv-deals-de-beste-deals-volgens-de-redactie-en-community.html",
   "pubDate": "Mon, 23 Nov 2026 09:30:00 +0100",
   "title": ".Deals - Black Friday-tv-deals - De beste deals volgens de redactie en community"
+ },
+ "https://tweakers.net/reviews/15646": {
+  "author": "Jelle Stuip",
+  "category": "Quicktest / Computers / Laptops",
+  "comments": "https://tweakers.net/reviews/15646/lenovo-legion-5-goede-instapgaming-voor-een-stevige-duit.html#reacties",
+  "description": "Voor een laptop met een RTX 5060-videokaart is de Legion best aan de prijs, maar maakt dat hem ook beter?",
+  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
+  "guid": "https://tweakers.net/reviews/15646",
+  "link": "https://tweakers.net/reviews/15646/lenovo-legion-5-goede-instapgaming-voor-een-stevige-duit.html",
+  "pubDate": "Wed, 02 Dec 2026 06:00:00 +0100",
+  "title": "Quicktest - Lenovo Legion 5 - Goede instapgaming voor een stevige duit"
  },
  "https://tweakers.net/reviews/15648": {
   "author": "Friso Weijers",

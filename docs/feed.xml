@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 01 Dec 2026 17:37:35 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 11:15:56 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,116 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Liberty Global heeft zendmasten van VodafoneZiggo en Telenet volledig verkocht</title>
+    <link>https://tweakers.net/nieuws/255176/liberty-global-heeft-zendmasten-van-vodafoneziggo-en-telenet-volledig-verkocht.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255176</guid>
+    <pubDate>Wed, 02 Dec 2026 11:50:56 +0100</pubDate>
+    <description>VodafoneZiggo's moederbedrijf Liberty Global heeft de zendmasten van de provider definitief verkocht aan een aantal investeringsmaatschappijen. Liberty maakte eerder dit jaar al bekend dat te willen doen om geld op te halen voor het afstoten van Ziggo Group. De verkoop is nu afgerond.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/255176/liberty-global-heeft-zendmasten-van-vodafoneziggo-en-telenet-volledig-verkocht.html#reacties</comments>
+  </item>
+  <item>
+    <title>Home Assistant stopt met opnemen van integraties van externe ontwikkelaars</title>
+    <link>https://tweakers.net/nieuws/255170/home-assistant-stopt-met-opnemen-van-integraties-van-externe-ontwikkelaars.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255170</guid>
+    <pubDate>Wed, 02 Dec 2026 11:34:38 +0100</pubDate>
+    <description>Home Assistant neemt standaard geen nieuwe integraties van derde partijen meer op. Ontwikkelaars die zelf apps maken voor het smarthomeplatform kunnen die voortaan alleen nog in de Marketplace publiceren.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Beeld en geluid / Smarthome</category>
+    <comments>https://tweakers.net/nieuws/255170/home-assistant-stopt-met-opnemen-van-integraties-van-externe-ontwikkelaars.html#reacties</comments>
+  </item>
+  <item>
+    <title>Onbekende partij biedt 10 miljoen dollar voor chatdata Character.AI-gebruikers</title>
+    <link>https://tweakers.net/nieuws/255166/onbekende-partij-biedt-10-miljoen-dollar-voor-chatdata-character-punt-ai-gebruikers.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255166</guid>
+    <pubDate>Wed, 02 Dec 2026 10:13:43 +0100</pubDate>
+    <description>Een anonieme bieder wil via een tussenpartij 10 miljoen dollar betalen voor de gebruikersdata van Character.AI. Dat AI-bedrijf vroeg in oktober faillissement aan en zocht een koper. Het bedrijf lijkt geen koper te hebben gevonden, maar er is wel interesse in de data van zijn 21 miljoen Amerikaanse gebruikersaccounts.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255166/onbekende-partij-biedt-10-miljoen-dollar-voor-chatdata-character-punt-ai-gebruikers.html#reacties</comments>
+  </item>
+  <item>
+    <title>Huang geeft onder ede toch toe dat er Nvidia-chips naar China zijn doorgesluisd</title>
+    <link>https://tweakers.net/nieuws/255174/huang-geeft-onder-ede-toch-toe-dat-er-nvidia-chips-naar-china-zijn-doorgesluisd.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255174</guid>
+    <pubDate>Wed, 02 Dec 2026 09:57:48 +0100</pubDate>
+    <description>Jensen Huang geeft onder ede tegenover het Amerikaanse Congres toch toe dat er Nvidia-chips naar China zijn doorgesluisd. In zijn openingsstatement zei hij nog dat dit 'naar mijn beste weten' niet gebeurde. De Nvidia-ceo moet zich verantwoorden omdat het bedrijf mogelijk Amerikaanse exportrestricties heeft geschonden.</description>
+    <dc:creator>Yannick Spinner</dc:creator>
+    <category>Nieuws / Computers / Processors</category>
+    <comments>https://tweakers.net/nieuws/255174/huang-geeft-onder-ede-toch-toe-dat-er-nvidia-chips-naar-china-zijn-doorgesluisd.html#reacties</comments>
+  </item>
+  <item>
+    <title>365-storing kan Microsoft tot een half miljard dollar aan compensatie kosten</title>
+    <link>https://tweakers.net/nieuws/255164/365-storing-kan-microsoft-tot-een-half-miljard-dollar-aan-compensatie-kosten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255164</guid>
+    <pubDate>Wed, 02 Dec 2026 08:03:12 +0100</pubDate>
+    <description>De grote cloudstoring die in november Microsoft 365-diensten als Outlook en Teams raakte, kan Microsoft bijna 500 miljoen dollar aan verloren omzet kosten. Het gaat om cloudtegoed waarop zakelijke klanten recht hebben omdat Microsoft het contractueel verplichte serviceniveau niet haalde.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
+    <comments>https://tweakers.net/nieuws/255164/365-storing-kan-microsoft-tot-een-half-miljard-dollar-aan-compensatie-kosten.html#reacties</comments>
+  </item>
+  <item>
+    <title>Quicktest - Lenovo Legion 5 - Goede instapgaming voor een stevige duit</title>
+    <link>https://tweakers.net/reviews/15646/lenovo-legion-5-goede-instapgaming-voor-een-stevige-duit.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15646</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+    <description>Voor een laptop met een RTX 5060-videokaart is de Legion best aan de prijs, maar maakt dat hem ook beter?</description>
+    <dc:creator>Jelle Stuip</dc:creator>
+    <category>Quicktest / Computers / Laptops</category>
+    <comments>https://tweakers.net/reviews/15646/lenovo-legion-5-goede-instapgaming-voor-een-stevige-duit.html#reacties</comments>
+  </item>
+  <item>
+    <title>IKEA-radiatorknop met Matter komt uit in Nederland en is alleen fysiek te koop</title>
+    <link>https://tweakers.net/nieuws/255162/ikea-radiatorknop-met-matter-komt-uit-in-nederland-en-is-alleen-fysiek-te-koop.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255162</guid>
+    <pubDate>Tue, 01 Dec 2026 21:05:00 +0100</pubDate>
+    <description>IKEA heeft de met Matter uitgeruste radiatorknop Liljebagge nadat die beschikbaar was in België ook in Nederland in winkels gelegd. De knop ligt in diverse vestigingen in Nederland, zo melden Tweakers op GoT. Per vestiging zijn er honderden op voorraad.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Beeld en geluid / Thermostaten</category>
+    <comments>https://tweakers.net/nieuws/255162/ikea-radiatorknop-met-matter-komt-uit-in-nederland-en-is-alleen-fysiek-te-koop.html#reacties</comments>
+  </item>
+  <item>
+    <title>App moet wachttijden bij Europese grens korter maken door checks vooraf te doen</title>
+    <link>https://tweakers.net/nieuws/255154/app-moet-wachttijden-bij-europese-grens-korter-maken-door-checks-vooraf-te-doen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255154</guid>
+    <pubDate>Tue, 01 Dec 2026 20:41:00 +0100</pubDate>
+    <description>Nederlanders, Belgen en andere EU-burgers kunnen hun wachttijd aan de grens verkorten door vooraf in een app aan te geven dat zij de EU tijdelijk verlaten of juist terugkomen. Daardoor kunnen grensbewakers controles die nu bij de grens plaatsvinden al vooraf doen.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255154/app-moet-wachttijden-bij-europese-grens-korter-maken-door-checks-vooraf-te-doen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Google geeft kinderaccountbeheersoftware Family Link ingebouwde AI-chatbot</title>
+    <link>https://tweakers.net/nieuws/255158/google-geeft-kinderaccountbeheersoftware-family-link-ingebouwde-ai-chatbot.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255158</guid>
+    <pubDate>Tue, 01 Dec 2026 20:12:00 +0100</pubDate>
+    <description>Google heeft een AI-chatbot in Family Link gezet. De Gemini-integratie maakt het mogelijk om in natuurlijke taal te vragen hoeveel schermtijd een kind heeft gehad of om de beheertools van de software te gebruiken.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255158/google-geeft-kinderaccountbeheersoftware-family-link-ingebouwde-ai-chatbot.html#reacties</comments>
+  </item>
+  <item>
+    <title>Russische app VKontakte vermomde zich als huisdierapp na App Store-blokkade</title>
+    <link>https://tweakers.net/nieuws/255156/russische-app-vkontakte-vermomde-zich-als-huisdierapp-na-app-store-blokkade.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255156</guid>
+    <pubDate>Tue, 01 Dec 2026 19:54:01 +0100</pubDate>
+    <description>VKontakte, het grootste sociale netwerk van Rusland, heeft geprobeerd zijn app terug te krijgen op iOS na een blokkade eerder dit jaar. Dat deed het bedrijf door de app te vermommen als app voor eigenaren van huisdieren.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255156/russische-app-vkontakte-vermomde-zich-als-huisdierapp-na-app-store-blokkade.html#reacties</comments>
+  </item>
+  <item>
+    <title>Gegevens klanten HEMA en Hornbach zijn gelekt door hack server toeleverancier</title>
+    <link>https://tweakers.net/nieuws/255152/gegevens-klanten-hema-en-hornbach-zijn-gelekt-door-hack-server-toeleverancier.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255152</guid>
+    <pubDate>Tue, 01 Dec 2026 19:24:00 +0100</pubDate>
+    <description>Gegevens van klanten van de Nederlanse takken van HEMA en Hornbach zijn uitgelekt in een hack van een server van Bazaarvoice, een bedrijf dat klanten na de bestelling mailt om feedback daarover. Exacte orders, wachtwoorden en betaalgegevens zaten er niet tussen.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255152/gegevens-klanten-hema-en-hornbach-zijn-gelekt-door-hack-server-toeleverancier.html#reacties</comments>
+  </item>
   <item>
     <title>Topman OpenAI kopieerde volgens Apple voor vertrek tienduizenden documenten</title>
     <link>https://tweakers.net/nieuws/255146/topman-openai-kopieerde-volgens-apple-voor-vertrek-tienduizenden-documenten.html</link>
@@ -5064,46 +5174,6 @@
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / IT Pro / Marktontwikkelingen</category>
     <comments>https://tweakers.net/nieuws/254040/campagne-waarschuwt-voor-misleiding-met-thuisbatterijen-tot-50000-euro.html#reacties</comments>
-  </item>
-  <item>
-    <title>Hackers verhogen koeltemperaturen ook bij Luxemburgse en Zweedse supermarkten</title>
-    <link>https://tweakers.net/nieuws/254038/hackers-verhogen-koeltemperaturen-ook-bij-luxemburgse-en-zweedse-supermarkten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254038</guid>
-    <pubDate>Mon, 02 Nov 2026 12:11:27 +0100</pubDate>
-    <description>De hackaanval van maandagochtend op vries- en koelsystemen in supermarkten en slagerijen bleef niet beperkt tot België, maar trof ook supermarkten en slagerijen in Luxemburg en Zweden. Koeltemperaturen werden verhoogd in winkels van Delhaize, Carrefour, Spar, ICA en Coop. De schade loopt al in de tonnen.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
-    <comments>https://tweakers.net/nieuws/254038/hackers-verhogen-koeltemperaturen-ook-bij-luxemburgse-en-zweedse-supermarkten.html#reacties</comments>
-  </item>
-  <item>
-    <title>Hackers verhogen op afstand koeltemperaturen bij Belgische supermarkten</title>
-    <link>https://tweakers.net/nieuws/254034/hackers-verhogen-op-afstand-koeltemperaturen-bij-belgische-supermarkten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254034</guid>
-    <pubDate>Mon, 02 Nov 2026 10:31:42 +0100</pubDate>
-    <description>Aanvallers hebben maandagochtend diepvriezers en koelkasten in Belgische supermarkten van Delhaize en Carrefour gehackt en daarbij de temperaturen verhoogd. Naast zeker 40 winkels van Delhaize en 15 winkels van Carrefour zijn ook slagerijen in België geraakt.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
-    <comments>https://tweakers.net/nieuws/254034/hackers-verhogen-op-afstand-koeltemperaturen-bij-belgische-supermarkten.html#reacties</comments>
-  </item>
-  <item>
-    <title>Oekraïners krijgen na hack valse meldingen over nucleaire aanval</title>
-    <link>https://tweakers.net/nieuws/254028/oekrainers-krijgen-na-hack-valse-meldingen-over-nucleaire-aanval.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254028</guid>
-    <pubDate>Mon, 02 Nov 2026 09:16:08 +0100</pubDate>
-    <description>Het luchtalarmsysteem van Oekraïne is zondagavond gehackt, waardoor sirenes ten onrechte afgaan en de officiële luchtalarmapp valse meldingen geeft. De meldingen waarschuwen voor nucleaire en chemische aanvallen en voor straatgevechten in de hoofdstad Kyiv. Dit meldt de Oekraïense luchtmacht.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
-    <comments>https://tweakers.net/nieuws/254028/oekrainers-krijgen-na-hack-valse-meldingen-over-nucleaire-aanval.html#reacties</comments>
-  </item>
-  <item>
-    <title>OpenAI laat ChatGPT-gebruik vanaf december meetellen voor Codex-limiet</title>
-    <link>https://tweakers.net/nieuws/254024/openai-laat-chatgpt-gebruik-vanaf-december-meetellen-voor-codex-limiet.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254024</guid>
-    <pubDate>Mon, 02 Nov 2026 08:39:36 +0100</pubDate>
-    <description>OpenAI telt ChatGPT-gebruik vanaf december mee voor de gebruikslimieten van zijn programmeerhulp Codex. Daarnaast stelt het grenzen aan het aantal betaalde ChatGPT-accounts per apparaat en per betaalkaart. Gebruikers kunnen extra tegoed kopen voor bestaande accounts.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / E-commerce</category>
-    <comments>https://tweakers.net/nieuws/254024/openai-laat-chatgpt-gebruik-vanaf-december-meetellen-voor-codex-limiet.html#reacties</comments>
   </item>
 </channel>
 </rss>

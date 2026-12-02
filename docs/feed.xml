@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 02 Dec 2026 12:16:03 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 12:46:05 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -5184,16 +5184,6 @@
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
     <comments>https://tweakers.net/nieuws/254042/hackers-verhogen-ook-temperatuur-van-koelsystemen-bij-17-nederlandse-winkels.html#reacties</comments>
-  </item>
-  <item>
-    <title>Campagne waarschuwt voor misleiding met thuisbatterijen tot 50.000 euro</title>
-    <link>https://tweakers.net/nieuws/254040/campagne-waarschuwt-voor-misleiding-met-thuisbatterijen-tot-50000-euro.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254040</guid>
-    <pubDate>Mon, 02 Nov 2026 13:35:30 +0100</pubDate>
-    <description>Maandag 2 november start een campagne die Nederlandse consumenten waarschuwt voor misleidende verkopers die thuisbatterijen, zonnepanelen, warmtepompen en verduurzamingsadvies aanbieden. Zij misleiden mensen over terugverdientijden en zadelen hen soms op met thuisbatterijen van tienduizenden euro's.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Marktontwikkelingen</category>
-    <comments>https://tweakers.net/nieuws/254040/campagne-waarschuwt-voor-misleiding-met-thuisbatterijen-tot-50000-euro.html#reacties</comments>
   </item>
 </channel>
 </rss>

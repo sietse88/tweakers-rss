@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 02 Dec 2026 16:16:35 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 16:31:37 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Epic Games brengt Fortnite uit voor Linux, maar niet voor Steam Deck</title>
+    <link>https://tweakers.net/nieuws/255200/epic-games-brengt-fortnite-uit-voor-linux-maar-niet-voor-steam-deck.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255200</guid>
+    <pubDate>Wed, 02 Dec 2026 17:19:31 +0100</pubDate>
+    <description>Epic Games heeft een bètaversie van Fortnite uitgebracht voor Linux. Deze werkt in elk geval op distro's als Bazzite, CachyOS, Fedora, Omarchy en Ubuntu. De game werkt niet op SteamOS, maar dat ligt volgens Epic aan Valve.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255200/epic-games-brengt-fortnite-uit-voor-linux-maar-niet-voor-steam-deck.html#reacties</comments>
+  </item>
   <item>
     <title>Rekenkamer: Nederlandse overheid beschermt data van burgers niet goed genoeg</title>
     <link>https://tweakers.net/nieuws/255196/rekenkamer-nederlandse-overheid-beschermt-data-van-burgers-niet-goed-genoeg.html</link>

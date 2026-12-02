@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 02 Dec 2026 12:46:05 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 13:16:09 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Google dicht recordaantal van 229 lekken in Chrome, waarvan 21 Kritiek</title>
+    <link>https://tweakers.net/nieuws/255184/google-dicht-recordaantal-van-229-lekken-in-chrome-waarvan-21-kritiek.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255184</guid>
+    <pubDate>Wed, 02 Dec 2026 14:02:59 +0100</pubDate>
+    <description>Google heeft opnieuw meer bugs in Chrome gerepareerd dan ooit tevoren. De recentste beveiligingsupdate bevat 229 patches, waarvan 21 voor lekken met de classificatie Kritiek. Ook dat laatste is een record. Het merendeel van de bugs bestaat uit use-after-free-bugs die door onderzoekers van Anthropic zijn ontdekt.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Browsers</category>
+    <comments>https://tweakers.net/nieuws/255184/google-dicht-recordaantal-van-229-lekken-in-chrome-waarvan-21-kritiek.html#reacties</comments>
+  </item>
   <item>
     <title>Hack op veelgebruikt restaurantreserveringsplatform zorgt voor phishingaanvallen</title>
     <link>https://tweakers.net/nieuws/255178/hack-op-veelgebruikt-restaurantreserveringsplatform-zorgt-voor-phishingaanvallen.html</link>

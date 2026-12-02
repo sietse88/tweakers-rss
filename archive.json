@@ -5059,6 +5059,17 @@
   "pubDate": "Wed, 02 Dec 2026 12:27:25 +0100",
   "title": "Activisten maken alle bekende Snowden-documenten in een archief beschikbaar"
  },
+ "https://tweakers.net/nieuws/255184": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / Computers / Browsers",
+  "comments": "https://tweakers.net/nieuws/255184/google-dicht-recordaantal-van-229-lekken-in-chrome-waarvan-21-kritiek.html#reacties",
+  "description": "Google heeft opnieuw meer bugs in Chrome gerepareerd dan ooit tevoren. De recentste beveiligingsupdate bevat 229 patches, waarvan 21 voor lekken met de classificatie Kritiek. Ook dat laatste is een record. Het merendeel van de bugs bestaat uit use-after-free-bugs die door onderzoekers van Anthropic zijn ontdekt.",
+  "first": "Wed, 02 Dec 2026 13:16:09 +0000",
+  "guid": "https://tweakers.net/nieuws/255184",
+  "link": "https://tweakers.net/nieuws/255184/google-dicht-recordaantal-van-229-lekken-in-chrome-waarvan-21-kritiek.html",
+  "pubDate": "Wed, 02 Dec 2026 14:02:59 +0100",
+  "title": "Google dicht recordaantal van 229 lekken in Chrome, waarvan 21 Kritiek"
+ },
  "https://tweakers.net/reviews/15416": {
   "author": "Dennis de Vries",
   "category": "Review / Tablets en telefoons / Tablets",

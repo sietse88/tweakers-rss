@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 02 Dec 2026 15:01:26 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 15:16:29 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -26,14 +26,14 @@
     <comments>https://tweakers.net/nieuws/255188/take-two-laat-ruim-7800-github-repos-met-pc-ports-van-gta-vi-offline-halen.html#reacties</comments>
   </item>
   <item>
-    <title>Oud-marechaussee krijgt zes maanden cel voor cryptodiefstal via politiesysteem</title>
-    <link>https://tweakers.net/nieuws/255190/oud-marechaussee-krijgt-zes-maanden-cel-voor-cryptodiefstal-via-politiesysteem.html</link>
+    <title>Oud-marechaussee krijgt celstraf voor cryptodiefstal met code uit politiesysteem</title>
+    <link>https://tweakers.net/nieuws/255190/oud-marechaussee-krijgt-celstraf-voor-cryptodiefstal-met-code-uit-politiesysteem.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255190</guid>
     <pubDate>Wed, 02 Dec 2026 15:21:36 +0100</pubDate>
     <description>Een voormalig opsporingsambtenaar van de Koninklijke Marechaussee moet zes maanden de cel in omdat hij ruim 6000 euro aan cryptovaluta had gestolen van een reiziger op Schiphol. De voormalige medewerker vond de herstelcode van de cryptowallet in de politiesystemen. Het Openbaar Ministerie eiste eerder al een half jaar celstraf.</description>
     <dc:creator>Hayte Hugo</dc:creator>
     <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/255190/oud-marechaussee-krijgt-zes-maanden-cel-voor-cryptodiefstal-via-politiesysteem.html#reacties</comments>
+    <comments>https://tweakers.net/nieuws/255190/oud-marechaussee-krijgt-celstraf-voor-cryptodiefstal-met-code-uit-politiesysteem.html#reacties</comments>
   </item>
   <item>
     <title>Icecat sleept OpenAI voor de rechter in eerste Nederlandse scrapingzaak</title>
@@ -5174,16 +5174,6 @@
     <dc:creator>Kevin Krikhaar</dc:creator>
     <category>Nieuws / Tablets en telefoons / Mobiele abonnementen</category>
     <comments>https://tweakers.net/nieuws/254050/proximus-verhoogt-datalimieten-van-mobiele-abonnementen-meeste-tarieven-stijgen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Raspberry Pi 5 met 16GB kost na vierde verhoging ruim drie keer zoveel</title>
-    <link>https://tweakers.net/nieuws/254048/raspberry-pi-5-met-16gb-kost-na-vierde-verhoging-ruim-drie-keer-zoveel.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254048</guid>
-    <pubDate>Mon, 02 Nov 2026 16:15:43 +0100</pubDate>
-    <description>Raspberry Pi verhoogt de prijs van de 16GB-versie van de Raspberry Pi 5 voor de vierde keer in een jaar tijd. De prijs stijgt ditmaal met 80 dollar naar 385 dollar. De introductieprijs van de singleboardcomputer was 120 dollar.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Computers / Singleboardcomputers</category>
-    <comments>https://tweakers.net/nieuws/254048/raspberry-pi-5-met-16gb-kost-na-vierde-verhoging-ruim-drie-keer-zoveel.html#reacties</comments>
   </item>
 </channel>
 </rss>

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 02 Dec 2026 14:46:24 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 15:01:26 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Take-Two laat ruim 7800 GitHub-repo's met pc-ports van GTA VI offline halen</title>
+    <link>https://tweakers.net/nieuws/255188/take-two-laat-ruim-7800-github-repos-met-pc-ports-van-gta-vi-offline-halen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255188</guid>
+    <pubDate>Wed, 02 Dec 2026 15:47:51 +0100</pubDate>
+    <description>Take-Two heeft meer dan 7800 GitHub-repo's offline laten halen die pc-ports voor GTA VI aanboden. Vibecoders boeken sinds de consolerelease snel vooruitgang met illegale, maar wel werkende pc-ports. Uitgever Take-Two en Rockstar proberen die geest nu met verzoeken op grond van de DMCA terug in de fles te krijgen.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255188/take-two-laat-ruim-7800-github-repos-met-pc-ports-van-gta-vi-offline-halen.html#reacties</comments>
+  </item>
   <item>
     <title>Oud-marechaussee krijgt zes maanden cel voor cryptodiefstal via politiesysteem</title>
     <link>https://tweakers.net/nieuws/255190/oud-marechaussee-krijgt-zes-maanden-cel-voor-cryptodiefstal-via-politiesysteem.html</link>
@@ -5174,16 +5184,6 @@
     <dc:creator>Kevin Krikhaar</dc:creator>
     <category>Nieuws / Computers / Singleboardcomputers</category>
     <comments>https://tweakers.net/nieuws/254048/raspberry-pi-5-met-16gb-kost-na-vierde-verhoging-ruim-drie-keer-zoveel.html#reacties</comments>
-  </item>
-  <item>
-    <title>'Nvidia deelt nog geen RTX 5080 24GB-ontwerpen met fabrikanten'</title>
-    <link>https://tweakers.net/nieuws/254046/nvidia-deelt-nog-geen-rtx-5080-24gb-ontwerpen-met-fabrikanten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254046</guid>
-    <pubDate>Mon, 02 Nov 2026 15:50:22 +0100</pubDate>
-    <description>Er staan vraagtekens bij de release van een RTX 5080 24GB. Nvidia was volgens geruchten van plan om die in januari al beschikbaar te stellen, maar die planning lijkt toch niet haalbaar. Nvidia zou namelijk nog geen ontwerpen hebben gedeeld met videokaartmakers.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Computers / Videokaarten</category>
-    <comments>https://tweakers.net/nieuws/254046/nvidia-deelt-nog-geen-rtx-5080-24gb-ontwerpen-met-fabrikanten.html#reacties</comments>
   </item>
 </channel>
 </rss>

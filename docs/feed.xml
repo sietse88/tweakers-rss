@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 02 Dec 2026 13:31:12 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 14:01:16 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Icecat sleept OpenAI voor de rechter in eerste Nederlandse scrapingzaak</title>
+    <link>https://tweakers.net/nieuws/255186/icecat-sleept-openai-voor-de-rechter-in-eerste-nederlandse-scrapingzaak.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255186</guid>
+    <pubDate>Wed, 02 Dec 2026 14:49:13 +0100</pubDate>
+    <description>Een Nederlands bedrijf heeft voor zover bekend voor het eerst OpenAI aangeklaagd wegens het scrapen van een database en inbreuk op het auteursrecht. Het gaat om Icecat, een bedrijf dat productinformatie verkoopt aan bijvoorbeeld webwinkels. Icecat eist onder meer 155 miljoen euro van OpenAI.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255186/icecat-sleept-openai-voor-de-rechter-in-eerste-nederlandse-scrapingzaak.html#reacties</comments>
+  </item>
   <item>
     <title>Google dicht recordaantal van 229 lekken in Chrome, waarvan 21 Kritiek</title>
     <link>https://tweakers.net/nieuws/255184/google-dicht-recordaantal-van-229-lekken-in-chrome-waarvan-21-kritiek.html</link>
@@ -5174,16 +5184,6 @@
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / Computers / Besturingssystemen</category>
     <comments>https://tweakers.net/nieuws/254032/rocky-linux-maker-bouwt-met-ai-in-elf-dagen-linux-compatibele-kernel.html#reacties</comments>
-  </item>
-  <item>
-    <title>ING voegt reis-e-sim voor ruim 140 landen toe aan huidige betaalpakketten</title>
-    <link>https://tweakers.net/nieuws/254044/ing-voegt-reis-e-sim-voor-ruim-140-landen-toe-aan-huidige-betaalpakketten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254044</guid>
-    <pubDate>Mon, 02 Nov 2026 14:58:16 +0100</pubDate>
-    <description>ING biedt in Nederland voortaan e-sims met reisdatabundels aan in zijn betaalpakketten. Klanten kunnen via de ING-app extra datategoed aanschaffen. Later moet de dienst ook voor Belgische klanten beschikbaar komen.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Mobiele netwerken</category>
-    <comments>https://tweakers.net/nieuws/254044/ing-voegt-reis-e-sim-voor-ruim-140-landen-toe-aan-huidige-betaalpakketten.html#reacties</comments>
   </item>
 </channel>
 </rss>

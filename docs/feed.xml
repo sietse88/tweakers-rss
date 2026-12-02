@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 02 Dec 2026 15:16:29 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 16:01:32 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Rekenkamer: Nederlandse overheid beschermt data van burgers niet goed genoeg</title>
+    <link>https://tweakers.net/nieuws/255196/rekenkamer-nederlandse-overheid-beschermt-data-van-burgers-niet-goed-genoeg.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255196</guid>
+    <pubDate>Wed, 02 Dec 2026 16:46:52 +0100</pubDate>
+    <description>Belangrijke overheidsregisters zijn onvoldoende beveiligd en niet goed voorbereid op crisissituaties. Burgers en bedrijven kunnen er daardoor niet op vertrouwen dat hun data veilig is. Dat zegt de Algemene Rekenkamer in een rapport.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255196/rekenkamer-nederlandse-overheid-beschermt-data-van-burgers-niet-goed-genoeg.html#reacties</comments>
+  </item>
   <item>
     <title>Take-Two laat ruim 7800 GitHub-repo's met pc-ports van GTA VI offline halen</title>
     <link>https://tweakers.net/nieuws/255188/take-two-laat-ruim-7800-github-repos-met-pc-ports-van-gta-vi-offline-halen.html</link>

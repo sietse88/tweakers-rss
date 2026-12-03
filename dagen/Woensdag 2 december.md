@@ -90,11 +90,11 @@ Een veelgebruikt platform voor restaurantreserveringen is gehackt. Slachtoffers 
 
 [Lees het hele artikel](https://tweakers.net/nieuws/255178/hack-op-veelgebruikt-restaurantreserveringsplatform-zorgt-voor-phishingaanvallen.html)
 
-## Google dicht recordaantal van 229 lekken in Chrome, waarvan 21 Kritiek
+## Google dicht 229 lekken in Chrome, waarvan 21 Kritiek
 
-Google heeft opnieuw meer bugs in Chrome gerepareerd dan ooit tevoren. De recentste beveiligingsupdate bevat 229 patches, waarvan 21 voor lekken met de classificatie Kritiek. Ook dat laatste is een record. Het merendeel van de bugs bestaat uit use-after-free-bugs die door onderzoekers van Anthropic zijn ontdekt.
+Google heeft opnieuw veel in Chrome gerepareerd. De recentste beveiligingsupdate bevat 229 patches, waarvan 21 voor lekken met de classificatie Kritiek. Het merendeel van de bugs bestaat uit use-after-free-bugs die door onderzoekers van Anthropic zijn ontdekt.
 
-[Lees het hele artikel](https://tweakers.net/nieuws/255184/google-dicht-recordaantal-van-229-lekken-in-chrome-waarvan-21-kritiek.html)
+[Lees het hele artikel](https://tweakers.net/nieuws/255184/google-dicht-229-lekken-in-chrome-waarvan-21-kritiek.html)
 
 ## Icecat sleept OpenAI voor de rechter in eerste Nederlandse scrapingzaak
 

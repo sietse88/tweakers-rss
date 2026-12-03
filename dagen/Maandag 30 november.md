@@ -1,8 +1,8 @@
 # Maandag 30 november
 
-## Quicktest - Apple iPad Mini (2026) - Klein experiment inclusief oledscherm
+## Quicktest - Apple iPad mini (2026) - Klein experiment inclusief oledscherm
 
-De iPad Mini is altijd een beetje een vreemde eend in de bijt geweest. Deze keer krijgt hij behoorlijk wat upgrades. Maakt dat van Apples nieuwe minitablet een goede koop?
+De iPad mini is altijd een beetje een vreemde eend in de bijt geweest. Deze keer krijgt hij behoorlijk wat upgrades. Maakt dat van Apples nieuwe minitablet een goede koop?
 
 [Lees het hele artikel](https://tweakers.net/reviews/15640/apple-ipad-mini-2026-klein-experiment-inclusief-oledscherm.html)
 

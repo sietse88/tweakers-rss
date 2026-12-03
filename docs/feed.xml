@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 03 Dec 2026 15:21:13 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 15:36:17 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -5144,16 +5144,6 @@
     <dc:creator>Lumen Heijdendael</dc:creator>
     <category>Nieuws / Gaming / Games</category>
     <comments>https://tweakers.net/nieuws/254102/rockstar-gta-vi-is-212gb-groot-preloaden-begint-al-op-10-november.html#reacties</comments>
-  </item>
-  <item>
-    <title>The Elder Scrolls VI heeft na acht jaar eindelijk een naam: Sentinel</title>
-    <link>https://tweakers.net/nieuws/254100/the-elder-scrolls-vi-heeft-na-acht-jaar-eindelijk-een-naam-sentinel.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254100</guid>
-    <pubDate>Tue, 03 Nov 2026 16:32:25 +0100</pubDate>
-    <description>Bethesda heeft eindelijk weer iets laten horen over de volgende The Elder Scrolls-game. In een korte teaser bevestigt de studio hoe de game gaat heten, namelijk The Elder Scrolls VI: Sentinel. Concrete details, zoals een releasedatum, ontbreken nog altijd.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254100/the-elder-scrolls-vi-heeft-na-acht-jaar-eindelijk-een-naam-sentinel.html#reacties</comments>
   </item>
 </channel>
 </rss>

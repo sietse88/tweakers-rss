@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 03 Dec 2026 16:36:26 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 16:51:28 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -5124,16 +5124,6 @@
     <dc:creator>Daan van Monsjou</dc:creator>
     <category>Nieuws / Beeld en geluid / Thuisbatterijen</category>
     <comments>https://tweakers.net/nieuws/254088/aeg-schakel-solarcube-thuisbatterijen-volledig-uit-reparatie-is-nodig.html#reacties</comments>
-  </item>
-  <item>
-    <title>The Fedora Project brengt Fedora 45 uit na twee weken uitstel</title>
-    <link>https://tweakers.net/nieuws/254108/the-fedora-project-brengt-fedora-45-uit-na-twee-weken-uitstel.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254108</guid>
-    <pubDate>Tue, 03 Nov 2026 17:48:53 +0100</pubDate>
-    <description>The Fedora Project heeft Fedora 45 officieel uitgebracht. De Linux-distributie krijgt daarmee onder andere nieuwere versies van de Gnome- en KDE-desktopomgevingen. Versie 45 zou eigenlijk twee weken geleden al verschijnen, maar de release werd meermaals uitgesteld vanwege bugs.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Computers / Besturingssystemen</category>
-    <comments>https://tweakers.net/nieuws/254108/the-fedora-project-brengt-fedora-45-uit-na-twee-weken-uitstel.html#reacties</comments>
   </item>
 </channel>
 </rss>

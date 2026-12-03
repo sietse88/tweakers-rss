@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 03 Dec 2026 16:51:28 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 18:06:35 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Rapidus stelt massaproductie van geavanceerdste 2nm-chips uit tot 2028 of later</title>
+    <link>https://tweakers.net/nieuws/255244/rapidus-stelt-massaproductie-van-geavanceerdste-2nm-chips-uit-tot-2028-of-later.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255244</guid>
+    <pubDate>Thu, 03 Dec 2026 18:52:43 +0100</pubDate>
+    <description>Rapidus stelt de start van de massaproductie van sommige 2nm-chips uit. De massaproductie van zijn geavanceerdste 2nm-chips begint nu pas op zijn vroegst in het boekjaar 2028. Eerder was het de bedoeling om in boekjaar 2027 te beginnen met de volledige 2nm-productie.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Computers / Processors</category>
+    <comments>https://tweakers.net/nieuws/255244/rapidus-stelt-massaproductie-van-geavanceerdste-2nm-chips-uit-tot-2028-of-later.html#reacties</comments>
+  </item>
   <item>
     <title>EA's Iron Man-game laat spelers in 2027 vrijuit rondvliegen door Chicago</title>
     <link>https://tweakers.net/nieuws/255242/eas-iron-man-game-laat-spelers-in-2027-vrijuit-rondvliegen-door-chicago.html</link>

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 03 Dec 2026 14:36:06 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 14:51:09 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -220,7 +220,7 @@
     <link>https://tweakers.net/nieuws/255184/google-dicht-229-lekken-in-chrome-waarvan-21-kritiek.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255184</guid>
     <pubDate>Wed, 02 Dec 2026 14:02:59 +0100</pubDate>
-    <description>Google heeft opnieuw veel in Chrome gerepareerd. De recentste beveiligingsupdate bevat 229 patches, waarvan 21 voor lekken met de classificatie Kritiek. Het merendeel van de bugs bestaat uit use-after-free-bugs die door onderzoekers van Anthropic zijn ontdekt.</description>
+    <description>Google heeft opnieuw veel in Chrome gerepareerd. De recentste beveiligingsupdate bevat 229 patches, waarvan 21 voor lekken met de classificatie Kritiek. Het merendeel van de bugs bestaat uit use-after-freebugs die door onderzoekers van Anthropic zijn ontdekt.</description>
     <dc:creator>Tijs Hofmans</dc:creator>
     <category>Nieuws / Computers / Browsers</category>
     <comments>https://tweakers.net/nieuws/255184/google-dicht-229-lekken-in-chrome-waarvan-21-kritiek.html#reacties</comments>

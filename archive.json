@@ -4821,7 +4821,7 @@
   "author": "Tijs Hofmans",
   "category": "Nieuws / Computers / Browsers",
   "comments": "https://tweakers.net/nieuws/255184/google-dicht-229-lekken-in-chrome-waarvan-21-kritiek.html#reacties",
-  "description": "Google heeft opnieuw veel in Chrome gerepareerd. De recentste beveiligingsupdate bevat 229 patches, waarvan 21 voor lekken met de classificatie Kritiek. Het merendeel van de bugs bestaat uit use-after-free-bugs die door onderzoekers van Anthropic zijn ontdekt.",
+  "description": "Google heeft opnieuw veel in Chrome gerepareerd. De recentste beveiligingsupdate bevat 229 patches, waarvan 21 voor lekken met de classificatie Kritiek. Het merendeel van de bugs bestaat uit use-after-freebugs die door onderzoekers van Anthropic zijn ontdekt.",
   "first": "Wed, 02 Dec 2026 13:16:09 +0000",
   "guid": "https://tweakers.net/nieuws/255184",
   "link": "https://tweakers.net/nieuws/255184/google-dicht-229-lekken-in-chrome-waarvan-21-kritiek.html",

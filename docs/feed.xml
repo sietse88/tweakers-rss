@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 03 Dec 2026 15:36:17 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 16:06:22 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Delta verhoogt prijzen van glasvezelabonnementen per 1 februari 2027</title>
+    <link>https://tweakers.net/nieuws/255240/delta-verhoogt-prijzen-van-glasvezelabonnementen-per-1-februari-2027.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255240</guid>
+    <pubDate>Thu, 03 Dec 2026 16:55:26 +0100</pubDate>
+    <description>Delta verhoogt per 1 februari 2027 de prijzen van zijn abonnementen. Het gaat om een inflatiecorrectie van 2,9 procent. De prijswijzigingen gelden voor alle klanten van de provider, behalve voor sommige klanten met een actietarief.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Internettoegang</category>
+    <comments>https://tweakers.net/nieuws/255240/delta-verhoogt-prijzen-van-glasvezelabonnementen-per-1-februari-2027.html#reacties</comments>
+  </item>
   <item>
     <title>Apple heeft niet genoeg onderdelen om gebroken iPhone Duo-schermen te vervangen</title>
     <link>https://tweakers.net/nieuws/255238/apple-heeft-niet-genoeg-onderdelen-om-gebroken-iphone-duo-schermen-te-vervangen.html</link>
@@ -5134,16 +5144,6 @@
     <dc:creator>Daan van Monsjou</dc:creator>
     <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
     <comments>https://tweakers.net/nieuws/254104/ziggo-haalde-vorig-kwartaal-11800-nieuwe-internetklanten-binnen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Rockstar: GTA VI is 212GB groot, preloaden begint al op 10 november</title>
-    <link>https://tweakers.net/nieuws/254102/rockstar-gta-vi-is-212gb-groot-preloaden-begint-al-op-10-november.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254102</guid>
-    <pubDate>Tue, 03 Nov 2026 16:55:25 +0100</pubDate>
-    <description>Rockstar deelt meer details over het preloaden van Grand Theft Auto VI. Gebruikers kunnen de game op 10 november alvast downloaden, zodat ze bij de release op 19 november meteen aan de slag kunnen. Daarnaast bevestigt het bedrijf de bestandsgrootte: 212GB.</description>
-    <dc:creator>Lumen Heijdendael</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254102/rockstar-gta-vi-is-212gb-groot-preloaden-begint-al-op-10-november.html#reacties</comments>
   </item>
 </channel>
 </rss>

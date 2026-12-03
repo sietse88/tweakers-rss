@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 03 Dec 2026 14:51:09 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 15:21:13 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Apple heeft niet genoeg onderdelen om gebroken iPhone Duo-schermen te vervangen</title>
+    <link>https://tweakers.net/nieuws/255238/apple-heeft-niet-genoeg-onderdelen-om-gebroken-iphone-duo-schermen-te-vervangen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255238</guid>
+    <pubDate>Thu, 03 Dec 2026 16:18:43 +0100</pubDate>
+    <description>Apple heeft niet voldoende vervangende onderdelen van de iPhone Duo om alle defecte toestellen te kunnen repareren. Dat meldt Bloomberg. Er zijn vooral veel klachten over gebroken schermen.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255238/apple-heeft-niet-genoeg-onderdelen-om-gebroken-iphone-duo-schermen-te-vervangen.html#reacties</comments>
+  </item>
   <item>
     <title>Voor het eerst gebruikt meer dan helft van Nederlanders generatieve AI</title>
     <link>https://tweakers.net/nieuws/255236/voor-het-eerst-gebruikt-meer-dan-helft-van-nederlanders-generatieve-ai.html</link>
@@ -5144,16 +5154,6 @@
     <dc:creator>Daan van Monsjou</dc:creator>
     <category>Nieuws / Gaming / Games</category>
     <comments>https://tweakers.net/nieuws/254100/the-elder-scrolls-vi-heeft-na-acht-jaar-eindelijk-een-naam-sentinel.html#reacties</comments>
-  </item>
-  <item>
-    <title>Bambu Lab H3C-3d-printer heeft negen nozzles en kost 2499 euro</title>
-    <link>https://tweakers.net/nieuws/254098/bambu-lab-h3c-3d-printer-heeft-negen-nozzles-en-kost-2499-euro.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254098</guid>
-    <pubDate>Tue, 03 Nov 2026 16:11:04 +0100</pubDate>
-    <description>Bambu Lab komt met een nieuwe 3d-printer: de H3C. Het wordt het nieuwe vlaggenschip van het bedrijf. De H3C beschikt over negen nozzles en kan daarmee tussen verschillende materialen wisselen. Hij kost 2499 euro.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Computers / 3D-printers</category>
-    <comments>https://tweakers.net/nieuws/254098/bambu-lab-h3c-3d-printer-heeft-negen-nozzles-en-kost-2499-euro.html#reacties</comments>
   </item>
 </channel>
 </rss>

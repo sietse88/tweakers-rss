@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 03 Dec 2026 14:06:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 14:21:03 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Voor het eerst gebruikt meer dan helft van Nederlanders generatieve AI</title>
+    <link>https://tweakers.net/nieuws/255236/voor-het-eerst-gebruikt-meer-dan-helft-van-nederlanders-generatieve-ai.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255236</guid>
+    <pubDate>Thu, 03 Dec 2026 15:07:24 +0100</pubDate>
+    <description>Meer dan de helft van de Nederlanders van tenminste 12 jaar oud heeft in 2026 generatieve AI gebruikt, meldt het CBS. Dat is meer dan in vorige jaren. In 2025 ging het bijvoorbeeld nog om 41 procent. De adoptie is het grootst in de leeftijdsgroep 18 tot 25 jaar.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/255236/voor-het-eerst-gebruikt-meer-dan-helft-van-nederlanders-generatieve-ai.html#reacties</comments>
+  </item>
   <item>
     <title>Fritz vindt met AI vijfduizend mogelijke kwetsbaarheden in zijn routerfirmware</title>
     <link>https://tweakers.net/nieuws/255210/fritz-vindt-met-ai-vijfduizend-mogelijke-kwetsbaarheden-in-zijn-routerfirmware.html</link>

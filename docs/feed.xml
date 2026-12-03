@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 03 Dec 2026 13:50:56 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 14:06:00 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -5154,16 +5154,6 @@
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / Computers / Beveiliging en antivirus</category>
     <comments>https://tweakers.net/nieuws/254094/wachtwoordmanager-msecure-meldt-verdachte-activiteit-raadt-wachtwoordreset-aan.html#reacties</comments>
-  </item>
-  <item>
-    <title>Ubiquiti UniFi Cloud Storage-back-updienst kost maandelijks 5 dollar per TB</title>
-    <link>https://tweakers.net/nieuws/254092/ubiquiti-unifi-cloud-storage-back-updienst-kost-maandelijks-5-dollar-per-tb.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254092</guid>
-    <pubDate>Tue, 03 Nov 2026 14:57:34 +0100</pubDate>
-    <description>Ubiquiti komt met een cloudopslagdienst: UniFi Cloud Storage. Die is bedoeld voor gebruikers met een UniFi-nas of UniFi Protect-beveiligingscamera's. De dienst kan data daarvan als back-up naar de cloud sturen. Die kost maandelijks 5 dollar per terabyte, al deelt Ubiquiti geen europrijzen.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Computers / Nas</category>
-    <comments>https://tweakers.net/nieuws/254092/ubiquiti-unifi-cloud-storage-back-updienst-kost-maandelijks-5-dollar-per-tb.html#reacties</comments>
   </item>
 </channel>
 </rss>

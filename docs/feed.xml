@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 04 Dec 2026 11:10:31 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:25:34 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Ceo van gezondheidstechbedrijf Verily wordt nieuwe ceo van Twitch</title>
+    <link>https://tweakers.net/nieuws/255264/ceo-van-gezondheidstechbedrijf-verily-wordt-nieuwe-ceo-van-twitch.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255264</guid>
+    <pubDate>Fri, 04 Dec 2026 12:11:23 +0100</pubDate>
+    <description>Twitch heeft een nieuwe ceo gevonden: Stephen Gillett. Hij volgt in januari Dan Clancy op, die eerder deze week bekendmaakte iets anders te willen doen. Gillett is nu nog ceo bij Verily, een gezondheidstechbedrijf van Alphabet.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255264/ceo-van-gezondheidstechbedrijf-verily-wordt-nieuwe-ceo-van-twitch.html#reacties</comments>
+  </item>
   <item>
     <title>Stichting eist schadevergoeding voor diefstal gegevens van 1,2 miljoen Vlamingen</title>
     <link>https://tweakers.net/nieuws/255266/stichting-eist-schadevergoeding-voor-diefstal-gegevens-van-1-komma-2-miljoen-vlamingen.html</link>

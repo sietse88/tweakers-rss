@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 04 Dec 2026 10:10:23 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 10:55:28 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -5134,16 +5134,6 @@
     <dc:creator>Jurian Ubachs</dc:creator>
     <category>Review / Gaming / Games</category>
     <comments>https://tweakers.net/reviews/15558/the-legend-of-zelda-ocarina-of-time-prachtige-remake-van-de-beste-zelda-game.html#reacties</comments>
-  </item>
-  <item>
-    <title>ArenaNet kondigt roguelike-uitbreiding voor 21 jaar oude Guild Wars aan</title>
-    <link>https://tweakers.net/nieuws/254132/arenanet-kondigt-roguelike-uitbreiding-voor-21-jaar-oude-guild-wars-aan.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254132</guid>
-    <pubDate>Wed, 04 Nov 2026 11:44:35 +0100</pubDate>
-    <description>ArenaNet heeft Guild Wars Afterlife aangekondigd, een dlc voor het 21 jaar oude Guild Wars. Afterlife komt op 13 januari 2027 beschikbaar als uitbreiding voor Guild Wars Reforged en kost 29,99 euro. Het is de eerste keer in bijna twintig jaar dat de mmorpg een betaalde dlc krijgt.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254132/arenanet-kondigt-roguelike-uitbreiding-voor-21-jaar-oude-guild-wars-aan.html#reacties</comments>
   </item>
 </channel>
 </rss>

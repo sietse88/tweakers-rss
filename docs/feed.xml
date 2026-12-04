@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 04 Dec 2026 17:37:29 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 17:52:32 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Qwen4-AI-model heeft veel parameters, maar draait goed op consumentenhardware</title>
+    <link>https://tweakers.net/nieuws/255296/qwen4-ai-model-heeft-veel-parameters-maar-draait-goed-op-consumentenhardware.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255296</guid>
+    <pubDate>Fri, 04 Dec 2026 18:41:30 +0100</pubDate>
+    <description>Alibaba heeft een nieuwe versie van het AI-model Qwen uitgebracht die in theorie op een consumenten-pc kan draaien. Qwen4-35B heeft 35 miljard parameters en een contextvenster van een miljoen tokens. Het gaat om een mixture-of-expertsmodel, wat betekent dat het model niet alle parameters tegelijk gebruikt. Daardoor het model wel groot is, maar relatief weinig geheugen en rekenkracht nodig heeft.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Internettoegang</category>
+    <comments>https://tweakers.net/nieuws/255296/qwen4-ai-model-heeft-veel-parameters-maar-draait-goed-op-consumentenhardware.html#reacties</comments>
+  </item>
   <item>
     <title>VK verbiedt betalen van ransomwarelosgeld, ondanks scepsis van experts</title>
     <link>https://tweakers.net/nieuws/255294/vk-verbiedt-betalen-van-ransomwarelosgeld-ondanks-scepsis-van-experts.html</link>

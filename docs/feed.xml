@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 04 Dec 2026 08:25:11 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 08:40:14 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Lossless PS5-audio met weinig vertraging komt naar Razer- en JBL-producten</title>
+    <link>https://tweakers.net/nieuws/255256/lossless-ps5-audio-met-weinig-vertraging-komt-naar-razer-en-jbl-producten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255256</guid>
+    <pubDate>Fri, 04 Dec 2026 09:27:05 +0100</pubDate>
+    <description>Bedrijven als Audeze, Backbone, JBL, Nacon, Razer en Turtle Beach gaan de PlayStation Link-techniek gebruiken voor hun producten. Deze techniek zorgt voor een draadloze verbinding met weinig vertraging en kan bijvoorbeeld voor lossless audio gebruikt worden. Sony bracht in 2023 de eerste audioproducten met Link uit.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / Gaming / Gaming headsets</category>
+    <comments>https://tweakers.net/nieuws/255256/lossless-ps5-audio-met-weinig-vertraging-komt-naar-razer-en-jbl-producten.html#reacties</comments>
+  </item>
   <item>
     <title>Quicktest - Samsung QN80H-miniled-tv - Betaalbare allrounder met redelijke hdr</title>
     <link>https://tweakers.net/reviews/15670/samsung-qn80h-miniled-tv-betaalbare-allrounder-met-redelijke-hdr.html</link>
@@ -5124,16 +5134,6 @@
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
     <comments>https://tweakers.net/nieuws/254128/cyberaanval-bezorgt-ah-moederbedrijf-75-tot-100-miljoen-euro-minder-winst.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nexperia klaagt eigenaar Wingtech aan en eist schadevergoeding</title>
-    <link>https://tweakers.net/nieuws/254120/nexperia-klaagt-eigenaar-wingtech-aan-en-eist-schadevergoeding.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254120</guid>
-    <pubDate>Wed, 04 Nov 2026 09:31:08 +0100</pubDate>
-    <description>De Nijmeegse chipmaker Nexperia klaagt zijn eigen moederbedrijf Wingtech, diens eigenaar Zhang Xuezheng en de Chinese onderdelen van Nexperia aan. Nexperia eist een schadevergoeding, omdat de handelingen van Wingtech en Xuezheng 'aanzienlijke schade' hebben toegebracht aan het bedrijf.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254120/nexperia-klaagt-eigenaar-wingtech-aan-en-eist-schadevergoeding.html#reacties</comments>
   </item>
 </channel>
 </rss>

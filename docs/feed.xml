@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 04 Dec 2026 19:22:45 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 19:52:49 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Eigen Huis: helft van Nederlanders sluit thuisbatterij onveilig aan</title>
+    <link>https://tweakers.net/nieuws/255306/eigen-huis-helft-van-nederlanders-sluit-thuisbatterij-onveilig-aan.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255306</guid>
+    <pubDate>Fri, 04 Dec 2026 20:37:54 +0100</pubDate>
+    <description>Slechts de helft van de Nederlanders met een thuisbatterij heeft die veilig aangesloten, blijkt uit een peiling van Vereniging Eigen Huis. Zij hebben hun thuisbatterij aangesloten op een stopcontact op een aparte groep, maar een bijna net zo grote groep doet dat niet.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Beeld en geluid / Thuisbatterijen</category>
+    <comments>https://tweakers.net/nieuws/255306/eigen-huis-helft-van-nederlanders-sluit-thuisbatterij-onveilig-aan.html#reacties</comments>
+  </item>
   <item>
     <title>Nog meer sinterklaasstress: cadeaukaarten zijn door hack niet te verzilveren</title>
     <link>https://tweakers.net/nieuws/255304/nog-meer-sinterklaasstress-cadeaukaarten-zijn-door-hack-niet-te-verzilveren.html</link>
@@ -5074,16 +5084,6 @@
     <dc:creator>Arnoud Wokke</dc:creator>
     <category>Nieuws / Tablets en telefoons / Smartphones</category>
     <comments>https://tweakers.net/nieuws/254172/dummy-toont-camerabalk-samsung-galaxy-s27-ultra.html#reacties</comments>
-  </item>
-  <item>
-    <title>Aanbieder elektronische cheques Pluxee België waarschuwt klanten na hack</title>
-    <link>https://tweakers.net/nieuws/254170/aanbieder-elektronische-cheques-pluxee-belgie-waarschuwt-klanten-na-hack.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254170</guid>
-    <pubDate>Wed, 04 Nov 2026 20:42:00 +0100</pubDate>
-    <description>Maaltijdchequemaker Pluxee België heeft klanten in een mail gewaarschuwd dat het te maken heeft gekregen met een hack. Mogelijk hebben criminelen gebruikersgegevens kunnen inzien. De hack vond maandag plaats.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254170/aanbieder-elektronische-cheques-pluxee-belgie-waarschuwt-klanten-na-hack.html#reacties</comments>
   </item>
 </channel>
 </rss>

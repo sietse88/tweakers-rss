@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 04 Dec 2026 11:25:34 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 12:10:38 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>WhatsApp test chatverzoeken om makkelijker naar locatie te vragen</title>
+    <link>https://tweakers.net/nieuws/255270/whatsapp-test-chatverzoeken-om-makkelijker-naar-locatie-te-vragen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255270</guid>
+    <pubDate>Fri, 04 Dec 2026 12:57:29 +0100</pubDate>
+    <description>Een WhatsApp-bètaversie bevat een functie waarmee gebruikers kunnen vragen naar de locatie van de gesprekspartner. Zo kan die gesprekspartner makkelijker de locatie delen. WABetaInfo ontdekte de functie in de testversie van de Android-app.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / Computers / Software</category>
+    <comments>https://tweakers.net/nieuws/255270/whatsapp-test-chatverzoeken-om-makkelijker-naar-locatie-te-vragen.html#reacties</comments>
+  </item>
   <item>
     <title>Ceo van gezondheidstechbedrijf Verily wordt nieuwe ceo van Twitch</title>
     <link>https://tweakers.net/nieuws/255264/ceo-van-gezondheidstechbedrijf-verily-wordt-nieuwe-ceo-van-twitch.html</link>

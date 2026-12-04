@@ -68,7 +68,7 @@ Netbeheerders Alliander en Stedin leggen een eigen 4G-netwerk aan. Hoe is dat ge
 
 ## Anker mag door patentzaak Philips diverse draadloze laders niet meer verkopen
 
-Anker mag in acht Europese landen, waaronder Nederland en Duitsland, diverse draadloze laders niet meer verkopen. Dit bepaalt de Duitse afdeling van het Unified Patent Court (UPC) in een rechtszaak van Philips. Het gaat om de draadloze laadtechnieken Qi 1.2, Qi 1.3, Qi2 en Apples MagSafe.
+Anker mag in acht Europese landen, waaronder Nederland en Duitsland, diverse draadloze laders niet meer verkopen. Dit bepaalt de Duitse afdeling van het Unified Patent Court (UPC) in een rechtszaak van Philips. Het gaat om de draadlooslaadtechnieken Qi 1.2, Qi 1.3, Qi2 en Apples MagSafe.
 
 [Lees het hele artikel](https://tweakers.net/nieuws/255224/anker-mag-door-patentzaak-philips-diverse-draadloze-laders-niet-meer-verkopen.html)
 
@@ -90,9 +90,9 @@ Meta beschermt gebruikers mogelijk niet goed genoeg tegen frauduleuze advertenti
 
 [Lees het hele artikel](https://tweakers.net/nieuws/255234/ec-meta-moet-meer-doen-om-gebruikers-te-beschermen-tegen-frauduleuze-ads.html)
 
-## Fritz vindt met AI vijfduizend mogelijke kwetsbaarheden in zijn routerfirmware
+## Fritz! vindt met AI vijfduizend mogelijke kwetsbaarheden in zijn routerfirmware
 
-De Duitse routerfabrikant Fritz heeft de firmware van zijn netwerkapparaten geanalyseerd met AI en daarbij vijfduizend mogelijke kwetsbaarheden gevonden. Een deel daarvan is bevestigd en gefixt in de recent verschenen versie 8.50, maar het bedrijf zegt nog maanden uitzoekwerk te hebben aan de bugs.
+De Duitse routerfabrikant Fritz! heeft de firmware van zijn netwerkapparaten geanalyseerd met AI en daarbij vijfduizend mogelijke kwetsbaarheden gevonden. Een deel daarvan is bevestigd en gefixt in de recent verschenen versie 8.50, maar het bedrijf zegt nog maanden uitzoekwerk te hebben aan de bugs.
 
 [Lees het hele artikel](https://tweakers.net/nieuws/255210/fritz-vindt-met-ai-vijfduizend-mogelijke-kwetsbaarheden-in-zijn-routerfirmware.html)
 

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 03 Dec 2026 18:51:43 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 08:25:11 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,66 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Quicktest - Samsung QN80H-miniled-tv - Betaalbare allrounder met redelijke hdr</title>
+    <link>https://tweakers.net/reviews/15670/samsung-qn80h-miniled-tv-betaalbare-allrounder-met-redelijke-hdr.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15670</guid>
+    <pubDate>Fri, 04 Dec 2026 09:00:00 +0100</pubDate>
+    <description>De Samsung QN80H is een betaalbare QD-miniled-tv die ongeveer evenveel kost als de TCL C7L. Wat is de betere koop?</description>
+    <dc:creator>Sjef Weller</dc:creator>
+    <category>Quicktest / Beeld en geluid / Televisies</category>
+    <comments>https://tweakers.net/reviews/15670/samsung-qn80h-miniled-tv-betaalbare-allrounder-met-redelijke-hdr.html#reacties</comments>
+  </item>
+  <item>
+    <title>Onbekend bedrijf Smirks and Pangs koopt Character.ai voor 32 miljoen dollar</title>
+    <link>https://tweakers.net/nieuws/255258/onbekend-bedrijf-smirks-and-pangs-koopt-character-punt-ai-voor-32-miljoen-dollar.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255258</guid>
+    <pubDate>Fri, 04 Dec 2026 08:13:09 +0100</pubDate>
+    <description>Het onbekende bedrijf Smirks and Pangs neemt Character.ai over voor 32 miljoen dollar. Dit bedrijf wil het AI-chatbotplatform voortzetten. Character.ai ontkent dat Smirks and Pangs alleen de chatdata overneemt en zegt dat accounts van minderjarigen niet naar de overnemende partij gaan.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255258/onbekend-bedrijf-smirks-and-pangs-koopt-character-punt-ai-voor-32-miljoen-dollar.html#reacties</comments>
+  </item>
+  <item>
+    <title>Odido verhoogt prijs van Klik&amp;Klaar naar 27,50 euro voor nieuwe klanten</title>
+    <link>https://tweakers.net/nieuws/255254/odido-verhoogt-prijs-van-klik-en-klaar-naar-27-komma-50-euro-voor-nieuwe-klanten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255254</guid>
+    <pubDate>Fri, 04 Dec 2026 07:44:06 +0100</pubDate>
+    <description>Odido Klik&amp;Klaar kost vanaf december 27,50 euro per maand. Dit is 1,50 euro meer dan voorheen. Bij introductie kostte het 5G-thuisinternetabonnement nog 25 euro. De verhoogde prijs geldt alleen voor nieuwe klanten. Het tarief voor bestaande klanten blijft gelijk.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / IT Pro / Internettoegang</category>
+    <comments>https://tweakers.net/nieuws/255254/odido-verhoogt-prijs-van-klik-en-klaar-naar-27-komma-50-euro-voor-nieuwe-klanten.html#reacties</comments>
+  </item>
+  <item>
+    <title>Best Buy Guide - Beste thuisserver</title>
+    <link>https://tweakers.net/best-buy-guide/desktops/beste-thuisserver</link>
+    <guid isPermaLink="false">https://tweakers.net/best-buy-guide/desktops/beste-thuisserver</guid>
+    <pubDate>Fri, 04 Dec 2026 06:00:00 +0100</pubDate>
+    <description>De beste thuisserver is veelzijdig, maar ook energiezuinig. Hier lees je ons nieuwste advies voor een homeserver.</description>
+    <dc:creator>Tomas Hochstenbach</dc:creator>
+    <category>Best Buy Guide / Computers / Singleboardcomputers</category>
+    <comments>https://tweakers.net/best-buy-guide/desktops/beste-thuisserver#reacties</comments>
+  </item>
+  <item>
+    <title>Google werkt met Monument Valley-maker aan Gemini 4-tool voor gameontwikkeling</title>
+    <link>https://tweakers.net/nieuws/255252/google-werkt-met-monument-valley-maker-aan-gemini-4-tool-voor-gameontwikkeling.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255252</guid>
+    <pubDate>Thu, 03 Dec 2026 21:33:17 +0100</pubDate>
+    <description>Google heeft een tool uitgebracht voor het maken van games met Gemini 4. Daarbij kunnen gebruikers niet alleen via tekstprompts, maar ook met krabbels op het scherm om aanpassingen vragen. Volgens Google werkt de maker van de Monument Valley-games al met de tool.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Gaming / Gameontwikkeling</category>
+    <comments>https://tweakers.net/nieuws/255252/google-werkt-met-monument-valley-maker-aan-gemini-4-tool-voor-gameontwikkeling.html#reacties</comments>
+  </item>
+  <item>
+    <title>Consortium met SURF en TU/e geeft eerste taalmodel Prelude 9B vrij</title>
+    <link>https://tweakers.net/nieuws/255250/consortium-met-surf-en-tu-e-geeft-eerste-taalmodel-prelude-9b-vrij.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255250</guid>
+    <pubDate>Thu, 03 Dec 2026 20:46:58 +0100</pubDate>
+    <description>Het Europese consortium OpenEuroLLM, bestaande uit onder meer ict-coöperatie SURF en de Technische Universiteit Eindhoven, heeft zijn eerste volledige taalmodel uitgebracht: Prelude 9B. Het model wordt onder een opensourcelicentie vrijgegeven.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Wetenschap</category>
+    <comments>https://tweakers.net/nieuws/255250/consortium-met-surf-en-tu-e-geeft-eerste-taalmodel-prelude-9b-vrij.html#reacties</comments>
+  </item>
   <item>
     <title>Activision neemt nieuwe studio over om volgende Halo-game te maken</title>
     <link>https://tweakers.net/nieuws/255246/activision-neemt-nieuwe-studio-over-om-volgende-halo-game-te-maken.html</link>
@@ -76,11 +136,11 @@
     <comments>https://tweakers.net/nieuws/255236/voor-het-eerst-gebruikt-meer-dan-helft-van-nederlanders-generatieve-ai.html#reacties</comments>
   </item>
   <item>
-    <title>Fritz vindt met AI vijfduizend mogelijke kwetsbaarheden in zijn routerfirmware</title>
+    <title>Fritz! vindt met AI vijfduizend mogelijke kwetsbaarheden in zijn routerfirmware</title>
     <link>https://tweakers.net/nieuws/255210/fritz-vindt-met-ai-vijfduizend-mogelijke-kwetsbaarheden-in-zijn-routerfirmware.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255210</guid>
     <pubDate>Thu, 03 Dec 2026 14:44:42 +0100</pubDate>
-    <description>De Duitse routerfabrikant Fritz heeft de firmware van zijn netwerkapparaten geanalyseerd met AI en daarbij vijfduizend mogelijke kwetsbaarheden gevonden. Een deel daarvan is bevestigd en gefixt in de recent verschenen versie 8.50, maar het bedrijf zegt nog maanden uitzoekwerk te hebben aan de bugs.</description>
+    <description>De Duitse routerfabrikant Fritz! heeft de firmware van zijn netwerkapparaten geanalyseerd met AI en daarbij vijfduizend mogelijke kwetsbaarheden gevonden. Een deel daarvan is bevestigd en gefixt in de recent verschenen versie 8.50, maar het bedrijf zegt nog maanden uitzoekwerk te hebben aan de bugs.</description>
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / IT Pro / Software development</category>
     <comments>https://tweakers.net/nieuws/255210/fritz-vindt-met-ai-vijfduizend-mogelijke-kwetsbaarheden-in-zijn-routerfirmware.html#reacties</comments>
@@ -120,7 +180,7 @@
     <link>https://tweakers.net/nieuws/255224/anker-mag-door-patentzaak-philips-diverse-draadloze-laders-niet-meer-verkopen.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255224</guid>
     <pubDate>Thu, 03 Dec 2026 10:59:37 +0100</pubDate>
-    <description>Anker mag in acht Europese landen, waaronder Nederland en Duitsland, diverse draadloze laders niet meer verkopen. Dit bepaalt de Duitse afdeling van het Unified Patent Court (UPC) in een rechtszaak van Philips. Het gaat om de draadloze laadtechnieken Qi 1.2, Qi 1.3, Qi2 en Apples MagSafe.</description>
+    <description>Anker mag in acht Europese landen, waaronder Nederland en Duitsland, diverse draadloze laders niet meer verkopen. Dit bepaalt de Duitse afdeling van het Unified Patent Court (UPC) in een rechtszaak van Philips. Het gaat om de draadlooslaadtechnieken Qi 1.2, Qi 1.3, Qi2 en Apples MagSafe.</description>
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
     <comments>https://tweakers.net/nieuws/255224/anker-mag-door-patentzaak-philips-diverse-draadloze-laders-niet-meer-verkopen.html#reacties</comments>
@@ -5074,56 +5134,6 @@
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
     <comments>https://tweakers.net/nieuws/254120/nexperia-klaagt-eigenaar-wingtech-aan-en-eist-schadevergoeding.html#reacties</comments>
-  </item>
-  <item>
-    <title>Achtergrond - Hoe illegale IPTV-kastjes een ingang voor criminelen kunnen worden</title>
-    <link>https://tweakers.net/reviews/15536/hoe-illegale-iptv-kastjes-een-ingang-voor-criminelen-kunnen-worden.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15536</guid>
-    <pubDate>Wed, 04 Nov 2026 08:15:00 +0100</pubDate>
-    <description>Tv-kastjes voor illegale streaming zouden vol zitten met malware en software om fraude te plegen. Klopt dat?</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Achtergrond / Beeld en geluid / Televisies</category>
-    <comments>https://tweakers.net/reviews/15536/hoe-illegale-iptv-kastjes-een-ingang-voor-criminelen-kunnen-worden.html#reacties</comments>
-  </item>
-  <item>
-    <title>FromSoftware sluit servers Dark Souls 2 en 3 door beveiligingslekken</title>
-    <link>https://tweakers.net/nieuws/254118/fromsoftware-sluit-servers-dark-souls-2-en-3-door-beveiligingslekken.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254118</guid>
-    <pubDate>Wed, 04 Nov 2026 08:10:27 +0100</pubDate>
-    <description>FromSoftware heeft besloten de servers van Dark Souls 2 en Dark Souls 3 uit te schakelen vanwege beveiligingsproblemen. Dat treft alle platforms waarop de games te spelen zijn. Het is niet bekend wat de beveiligingsproblemen precies inhouden of wanneer de servers weer online komen.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254118/fromsoftware-sluit-servers-dark-souls-2-en-3-door-beveiligingslekken.html#reacties</comments>
-  </item>
-  <item>
-    <title>Google schakelt zoekfunctie mogelijk volledig uit op scholen die geen AI willen</title>
-    <link>https://tweakers.net/nieuws/254116/google-schakelt-zoekfunctie-mogelijk-volledig-uit-op-scholen-die-geen-ai-willen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254116</guid>
-    <pubDate>Wed, 04 Nov 2026 07:45:57 +0100</pubDate>
-    <description>Google schakelt zijn zoekfunctie mogelijk volledig uit op scholen die de AI van het bedrijf afwijzen, meldt The New York Times. Volgens Chris Philips, vicepresident onderwijs bij Google, zijn Google Zoeken en AI 'diep met elkaar verweven' en biedt het bedrijf de functies niet los van elkaar aan.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Onderwijs en werkgelegenheid</category>
-    <comments>https://tweakers.net/nieuws/254116/google-schakelt-zoekfunctie-mogelijk-volledig-uit-op-scholen-die-geen-ai-willen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Microsoft: Windows 11 is 'tot 40 procent sneller' bij multitasken met 8GB ram</title>
-    <link>https://tweakers.net/nieuws/254114/microsoft-windows-11-is-tot-40-procent-sneller-bij-multitasken-met-8gb-ram.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254114</guid>
-    <pubDate>Tue, 03 Nov 2026 20:46:07 +0100</pubDate>
-    <description>Microsoft brengt een nieuwe update voor Windows 11 uit. Daarmee moeten pc's met 8GB ram een stuk beter kunnen multitasken. Windows-baas Pavan Davuluri claimt dat dit nu 'tot veertig procent sneller', op basis van labtests van Microsoft zelf.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Computers / Besturingssystemen</category>
-    <comments>https://tweakers.net/nieuws/254114/microsoft-windows-11-is-tot-40-procent-sneller-bij-multitasken-met-8gb-ram.html#reacties</comments>
-  </item>
-  <item>
-    <title>Intels cruciale '1,4nm'-procedé is stap dichter bij productie met pdk 0.9</title>
-    <link>https://tweakers.net/nieuws/254110/intels-cruciale-1-komma-4nm-procede-is-stap-dichter-bij-productie-met-pdk-09.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254110</guid>
-    <pubDate>Tue, 03 Nov 2026 20:16:12 +0100</pubDate>
-    <description>Intel Foundry heeft versie 0.9 van de Intel 14A-'pdk' uitgebracht. Zo'n process design kit bevat de ontwerpregels waarmee chipbedrijven daadwerkelijke producten kunnen ontwikkelen. Met versie 0.9 kan het zogenaamde '1,4nm'-procedé bijna worden gevalideerd voor massaproductie.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254110/intels-cruciale-1-komma-4nm-procede-is-stap-dichter-bij-productie-met-pdk-09.html#reacties</comments>
   </item>
 </channel>
 </rss>

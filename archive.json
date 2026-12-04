@@ -1,4 +1,15 @@
 {
+ "https://tweakers.net/best-buy-guide/desktops/beste-thuisserver": {
+  "author": "Tomas Hochstenbach",
+  "category": "Best Buy Guide / Computers / Singleboardcomputers",
+  "comments": "https://tweakers.net/best-buy-guide/desktops/beste-thuisserver#reacties",
+  "description": "De beste thuisserver is veelzijdig, maar ook energiezuinig. Hier lees je ons nieuwste advies voor een homeserver.",
+  "first": "Fri, 04 Dec 2026 08:25:11 +0000",
+  "guid": "https://tweakers.net/best-buy-guide/desktops/beste-thuisserver",
+  "link": "https://tweakers.net/best-buy-guide/desktops/beste-thuisserver",
+  "pubDate": "Fri, 04 Dec 2026 06:00:00 +0100",
+  "title": "Best Buy Guide - Beste thuisserver"
+ },
  "https://tweakers.net/best-buy-guide/monitors/beste-allround-monitor": {
   "author": "Friso Weijers",
   "category": "Best Buy Guide / Computers / Monitors",
@@ -97,50 +108,6 @@
   "link": "https://tweakers.net/nieuws/254030/cyanogen-maker-wil-linux-distro-met-vrij-te-kiezen-ai-in-2027-uitbrengen.html",
   "pubDate": "Wed, 11 Nov 2026 15:11:02 +0100",
   "title": "Cyanogen-maker wil Linux-distro met vrij te kiezen AI in 2027 uitbrengen"
- },
- "https://tweakers.net/nieuws/254110": {
-  "author": "Daan van Monsjou",
-  "category": "Nieuws / IT Pro / Bedrijfsnieuws",
-  "comments": "https://tweakers.net/nieuws/254110/intels-cruciale-1-komma-4nm-procede-is-stap-dichter-bij-productie-met-pdk-09.html#reacties",
-  "description": "Intel Foundry heeft versie 0.9 van de Intel 14A-'pdk' uitgebracht. Zo'n process design kit bevat de ontwerpregels waarmee chipbedrijven daadwerkelijke producten kunnen ontwikkelen. Met versie 0.9 kan het zogenaamde '1,4nm'-procedé bijna worden gevalideerd voor massaproductie.",
-  "first": "Tue, 03 Nov 2026 19:25:52 +0000",
-  "guid": "https://tweakers.net/nieuws/254110",
-  "link": "https://tweakers.net/nieuws/254110/intels-cruciale-1-komma-4nm-procede-is-stap-dichter-bij-productie-met-pdk-09.html",
-  "pubDate": "Tue, 03 Nov 2026 20:16:12 +0100",
-  "title": "Intels cruciale '1,4nm'-procedé is stap dichter bij productie met pdk 0.9"
- },
- "https://tweakers.net/nieuws/254114": {
-  "author": "Daan van Monsjou",
-  "category": "Nieuws / Computers / Besturingssystemen",
-  "comments": "https://tweakers.net/nieuws/254114/microsoft-windows-11-is-tot-40-procent-sneller-bij-multitasken-met-8gb-ram.html#reacties",
-  "description": "Microsoft brengt een nieuwe update voor Windows 11 uit. Daarmee moeten pc's met 8GB ram een stuk beter kunnen multitasken. Windows-baas Pavan Davuluri claimt dat dit nu 'tot veertig procent sneller', op basis van labtests van Microsoft zelf.",
-  "first": "Tue, 03 Nov 2026 19:56:19 +0000",
-  "guid": "https://tweakers.net/nieuws/254114",
-  "link": "https://tweakers.net/nieuws/254114/microsoft-windows-11-is-tot-40-procent-sneller-bij-multitasken-met-8gb-ram.html",
-  "pubDate": "Tue, 03 Nov 2026 20:46:07 +0100",
-  "title": "Microsoft: Windows 11 is 'tot 40 procent sneller' bij multitasken met 8GB ram"
- },
- "https://tweakers.net/nieuws/254116": {
-  "author": "Imre Himmelbauer",
-  "category": "Nieuws / IT Pro / Onderwijs en werkgelegenheid",
-  "comments": "https://tweakers.net/nieuws/254116/google-schakelt-zoekfunctie-mogelijk-volledig-uit-op-scholen-die-geen-ai-willen.html#reacties",
-  "description": "Google schakelt zijn zoekfunctie mogelijk volledig uit op scholen die de AI van het bedrijf afwijzen, meldt The New York Times. Volgens Chris Philips, vicepresident onderwijs bij Google, zijn Google Zoeken en AI 'diep met elkaar verweven' en biedt het bedrijf de functies niet los van elkaar aan.",
-  "first": "Wed, 04 Nov 2026 07:00:06 +0000",
-  "guid": "https://tweakers.net/nieuws/254116",
-  "link": "https://tweakers.net/nieuws/254116/google-schakelt-zoekfunctie-mogelijk-volledig-uit-op-scholen-die-geen-ai-willen.html",
-  "pubDate": "Wed, 04 Nov 2026 07:45:57 +0100",
-  "title": "Google schakelt zoekfunctie mogelijk volledig uit op scholen die geen AI willen"
- },
- "https://tweakers.net/nieuws/254118": {
-  "author": "Imre Himmelbauer",
-  "category": "Nieuws / Gaming / Games",
-  "comments": "https://tweakers.net/nieuws/254118/fromsoftware-sluit-servers-dark-souls-2-en-3-door-beveiligingslekken.html#reacties",
-  "description": "FromSoftware heeft besloten de servers van Dark Souls 2 en Dark Souls 3 uit te schakelen vanwege beveiligingsproblemen. Dat treft alle platforms waarop de games te spelen zijn. Het is niet bekend wat de beveiligingsproblemen precies inhouden of wanneer de servers weer online komen.",
-  "first": "Wed, 04 Nov 2026 07:15:08 +0000",
-  "guid": "https://tweakers.net/nieuws/254118",
-  "link": "https://tweakers.net/nieuws/254118/fromsoftware-sluit-servers-dark-souls-2-en-3-door-beveiligingslekken.html",
-  "pubDate": "Wed, 04 Nov 2026 08:10:27 +0100",
-  "title": "FromSoftware sluit servers Dark Souls 2 en 3 door beveiligingslekken"
  },
  "https://tweakers.net/nieuws/254120": {
   "author": "Imre Himmelbauer",
@@ -4843,12 +4810,12 @@
   "author": "Jasper Bakker",
   "category": "Nieuws / IT Pro / Software development",
   "comments": "https://tweakers.net/nieuws/255210/fritz-vindt-met-ai-vijfduizend-mogelijke-kwetsbaarheden-in-zijn-routerfirmware.html#reacties",
-  "description": "De Duitse routerfabrikant Fritz heeft de firmware van zijn netwerkapparaten geanalyseerd met AI en daarbij vijfduizend mogelijke kwetsbaarheden gevonden. Een deel daarvan is bevestigd en gefixt in de recent verschenen versie 8.50, maar het bedrijf zegt nog maanden uitzoekwerk te hebben aan de bugs.",
+  "description": "De Duitse routerfabrikant Fritz! heeft de firmware van zijn netwerkapparaten geanalyseerd met AI en daarbij vijfduizend mogelijke kwetsbaarheden gevonden. Een deel daarvan is bevestigd en gefixt in de recent verschenen versie 8.50, maar het bedrijf zegt nog maanden uitzoekwerk te hebben aan de bugs.",
   "first": "Thu, 03 Dec 2026 13:50:56 +0000",
   "guid": "https://tweakers.net/nieuws/255210",
   "link": "https://tweakers.net/nieuws/255210/fritz-vindt-met-ai-vijfduizend-mogelijke-kwetsbaarheden-in-zijn-routerfirmware.html",
   "pubDate": "Thu, 03 Dec 2026 14:44:42 +0100",
-  "title": "Fritz vindt met AI vijfduizend mogelijke kwetsbaarheden in zijn routerfirmware"
+  "title": "Fritz! vindt met AI vijfduizend mogelijke kwetsbaarheden in zijn routerfirmware"
  },
  "https://tweakers.net/nieuws/255212": {
   "author": "Jasper Bakker",
@@ -4887,7 +4854,7 @@
   "author": "Jasper Bakker",
   "category": "Nieuws / IT Pro / Bedrijfsnieuws",
   "comments": "https://tweakers.net/nieuws/255224/anker-mag-door-patentzaak-philips-diverse-draadloze-laders-niet-meer-verkopen.html#reacties",
-  "description": "Anker mag in acht Europese landen, waaronder Nederland en Duitsland, diverse draadloze laders niet meer verkopen. Dit bepaalt de Duitse afdeling van het Unified Patent Court (UPC) in een rechtszaak van Philips. Het gaat om de draadloze laadtechnieken Qi 1.2, Qi 1.3, Qi2 en Apples MagSafe.",
+  "description": "Anker mag in acht Europese landen, waaronder Nederland en Duitsland, diverse draadloze laders niet meer verkopen. Dit bepaalt de Duitse afdeling van het Unified Patent Court (UPC) in een rechtszaak van Philips. Het gaat om de draadlooslaadtechnieken Qi 1.2, Qi 1.3, Qi2 en Apples MagSafe.",
   "first": "Thu, 03 Dec 2026 13:35:54 +0000",
   "guid": "https://tweakers.net/nieuws/255224",
   "link": "https://tweakers.net/nieuws/255224/anker-mag-door-patentzaak-philips-diverse-draadloze-laders-niet-meer-verkopen.html",
@@ -4993,6 +4960,50 @@
   "pubDate": "Thu, 03 Dec 2026 19:43:45 +0100",
   "title": "Activision neemt nieuwe studio over om volgende Halo-game te maken"
  },
+ "https://tweakers.net/nieuws/255250": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / IT Pro / Wetenschap",
+  "comments": "https://tweakers.net/nieuws/255250/consortium-met-surf-en-tu-e-geeft-eerste-taalmodel-prelude-9b-vrij.html#reacties",
+  "description": "Het Europese consortium OpenEuroLLM, bestaande uit onder meer ict-coöperatie SURF en de Technische Universiteit Eindhoven, heeft zijn eerste volledige taalmodel uitgebracht: Prelude 9B. Het model wordt onder een opensourcelicentie vrijgegeven.",
+  "first": "Fri, 04 Dec 2026 08:25:11 +0000",
+  "guid": "https://tweakers.net/nieuws/255250",
+  "link": "https://tweakers.net/nieuws/255250/consortium-met-surf-en-tu-e-geeft-eerste-taalmodel-prelude-9b-vrij.html",
+  "pubDate": "Thu, 03 Dec 2026 20:46:58 +0100",
+  "title": "Consortium met SURF en TU/e geeft eerste taalmodel Prelude 9B vrij"
+ },
+ "https://tweakers.net/nieuws/255252": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / Gaming / Gameontwikkeling",
+  "comments": "https://tweakers.net/nieuws/255252/google-werkt-met-monument-valley-maker-aan-gemini-4-tool-voor-gameontwikkeling.html#reacties",
+  "description": "Google heeft een tool uitgebracht voor het maken van games met Gemini 4. Daarbij kunnen gebruikers niet alleen via tekstprompts, maar ook met krabbels op het scherm om aanpassingen vragen. Volgens Google werkt de maker van de Monument Valley-games al met de tool.",
+  "first": "Fri, 04 Dec 2026 08:25:11 +0000",
+  "guid": "https://tweakers.net/nieuws/255252",
+  "link": "https://tweakers.net/nieuws/255252/google-werkt-met-monument-valley-maker-aan-gemini-4-tool-voor-gameontwikkeling.html",
+  "pubDate": "Thu, 03 Dec 2026 21:33:17 +0100",
+  "title": "Google werkt met Monument Valley-maker aan Gemini 4-tool voor gameontwikkeling"
+ },
+ "https://tweakers.net/nieuws/255254": {
+  "author": "Hayte Hugo",
+  "category": "Nieuws / IT Pro / Internettoegang",
+  "comments": "https://tweakers.net/nieuws/255254/odido-verhoogt-prijs-van-klik-en-klaar-naar-27-komma-50-euro-voor-nieuwe-klanten.html#reacties",
+  "description": "Odido Klik&Klaar kost vanaf december 27,50 euro per maand. Dit is 1,50 euro meer dan voorheen. Bij introductie kostte het 5G-thuisinternetabonnement nog 25 euro. De verhoogde prijs geldt alleen voor nieuwe klanten. Het tarief voor bestaande klanten blijft gelijk.",
+  "first": "Fri, 04 Dec 2026 08:25:11 +0000",
+  "guid": "https://tweakers.net/nieuws/255254",
+  "link": "https://tweakers.net/nieuws/255254/odido-verhoogt-prijs-van-klik-en-klaar-naar-27-komma-50-euro-voor-nieuwe-klanten.html",
+  "pubDate": "Fri, 04 Dec 2026 07:44:06 +0100",
+  "title": "Odido verhoogt prijs van Klik&Klaar naar 27,50 euro voor nieuwe klanten"
+ },
+ "https://tweakers.net/nieuws/255258": {
+  "author": "Hayte Hugo",
+  "category": "Nieuws / IT Pro / Bedrijfsnieuws",
+  "comments": "https://tweakers.net/nieuws/255258/onbekend-bedrijf-smirks-and-pangs-koopt-character-punt-ai-voor-32-miljoen-dollar.html#reacties",
+  "description": "Het onbekende bedrijf Smirks and Pangs neemt Character.ai over voor 32 miljoen dollar. Dit bedrijf wil het AI-chatbotplatform voortzetten. Character.ai ontkent dat Smirks and Pangs alleen de chatdata overneemt en zegt dat accounts van minderjarigen niet naar de overnemende partij gaan.",
+  "first": "Fri, 04 Dec 2026 08:25:11 +0000",
+  "guid": "https://tweakers.net/nieuws/255258",
+  "link": "https://tweakers.net/nieuws/255258/onbekend-bedrijf-smirks-and-pangs-koopt-character-punt-ai-voor-32-miljoen-dollar.html",
+  "pubDate": "Fri, 04 Dec 2026 08:13:09 +0100",
+  "title": "Onbekend bedrijf Smirks and Pangs koopt Character.ai voor 32 miljoen dollar"
+ },
  "https://tweakers.net/reviews/15416": {
   "author": "Dennis de Vries",
   "category": "Review / Tablets en telefoons / Tablets",
@@ -5047,17 +5058,6 @@
   "link": "https://tweakers.net/reviews/15530/samduo-nex-e6000-thuisbatterij-goede-prestaties-in-extreem-platte-kast.html",
   "pubDate": "Mon, 16 Nov 2026 06:00:00 +0100",
   "title": "Review - Samduo Nex E6000-thuisbatterij - Goede prestaties in extreem platte kast"
- },
- "https://tweakers.net/reviews/15536": {
-  "author": "Arnoud Wokke",
-  "category": "Achtergrond / Beeld en geluid / Televisies",
-  "comments": "https://tweakers.net/reviews/15536/hoe-illegale-iptv-kastjes-een-ingang-voor-criminelen-kunnen-worden.html#reacties",
-  "description": "Tv-kastjes voor illegale streaming zouden vol zitten met malware en software om fraude te plegen. Klopt dat?",
-  "first": "Wed, 04 Nov 2026 07:30:11 +0000",
-  "guid": "https://tweakers.net/reviews/15536",
-  "link": "https://tweakers.net/reviews/15536/hoe-illegale-iptv-kastjes-een-ingang-voor-criminelen-kunnen-worden.html",
-  "pubDate": "Wed, 04 Nov 2026 08:15:00 +0100",
-  "title": "Achtergrond - Hoe illegale IPTV-kastjes een ingang voor criminelen kunnen worden"
  },
  "https://tweakers.net/reviews/15540": {
   "author": "Sjef Weller",
@@ -5553,6 +5553,17 @@
   "link": "https://tweakers.net/reviews/15668/waarom-jensen-huang-nu-terugkeert-als-ceo-van-nvidia.html",
   "pubDate": "Mon, 23 Nov 2026 17:00:00 +0100",
   "title": "Achtergrond - Waarom Jensen Huang nu terugkeert als ceo van Nvidia"
+ },
+ "https://tweakers.net/reviews/15670": {
+  "author": "Sjef Weller",
+  "category": "Quicktest / Beeld en geluid / Televisies",
+  "comments": "https://tweakers.net/reviews/15670/samsung-qn80h-miniled-tv-betaalbare-allrounder-met-redelijke-hdr.html#reacties",
+  "description": "De Samsung QN80H is een betaalbare QD-miniled-tv die ongeveer evenveel kost als de TCL C7L. Wat is de betere koop?",
+  "first": "Fri, 04 Dec 2026 08:25:11 +0000",
+  "guid": "https://tweakers.net/reviews/15670",
+  "link": "https://tweakers.net/reviews/15670/samsung-qn80h-miniled-tv-betaalbare-allrounder-met-redelijke-hdr.html",
+  "pubDate": "Fri, 04 Dec 2026 09:00:00 +0100",
+  "title": "Quicktest - Samsung QN80H-miniled-tv - Betaalbare allrounder met redelijke hdr"
  },
  "https://tweakers.net/reviews/15672": {
   "author": "Arnoud Wokke",

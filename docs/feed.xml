@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 04 Dec 2026 19:07:42 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 19:22:45 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Nog meer sinterklaasstress: cadeaukaarten zijn door hack niet te verzilveren</title>
+    <link>https://tweakers.net/nieuws/255304/nog-meer-sinterklaasstress-cadeaukaarten-zijn-door-hack-niet-te-verzilveren.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255304</guid>
+    <pubDate>Fri, 04 Dec 2026 20:20:22 +0100</pubDate>
+    <description>Een groot platform waar Nederlanders cadeaukaarten kunnen inleveren, is op zijn vroegst na het weekend beschikbaar. Het bedrijf achter het platform, Intersolve, zegt dat het nog zeker dit weekend nodig heeft om beveiligingscontroles uit te voeren, nadat het eerder deze week werd gehackt. Als Sinterklaas dit weekend nog last-minute een cadeaukaart wil kopen, kan dat niet altijd. Ook het inwisselen is niet mogelijk.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255304/nog-meer-sinterklaasstress-cadeaukaarten-zijn-door-hack-niet-te-verzilveren.html#reacties</comments>
+  </item>
   <item>
     <title>Chrome en Firefox accepteren 'oude' certs vanwege quantumveiligheid niet meer</title>
     <link>https://tweakers.net/nieuws/255302/chrome-en-firefox-accepteren-oude-certs-vanwege-quantumveiligheid-niet-meer.html</link>

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 04 Dec 2026 08:55:16 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 09:25:19 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -16,14 +16,24 @@
     <height>192</height>
   </image>
   <item>
-    <title>Lossless PS5-audio met weinig vertraging komt naar Razer- en JBL-producten</title>
-    <link>https://tweakers.net/nieuws/255256/lossless-ps5-audio-met-weinig-vertraging-komt-naar-razer-en-jbl-producten.html</link>
+    <title>ASML ontslaat 'slechts' 441 werknemers in Nederland in plaats van 1400</title>
+    <link>https://tweakers.net/nieuws/255262/asml-ontslaat-slechts-441-werknemers-in-nederland-in-plaats-van-1400.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255262</guid>
+    <pubDate>Fri, 04 Dec 2026 10:06:48 +0100</pubDate>
+    <description>Chipmachinefabrikant ASML ontslaat 'slechts' 441 werknemers in Nederland. Eerder kondigde het bedrijf nog aan 1400 banen in Nederland te schrappen. Ruim honderd medewerkers zijn al vrijwillig vertrokken. ASML kondigde de ontslagronde begin dit jaar aan. Vooral managers moeten weg bij het bedrijf.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255262/asml-ontslaat-slechts-441-werknemers-in-nederland-in-plaats-van-1400.html#reacties</comments>
+  </item>
+  <item>
+    <title>Sony stelt PlayStation Link open voor Razer, JBL en Turtle Beach</title>
+    <link>https://tweakers.net/nieuws/255256/sony-stelt-playstation-link-open-voor-razer-jbl-en-turtle-beach.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255256</guid>
     <pubDate>Fri, 04 Dec 2026 09:27:05 +0100</pubDate>
     <description>Bedrijven als Audeze, Backbone, JBL, Nacon, Razer en Turtle Beach gaan de PlayStation Link-techniek gebruiken voor hun producten. Deze techniek zorgt voor een draadloze verbinding met weinig vertraging en kan bijvoorbeeld voor lossless audio gebruikt worden. Sony bracht in 2023 de eerste audioproducten met Link uit.</description>
     <dc:creator>Hayte Hugo</dc:creator>
     <category>Nieuws / Gaming / Gaming headsets</category>
-    <comments>https://tweakers.net/nieuws/255256/lossless-ps5-audio-met-weinig-vertraging-komt-naar-razer-en-jbl-producten.html#reacties</comments>
+    <comments>https://tweakers.net/nieuws/255256/sony-stelt-playstation-link-open-voor-razer-jbl-en-turtle-beach.html#reacties</comments>
   </item>
   <item>
     <title>Quicktest - Samsung QN80H-miniled-tv - Betaalbare allrounder met redelijke hdr</title>
@@ -5124,16 +5134,6 @@
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / Gaming / Games</category>
     <comments>https://tweakers.net/nieuws/254132/arenanet-kondigt-roguelike-uitbreiding-voor-21-jaar-oude-guild-wars-aan.html#reacties</comments>
-  </item>
-  <item>
-    <title>Cyberaanval bezorgt AH-moederbedrijf 75 tot 100 miljoen euro minder winst</title>
-    <link>https://tweakers.net/nieuws/254128/cyberaanval-bezorgt-ah-moederbedrijf-75-tot-100-miljoen-euro-minder-winst.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254128</guid>
-    <pubDate>Wed, 04 Nov 2026 10:13:33 +0100</pubDate>
-    <description>Ahold Delhaize verwacht door de hackaanval van vorige maand 200 tot 250 miljoen euro minder omzet en 75 tot 100 miljoen euro minder aan operationele winst. Dat meldt het moederbedrijf van Albert Heijn bij de presentatie van de kwartaalcijfers. Het voorziet over het hele jaar minder winst te maken.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
-    <comments>https://tweakers.net/nieuws/254128/cyberaanval-bezorgt-ah-moederbedrijf-75-tot-100-miljoen-euro-minder-winst.html#reacties</comments>
   </item>
 </channel>
 </rss>

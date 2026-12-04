@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 04 Dec 2026 08:40:14 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 08:55:16 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -66,14 +66,14 @@
     <comments>https://tweakers.net/best-buy-guide/desktops/beste-thuisserver#reacties</comments>
   </item>
   <item>
-    <title>Google werkt met Monument Valley-maker aan Gemini 4-tool voor gameontwikkeling</title>
-    <link>https://tweakers.net/nieuws/255252/google-werkt-met-monument-valley-maker-aan-gemini-4-tool-voor-gameontwikkeling.html</link>
+    <title>Google brengt tool uit voor het maken van games met Gemini 4</title>
+    <link>https://tweakers.net/nieuws/255252/google-brengt-tool-uit-voor-het-maken-van-games-met-gemini-4.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255252</guid>
     <pubDate>Thu, 03 Dec 2026 21:33:17 +0100</pubDate>
-    <description>Google heeft een tool uitgebracht voor het maken van games met Gemini 4. Daarbij kunnen gebruikers niet alleen via tekstprompts, maar ook met krabbels op het scherm om aanpassingen vragen. Volgens Google werkt de maker van de Monument Valley-games al met de tool.</description>
+    <description>Google heeft een tool uitgebracht voor het maken van games met Gemini 4. Daarbij kunnen gebruikers niet alleen via tekstprompts, maar ook met krabbels op het scherm om aanpassingen vragen.</description>
     <dc:creator>Kevin Krikhaar</dc:creator>
     <category>Nieuws / Gaming / Gameontwikkeling</category>
-    <comments>https://tweakers.net/nieuws/255252/google-werkt-met-monument-valley-maker-aan-gemini-4-tool-voor-gameontwikkeling.html#reacties</comments>
+    <comments>https://tweakers.net/nieuws/255252/google-brengt-tool-uit-voor-het-maken-van-games-met-gemini-4.html#reacties</comments>
   </item>
   <item>
     <title>Consortium met SURF en TU/e geeft eerste taalmodel Prelude 9B vrij</title>

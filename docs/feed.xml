@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 04 Dec 2026 12:25:40 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 12:40:42 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Frankrijk steunt Tesla TAD en brengt Europese goedkeuring binnen handbereik</title>
+    <link>https://tweakers.net/nieuws/255272/frankrijk-steunt-tesla-tad-en-brengt-europese-goedkeuring-binnen-handbereik.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255272</guid>
+    <pubDate>Fri, 04 Dec 2026 13:24:53 +0100</pubDate>
+    <description>Frankrijk gaat voor Europese goedkeuring van Tesla TAD – voorheen FSD – stemmen. Daarmee is Europese goedkeuring een grote stap dichterbij. Als Spanje, Polen of Roemenië ook voorstemmen, mag het systeem in heel de Europese Unie gebruikt worden. De stemming staat vooralsnog gepland voor 15 december.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255272/frankrijk-steunt-tesla-tad-en-brengt-europese-goedkeuring-binnen-handbereik.html#reacties</comments>
+  </item>
   <item>
     <title>WhatsApp test chatverzoeken om makkelijker naar locatie te vragen</title>
     <link>https://tweakers.net/nieuws/255270/whatsapp-test-chatverzoeken-om-makkelijker-naar-locatie-te-vragen.html</link>
@@ -5114,16 +5124,6 @@
     <dc:creator>Tijs Hofmans</dc:creator>
     <category>Nieuws / IT Pro / Software development</category>
     <comments>https://tweakers.net/nieuws/254126/indieplatform-itch-punt-io-verwijdert-terabytes-aan-ai-slop-en-breidt-ai-filter-uit.html#reacties</comments>
-  </item>
-  <item>
-    <title>Koelinghack treft ook Duitse supermarkten, EU start onderzoek</title>
-    <link>https://tweakers.net/nieuws/254142/koelinghack-treft-ook-duitse-supermarkten-eu-start-onderzoek.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254142</guid>
-    <pubDate>Wed, 04 Nov 2026 13:35:58 +0100</pubDate>
-    <description>Ook de koelingen van de Duitse supermarktketens Edeka, CAP en REWE zijn gehackt. Daardoor liep de temperatuur in de koelingen flink op. Volgens Tagesschau gaat het om in totaal vijf supermarkten in de deelstaten Noordrijn-Westfalen, Nedersaksen en Beieren.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/254142/koelinghack-treft-ook-duitse-supermarkten-eu-start-onderzoek.html#reacties</comments>
   </item>
 </channel>
 </rss>

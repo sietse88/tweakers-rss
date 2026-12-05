@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 05 Dec 2026 19:53:44 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 20:23:47 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4924,26 +4924,6 @@
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / IT Pro / Politiek en recht</category>
     <comments>https://tweakers.net/nieuws/254228/google-meta-en-tiktok-vechten-californisch-verbod-op-verslavende-feeds-aan.html#reacties</comments>
-  </item>
-  <item>
-    <title>Bluetooth krijgt volgend jaar snelheidsboost van 2Mbit/s naar 7,5Mbit/s</title>
-    <link>https://tweakers.net/nieuws/254208/bluetooth-krijgt-volgend-jaar-snelheidsboost-van-2mbit-s-naar-7-komma-5mbit-s.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254208</guid>
-    <pubDate>Thu, 05 Nov 2026 21:23:00 +0100</pubDate>
-    <description>De Bluetooth Special Interest Group heeft High Data Throughput (HDT) goedgekeurd als onderdeel van Bluetooth Core 7.0. Daarmee gaat de maximale doorvoersnelheid van 2Mbit/s naar 7,5Mbit/s. Volgend jaar verschijnen de eerste apparaten.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Overige componenten</category>
-    <comments>https://tweakers.net/nieuws/254208/bluetooth-krijgt-volgend-jaar-snelheidsboost-van-2mbit-s-naar-7-komma-5mbit-s.html#reacties</comments>
-  </item>
-  <item>
-    <title>Claude kan in navolging van ChatGPT financiën bijhouden door koppeling met bank</title>
-    <link>https://tweakers.net/nieuws/254224/claude-kan-in-navolging-van-chatgpt-financien-bijhouden-door-koppeling-met-bank.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254224</guid>
-    <pubDate>Thu, 05 Nov 2026 21:12:00 +0100</pubDate>
-    <description>Anthropic heeft Claude Personal Finance aangekondigd, een manier om via een koppeling met een bank persoonlijke geldzaken in de gaten te houden. De functie werkt voorlopig alleen nog in Anthropics thuisland, de Verenigde Staten.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/254224/claude-kan-in-navolging-van-chatgpt-financien-bijhouden-door-koppeling-met-bank.html#reacties</comments>
   </item>
 </channel>
 </rss>

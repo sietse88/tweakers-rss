@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 05 Dec 2026 10:48:52 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 11:33:56 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Bitcoin daalt snel in waarde door geruchten over zwakke encryptie</title>
+    <link>https://tweakers.net/nieuws/255316/bitcoin-daalt-snel-in-waarde-door-geruchten-over-zwakke-encryptie.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255316</guid>
+    <pubDate>Sat, 05 Dec 2026 12:19:42 +0100</pubDate>
+    <description>De prijs van de bitcoin is gezakt tot zo'n 40.000 euro, waarschijnlijk vanwege recente geruchten dat encryptie sneller zou kunnen worden gekraakt dan gedacht. Daar zijn nog geen bewijzen voor, maar cryptovaluta hebben doorgaans meer last van zulke sentimenten.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/255316/bitcoin-daalt-snel-in-waarde-door-geruchten-over-zwakke-encryptie.html#reacties</comments>
+  </item>
   <item>
     <title>SK hynix gaat toch geen NAND-geheugenfabriek in New York bouwen</title>
     <link>https://tweakers.net/nieuws/255314/sk-hynix-gaat-toch-geen-nand-geheugenfabriek-in-new-york-bouwen.html</link>

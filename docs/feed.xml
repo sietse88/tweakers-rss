@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 05 Dec 2026 11:33:56 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 11:48:58 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>W4 Games maakt consoleporttechnologie beschikbaar voor Godot-ontwikkelaars</title>
+    <link>https://tweakers.net/nieuws/255318/w4-games-maakt-consoleporttechnologie-beschikbaar-voor-godot-ontwikkelaars.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255318</guid>
+    <pubDate>Sat, 05 Dec 2026 12:42:44 +0100</pubDate>
+    <description>De stichting achter opensourcegame-engine Godot mag gratis gebruikmaken van de commerciële consoleportingtechnologie van W4 Games. Het gaat om technologie waarmee ontwikkelaars games op basis van Godot naar consoles kunnen overbrengen. W4 Games werd juist opgericht door Godot-ontwikkelaars.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Software development</category>
+    <comments>https://tweakers.net/nieuws/255318/w4-games-maakt-consoleporttechnologie-beschikbaar-voor-godot-ontwikkelaars.html#reacties</comments>
+  </item>
   <item>
     <title>Bitcoin daalt snel in waarde door geruchten over zwakke encryptie</title>
     <link>https://tweakers.net/nieuws/255316/bitcoin-daalt-snel-in-waarde-door-geruchten-over-zwakke-encryptie.html</link>

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 05 Dec 2026 12:04:01 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 12:34:03 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -5094,16 +5094,6 @@
     <dc:creator>Dennis de Vries</dc:creator>
     <category>Nieuws / Tablets en telefoons / Smartphones</category>
     <comments>https://tweakers.net/nieuws/254182/motorola-signature-27-van-1399-euro-heeft-tandemoled-en-loficcamera.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nederland wil start-ups inzetten om glasvezelkabels in Noordzee te beschermen</title>
-    <link>https://tweakers.net/nieuws/254188/nederland-wil-start-ups-inzetten-om-glasvezelkabels-in-noordzee-te-beschermen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254188</guid>
-    <pubDate>Thu, 05 Nov 2026 13:33:00 +0100</pubDate>
-    <description>De Nederlandse overheid wil start-ups, bedrijven en kennisinstellingen inzetten om kritieke infrastructuur in de Noordzee, zoals glasvezelkabels, beter te beschermen. Defensie schrijft hiervoor nu een opdracht uit, vooruitlopend op een nieuw instituut voor innovatie.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Marktontwikkelingen</category>
-    <comments>https://tweakers.net/nieuws/254188/nederland-wil-start-ups-inzetten-om-glasvezelkabels-in-noordzee-te-beschermen.html#reacties</comments>
   </item>
 </channel>
 </rss>

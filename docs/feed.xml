@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:23:33 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 18:38:35 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4964,16 +4964,6 @@
     <dc:creator>Arnoud Wokke</dc:creator>
     <category>Nieuws / IT Pro / Websites en community's</category>
     <comments>https://tweakers.net/nieuws/254218/x-claimt-dat-de-website-sneller-werkt-door-herontwerp.html#reacties</comments>
-  </item>
-  <item>
-    <title>EA brengt Wing Commander opnieuw uit met communitymods erin</title>
-    <link>https://tweakers.net/nieuws/254220/ea-brengt-wing-commander-opnieuw-uit-met-communitymods-erin.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254220</guid>
-    <pubDate>Thu, 05 Nov 2026 19:30:00 +0100</pubDate>
-    <description>EA brengt 25 klassieke games uit via Steam, Good Old Games en de eigen app. Daaronder vallen Anniversary Editions van Wing Commander en Road Rash. Wing Commander bevat mods die de community heeft gemaakt.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Software boeken</category>
-    <comments>https://tweakers.net/nieuws/254220/ea-brengt-wing-commander-opnieuw-uit-met-communitymods-erin.html#reacties</comments>
   </item>
 </channel>
 </rss>

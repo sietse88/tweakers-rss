@@ -4887,7 +4887,7 @@
   "author": "Tijs Hofmans",
   "category": "Nieuws / IT Pro / Internettoegang",
   "comments": "https://tweakers.net/nieuws/255296/qwen4-ai-model-heeft-veel-parameters-maar-draait-goed-op-consumentenhardware.html#reacties",
-  "description": "Alibaba heeft een nieuwe versie van het AI-model Qwen uitgebracht die in theorie op een consumenten-pc kan draaien. Qwen4-35B heeft 35 miljard parameters en een contextvenster van een miljoen tokens. Het gaat om een mixture-of-expertsmodel, wat betekent dat het model niet alle parameters tegelijk gebruikt. Daardoor het model wel groot is, maar relatief weinig geheugen en rekenkracht nodig heeft.",
+  "description": "Alibaba heeft een nieuwe versie van het AI-model Qwen uitgebracht die in theorie op een consumenten-pc kan draaien. Qwen4-35B heeft 35 miljard parameters en een contextvenster van een miljoen tokens. Het gaat om een mixture-of-expertsmodel, wat betekent dat het model niet alle parameters tegelijk gebruikt. Daardoor is het model wel groot, maar relatief weinig geheugen en rekenkracht nodig heeft.",
   "first": "Fri, 04 Dec 2026 17:52:32 +0000",
   "guid": "https://tweakers.net/nieuws/255296",
   "link": "https://tweakers.net/nieuws/255296/qwen4-ai-model-heeft-veel-parameters-maar-draait-goed-op-consumentenhardware.html",

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 05 Dec 2026 17:38:28 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 18:23:33 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4974,16 +4974,6 @@
     <dc:creator>Arnoud Wokke</dc:creator>
     <category>Nieuws / Computers / Software boeken</category>
     <comments>https://tweakers.net/nieuws/254220/ea-brengt-wing-commander-opnieuw-uit-met-communitymods-erin.html#reacties</comments>
-  </item>
-  <item>
-    <title>'YouTube werkt aan experimentele app met naam Tamba'</title>
-    <link>https://tweakers.net/nieuws/254214/youtube-werkt-aan-experimentele-app-met-naam-tamba.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254214</guid>
-    <pubDate>Thu, 05 Nov 2026 19:10:00 +0100</pubDate>
-    <description>YouTube lijkt te werken aan een experimentele app met de naam Tamba. De app richt zich vermoedelijk op Shorts en sociale functies op het videoplatform.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Beeld en geluid / Audio</category>
-    <comments>https://tweakers.net/nieuws/254214/youtube-werkt-aan-experimentele-app-met-naam-tamba.html#reacties</comments>
   </item>
 </channel>
 </rss>

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 05 Dec 2026 12:34:03 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 13:04:06 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -5084,16 +5084,6 @@
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / Gaming / Consoles</category>
     <comments>https://tweakers.net/nieuws/254194/nintendo-verkoopt-41-procent-minder-switch-2-consoles-na-prijsverhoging-door-ram.html#reacties</comments>
-  </item>
-  <item>
-    <title>Motorola Signature 27 van 1399 euro heeft tandemoled en loficcamera</title>
-    <link>https://tweakers.net/nieuws/254182/motorola-signature-27-van-1399-euro-heeft-tandemoled-en-loficcamera.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254182</guid>
-    <pubDate>Thu, 05 Nov 2026 14:00:00 +0100</pubDate>
-    <description>Motorola introduceert zijn nieuwe topmodel voor 2027: de Signature 27. De smartphone heeft een scherm met twee gestapelde oleddisplays, een loficcamera en een 2nm-Snapdragon-soc. Ook ondersteunt hij het besturingssysteem GrapheneOS. Het toestel is te koop vanaf 1399 euro.</description>
-    <dc:creator>Dennis de Vries</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254182/motorola-signature-27-van-1399-euro-heeft-tandemoled-en-loficcamera.html#reacties</comments>
   </item>
 </channel>
 </rss>

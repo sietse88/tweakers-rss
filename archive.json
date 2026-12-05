@@ -109,17 +109,6 @@
   "pubDate": "Wed, 11 Nov 2026 15:11:02 +0100",
   "title": "Cyanogen-maker wil Linux-distro met vrij te kiezen AI in 2027 uitbrengen"
  },
- "https://tweakers.net/nieuws/254176": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / IT Pro / Software development",
-  "comments": "https://tweakers.net/nieuws/254176/discord-stapt-volledig-over-op-rust-en-bespaart-tot-92-procent-ram-in-windows.html#reacties",
-  "description": "Discord stapt af van de Electron- en React Native-frameworks voor zijn clientapps en herschrijft de apps volledig in Rust. Dit kan het geheugengebruik van de app terugbrengen van enkele gigabytes naar een paar honderd megabytes. Cto en medeoprichter Stanislav Vishnevskiy toont dit in een screenshot.",
-  "first": "Thu, 05 Nov 2026 10:20:39 +0000",
-  "guid": "https://tweakers.net/nieuws/254176",
-  "link": "https://tweakers.net/nieuws/254176/discord-stapt-volledig-over-op-rust-en-bespaart-tot-92-procent-ram-in-windows.html",
-  "pubDate": "Thu, 05 Nov 2026 11:03:54 +0100",
-  "title": "Discord stapt volledig over op Rust en bespaart tot 92 procent ram in Windows"
- },
  "https://tweakers.net/nieuws/254182": {
   "author": "Dennis de Vries",
   "category": "Nieuws / Tablets en telefoons / Smartphones",
@@ -4948,6 +4937,28 @@
   "link": "https://tweakers.net/nieuws/255306/eigen-huis-helft-van-nederlanders-sluit-thuisbatterij-onveilig-aan.html",
   "pubDate": "Fri, 04 Dec 2026 20:37:54 +0100",
   "title": "Eigen Huis: helft van Nederlanders sluit thuisbatterij onveilig aan"
+ },
+ "https://tweakers.net/nieuws/255310": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / Computers / Beveiliging en antivirus",
+  "comments": "https://tweakers.net/nieuws/255310/g-punt-skill-haalt-downloads-offline-nadat-website-malware-leek-te-verspreiden.html#reacties",
+  "description": "G.Skill heeft de meeste downloads van zijn website verwijderd, waarschijnlijk nadat die eerder leken te zijn gekaapt en malware verspreidden. Bleeping Computer meldde eerder dat de downloadlinks verwezen naar een extern domein en dat de downloads virussen leken te bevatten.",
+  "first": "Sat, 05 Dec 2026 10:18:50 +0000",
+  "guid": "https://tweakers.net/nieuws/255310",
+  "link": "https://tweakers.net/nieuws/255310/g-punt-skill-haalt-downloads-offline-nadat-website-malware-leek-te-verspreiden.html",
+  "pubDate": "Sat, 05 Dec 2026 10:00:00 +0100",
+  "title": "G.Skill haalt downloads offline nadat website malware leek te verspreiden"
+ },
+ "https://tweakers.net/nieuws/255312": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / Tablets en telefoons / Mobiele besturingssystemen",
+  "comments": "https://tweakers.net/nieuws/255312/google-geeft-eerste-beta-van-android-18-vrij-met-andere-geheugenlimieten.html#reacties",
+  "description": "Google heeft de eerste bètabuild voor Android 18 uitgebracht. Die is alleen beschikbaar voor Pixel-telefoons. In de eerste bèta krijgen apps andere limieten op het geheugen dat ze op de achtergrond kunnen gebruiken. Ook Android 17 kende zulke limieten, maar Android 18 breidt die regels verder uit.",
+  "first": "Sat, 05 Dec 2026 10:18:50 +0000",
+  "guid": "https://tweakers.net/nieuws/255312",
+  "link": "https://tweakers.net/nieuws/255312/google-geeft-eerste-beta-van-android-18-vrij-met-andere-geheugenlimieten.html",
+  "pubDate": "Sat, 05 Dec 2026 11:13:38 +0100",
+  "title": "Google geeft eerste bèta van Android 18 vrij met andere geheugenlimieten"
  },
  "https://tweakers.net/reviews/15416": {
   "author": "Dennis de Vries",

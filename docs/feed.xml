@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 05 Dec 2026 08:18:43 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 10:18:50 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,26 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Google geeft eerste bèta van Android 18 vrij met andere geheugenlimieten</title>
+    <link>https://tweakers.net/nieuws/255312/google-geeft-eerste-beta-van-android-18-vrij-met-andere-geheugenlimieten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255312</guid>
+    <pubDate>Sat, 05 Dec 2026 11:13:38 +0100</pubDate>
+    <description>Google heeft de eerste bètabuild voor Android 18 uitgebracht. Die is alleen beschikbaar voor Pixel-telefoons. In de eerste bèta krijgen apps andere limieten op het geheugen dat ze op de achtergrond kunnen gebruiken. Ook Android 17 kende zulke limieten, maar Android 18 breidt die regels verder uit.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Mobiele besturingssystemen</category>
+    <comments>https://tweakers.net/nieuws/255312/google-geeft-eerste-beta-van-android-18-vrij-met-andere-geheugenlimieten.html#reacties</comments>
+  </item>
+  <item>
+    <title>G.Skill haalt downloads offline nadat website malware leek te verspreiden</title>
+    <link>https://tweakers.net/nieuws/255310/g-punt-skill-haalt-downloads-offline-nadat-website-malware-leek-te-verspreiden.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255310</guid>
+    <pubDate>Sat, 05 Dec 2026 10:00:00 +0100</pubDate>
+    <description>G.Skill heeft de meeste downloads van zijn website verwijderd, waarschijnlijk nadat die eerder leken te zijn gekaapt en malware verspreidden. Bleeping Computer meldde eerder dat de downloadlinks verwezen naar een extern domein en dat de downloads virussen leken te bevatten.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255310/g-punt-skill-haalt-downloads-offline-nadat-website-malware-leek-te-verspreiden.html#reacties</comments>
+  </item>
   <item>
     <title>Achtergrond - Minder afhankelijk van gps: Nederland gaat de tijd verspreiden via glasvezel</title>
     <link>https://tweakers.net/reviews/15712/minder-afhankelijk-van-gps-nederland-gaat-de-tijd-verspreiden-via-glasvezel.html</link>
@@ -5054,16 +5074,6 @@
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / IT Pro / Marktontwikkelingen</category>
     <comments>https://tweakers.net/nieuws/254188/nederland-wil-start-ups-inzetten-om-glasvezelkabels-in-noordzee-te-beschermen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Discord stapt volledig over op Rust en bespaart tot 92 procent ram in Windows</title>
-    <link>https://tweakers.net/nieuws/254176/discord-stapt-volledig-over-op-rust-en-bespaart-tot-92-procent-ram-in-windows.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254176</guid>
-    <pubDate>Thu, 05 Nov 2026 11:03:54 +0100</pubDate>
-    <description>Discord stapt af van de Electron- en React Native-frameworks voor zijn clientapps en herschrijft de apps volledig in Rust. Dit kan het geheugengebruik van de app terugbrengen van enkele gigabytes naar een paar honderd megabytes. Cto en medeoprichter Stanislav Vishnevskiy toont dit in een screenshot.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Software development</category>
-    <comments>https://tweakers.net/nieuws/254176/discord-stapt-volledig-over-op-rust-en-bespaart-tot-92-procent-ram-in-windows.html#reacties</comments>
   </item>
 </channel>
 </rss>

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 05 Dec 2026 13:19:09 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 17:08:24 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -150,7 +150,7 @@
     <link>https://tweakers.net/nieuws/255268/cloudflare-vervroegt-volledige-overstap-naar-postquantumcryptografie-naar-2027.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255268</guid>
     <pubDate>Fri, 04 Dec 2026 16:47:19 +0100</pubDate>
-    <description>Internetprovider Cloudflare vervroegt de volledige overstap naar postquantumcryptografie van 2029 naar 2027. Dat doet het bedrijf naar aanleiding van waarschuwingen van zowel inlichtingendiensten als AI-bedrijven. Die hintten er deze week op dat versleuteling niet meer veilig zou zijn, al zijn daar nog geen concrete signalen voor.</description>
+    <description>Internetdienstverlener Cloudflare vervroegt de volledige overstap naar postquantumcryptografie van 2029 naar 2027. Dat doet het bedrijf naar aanleiding van waarschuwingen van zowel inlichtingendiensten als AI-bedrijven. Die hintten er deze week op dat versleuteling niet meer veilig zou zijn, al zijn daar nog geen concrete signalen voor.</description>
     <dc:creator>Lumen Heijdendael</dc:creator>
     <category>Nieuws / IT Pro / Economie en maatschappij</category>
     <comments>https://tweakers.net/nieuws/255268/cloudflare-vervroegt-volledige-overstap-naar-postquantumcryptografie-naar-2027.html#reacties</comments>
@@ -4994,96 +4994,6 @@
     <dc:creator>Arnoud Wokke</dc:creator>
     <category>Nieuws / Tablets en telefoons / Smartphones</category>
     <comments>https://tweakers.net/nieuws/254212/wsj-apple-verdient-meer-aan-opslagvarianten-ondanks-gestegen-inkoopprijzen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Leaker: Xiaomi werkt aan Chinese smartphone met 11.000mAh-accu</title>
-    <link>https://tweakers.net/nieuws/254210/leaker-xiaomi-werkt-aan-chinese-smartphone-met-11000mah-accu.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254210</guid>
-    <pubDate>Thu, 05 Nov 2026 17:35:39 +0100</pubDate>
-    <description>De Chinese smartphonefabrikant Xiaomi zou binnenkort een smartphone willen uitbrengen met een 11.000mAh-accu. Dat meldt leaker Digital Chat Station. Dat is de hoogste capaciteit in een Xiaomi-smartphone tot nu toe.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254210/leaker-xiaomi-werkt-aan-chinese-smartphone-met-11000mah-accu.html#reacties</comments>
-  </item>
-  <item>
-    <title>Bloomberg: Chinese klanten krijgen maar 1 procent van bestelde Nvidia RTX PRO's</title>
-    <link>https://tweakers.net/nieuws/254202/bloomberg-chinese-klanten-krijgen-maar-1-procent-van-bestelde-nvidia-rtx-pros.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254202</guid>
-    <pubDate>Thu, 05 Nov 2026 16:22:26 +0100</pubDate>
-    <description>Alibaba, Tencent, ByteDance en andere Chinese AI- en cloudbedrijven verwachten dat ze de komende vier maanden slechts enkele tienduizenden RTX PRO 5500 zullen ontvangen. Dat is slechts 1 procent van het totale aantal bestelde chips.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Computers / Videokaarten</category>
-    <comments>https://tweakers.net/nieuws/254202/bloomberg-chinese-klanten-krijgen-maar-1-procent-van-bestelde-nvidia-rtx-pros.html#reacties</comments>
-  </item>
-  <item>
-    <title>Kwetsbaarheid in Paint is niet te patchen vanwege uitrolfout van Microsoft</title>
-    <link>https://tweakers.net/nieuws/254192/kwetsbaarheid-in-paint-is-niet-te-patchen-vanwege-uitrolfout-van-microsoft.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254192</guid>
-    <pubDate>Thu, 05 Nov 2026 16:20:42 +0100</pubDate>
-    <description>Door een kwetsbaarheid in Microsoft Paint kunnen hackers op afstand code uitvoeren op het systeem waarop Paint draait. Microsoft geeft de kwetsbaarheid een CVSS-score van 8,1 uit 10. De maker van Windows zegt een beveiligingsupdate te hebben uitgebracht, maar lijkt die nog niet te hebben uitgerold.</description>
-    <dc:creator>Lumen Heijdendael</dc:creator>
-    <category>Nieuws / IT Pro / Software development</category>
-    <comments>https://tweakers.net/nieuws/254192/kwetsbaarheid-in-paint-is-niet-te-patchen-vanwege-uitrolfout-van-microsoft.html#reacties</comments>
-  </item>
-  <item>
-    <title>Hackers stelen 118 miljoen euro van Franse bank</title>
-    <link>https://tweakers.net/nieuws/254200/hackers-stelen-118-miljoen-euro-van-franse-bank.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254200</guid>
-    <pubDate>Thu, 05 Nov 2026 15:49:52 +0100</pubDate>
-    <description>Hackers hebben bij een cyberaanval geld gestolen van de Franse bank Crédit Mutuel Arkéa. Door de aanval konden de criminelen frauduleuze transacties uitvoeren. De bank heeft naar verluidt 118 miljoen euro schade geleden. De hack heeft geen financiële gevolgen voor klanten.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/254200/hackers-stelen-118-miljoen-euro-van-franse-bank.html#reacties</comments>
-  </item>
-  <item>
-    <title>XBOX Cloud Gaming laat smart-tv-gebruikers telefoon als controller inzetten</title>
-    <link>https://tweakers.net/nieuws/254196/xbox-cloud-gaming-laat-smart-tv-gebruikers-telefoon-als-controller-inzetten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254196</guid>
-    <pubDate>Thu, 05 Nov 2026 15:22:15 +0100</pubDate>
-    <description>XBOX rolt de mogelijkheid uit om een smartphone te gebruiken als controller voor XBOX Cloud Gaming. Daarvoor hebben gebruikers een compatibele tv en een telefoon met minimaal Android 12.0 of iOS 14.4 nodig. De functie komt geleidelijk beschikbaar voor gebruikers die Preview Features hebben ingeschakeld.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254196/xbox-cloud-gaming-laat-smart-tv-gebruikers-telefoon-als-controller-inzetten.html#reacties</comments>
-  </item>
-  <item>
-    <title>Moto buds 2 ultra hebben actieve ruisonderdrukking van Bose en kosten 200 euro</title>
-    <link>https://tweakers.net/nieuws/254190/moto-buds-2-ultra-hebben-actieve-ruisonderdrukking-van-bose-en-kosten-200-euro.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254190</guid>
-    <pubDate>Thu, 05 Nov 2026 15:09:15 +0100</pubDate>
-    <description>Motorola heeft de moto buds 2 ultra uitgebracht. De oordopjes hebben onder meer actieve ruisonderdrukking (anc) en afstelling door Bose. De moto buds 2 ultra zijn vanaf begin december verkrijgbaar voor 200 euro.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Beeld en geluid / Oordopjes</category>
-    <comments>https://tweakers.net/nieuws/254190/moto-buds-2-ultra-hebben-actieve-ruisonderdrukking-van-bose-en-kosten-200-euro.html#reacties</comments>
-  </item>
-  <item>
-    <title>Quicktest - Apple iMac 24" (2026) met M6 - Kleine upgrades voor fijne all-in-one</title>
-    <link>https://tweakers.net/reviews/15554/apple-imac-24-inch-2026-met-m6-kleine-upgrades-voor-fijne-all-in-one.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15554</guid>
-    <pubDate>Thu, 05 Nov 2026 15:00:00 +0100</pubDate>
-    <description>Na de MacBook Pro en de Mac Mini stopt Apple zijn nieuwste M6-chip ook in de iMac 24". Behalve die specbump is er vrijwel niks veranderd.</description>
-    <dc:creator>Friso Weijers</dc:creator>
-    <category>Quicktest / Computers / Pc's</category>
-    <comments>https://tweakers.net/reviews/15554/apple-imac-24-inch-2026-met-m6-kleine-upgrades-voor-fijne-all-in-one.html#reacties</comments>
-  </item>
-  <item>
-    <title>Review - Apple MacBook Pro Proled XDR Display - Beste laptopscherm met touch als bonus</title>
-    <link>https://tweakers.net/reviews/15560/apple-macbook-pro-proled-xdr-display-beste-laptopscherm-met-touch-als-bonus.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15560</guid>
-    <pubDate>Thu, 05 Nov 2026 15:00:00 +0100</pubDate>
-    <description>Apple voegt oled en een touchscreen toe aan zijn MacBook Pro. Hoe bevallen deze wijzigingen?</description>
-    <dc:creator>Jelle Stuip</dc:creator>
-    <category>Review / Computers / Laptops</category>
-    <comments>https://tweakers.net/reviews/15560/apple-macbook-pro-proled-xdr-display-beste-laptopscherm-met-touch-als-bonus.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nintendo verkoopt 41 procent minder Switch 2-consoles na prijsverhoging door ram</title>
-    <link>https://tweakers.net/nieuws/254194/nintendo-verkoopt-41-procent-minder-switch-2-consoles-na-prijsverhoging-door-ram.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254194</guid>
-    <pubDate>Thu, 05 Nov 2026 14:51:30 +0100</pubDate>
-    <description>Nintendo zag de verkoop van zijn Switch 2 met 41 procent dalen in het afgelopen kwartaal vergeleken met dezelfde periode een jaar eerder. Over de afgelopen twee kwartalen was die daling 37,4 procent. Deze forse afname volgt op prijsverhogingen voor de gameconsole vanwege stijgende geheugenprijzen. De gameverkoop compenseert de daling deels.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / Gaming / Consoles</category>
-    <comments>https://tweakers.net/nieuws/254194/nintendo-verkoopt-41-procent-minder-switch-2-consoles-na-prijsverhoging-door-ram.html#reacties</comments>
   </item>
 </channel>
 </rss>

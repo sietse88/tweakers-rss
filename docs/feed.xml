@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 06 Dec 2026 09:49:57 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 13:43:16 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,46 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Anthropic en OpenAI claimen zwakheden in cryptografie te hebben gevonden</title>
+    <link>https://tweakers.net/nieuws/255328/anthropic-en-openai-claimen-zwakheden-in-cryptografie-te-hebben-gevonden.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255328</guid>
+    <pubDate>Sun, 06 Dec 2026 13:44:05 +0100</pubDate>
+    <description>Anthropic en OpenAI hebben los van elkaar zwakheden gevonden in veelgebruikte cryptografie. Dit stellen de twee in een gezamenlijke verklaring waarin ze bewust geen details geven. Deze vondsten zitten achter de oproep van spionagedienst NSA voor versnelde overgang naar postquantumencryptie.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
+    <comments>https://tweakers.net/nieuws/255328/anthropic-en-openai-claimen-zwakheden-in-cryptografie-te-hebben-gevonden.html#reacties</comments>
+  </item>
+  <item>
+    <title>YouTube schrapt abonnementsuitbetalingen voor muziek die 'volledig AI' is</title>
+    <link>https://tweakers.net/nieuws/255322/youtube-schrapt-abonnementsuitbetalingen-voor-muziek-die-volledig-ai-is.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255322</guid>
+    <pubDate>Sun, 06 Dec 2026 13:10:40 +0100</pubDate>
+    <description>YouTube keert niet langer abonnementsgeld uit voor muziek die volgens het platform volledig met AI is gemaakt. Het zegt daarmee artiesten te beschermen en belonen. Het dochterbedrijf van AI-aanbieder Google verwijdert AI-gegenereerde muziek echter niet.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255322/youtube-schrapt-abonnementsuitbetalingen-voor-muziek-die-volledig-ai-is.html#reacties</comments>
+  </item>
+  <item>
+    <title>GL.iNet gaf zichzelf toegang tot klantenrouters tijdens onderzoek naar hack</title>
+    <link>https://tweakers.net/nieuws/255326/gl-punt-inet-gaf-zichzelf-toegang-tot-klantenrouters-tijdens-onderzoek-naar-hack.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255326</guid>
+    <pubDate>Sun, 06 Dec 2026 12:43:04 +0100</pubDate>
+    <description>GL.iNet onthult dat het zichzelf op afstand toegang gaf tot routers van klanten in zijn onderzoek naar de recente hack van routers en kvm-switches (keyboard, video, mouse) die het bedrijf biedt. Criminelen kregen vorige maand toegang tot een deel van die apparaten. Kort daarna deed de leverancier hetzelfde.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
+    <comments>https://tweakers.net/nieuws/255326/gl-punt-inet-gaf-zichzelf-toegang-tot-klantenrouters-tijdens-onderzoek-naar-hack.html#reacties</comments>
+  </item>
+  <item>
+    <title>Nvidia-ceo nam zijn persoonlijke laptop en smartphone mee bij bezoeken aan China</title>
+    <link>https://tweakers.net/nieuws/255324/nvidia-ceo-nam-zijn-persoonlijke-laptop-en-smartphone-mee-bij-bezoeken-aan-china.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255324</guid>
+    <pubDate>Sun, 06 Dec 2026 11:12:27 +0100</pubDate>
+    <description>Nvidia-ceo Jensen Huang nam zijn persoonlijke laptop en smartphone mee tijdens bezoeken aan China. Hij bewaart ook bedrijfsdata op die apparaten. De vermeende Chinese spion Alice Huang (geen familie) had fysieke toegang tot die apparaten. Dit gaf de ceo toe in zijn hoorzitting voor het Congres van de VS.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / Computers / Processors</category>
+    <comments>https://tweakers.net/nieuws/255324/nvidia-ceo-nam-zijn-persoonlijke-laptop-en-smartphone-mee-bij-bezoeken-aan-china.html#reacties</comments>
+  </item>
   <item>
     <title>Intel ontdekt hyperthreadingbug in Core-processors die het niet gaat fixen</title>
     <link>https://tweakers.net/nieuws/255320/intel-ontdekt-hyperthreadingbug-in-core-processors-die-het-niet-gaat-fixen.html</link>
@@ -230,7 +270,7 @@
     <link>https://tweakers.net/nieuws/255272/frankrijk-steunt-tesla-tad-en-brengt-europese-goedkeuring-binnen-handbereik.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255272</guid>
     <pubDate>Fri, 04 Dec 2026 13:24:53 +0100</pubDate>
-    <description>Frankrijk gaat voor Europese goedkeuring van Tesla TAD – voorheen FSD – stemmen. Daarmee is Europese goedkeuring een grote stap dichterbij. Als Spanje, Polen of Roemenië ook voor stemmen, mag het systeem in heel de Europese Unie gebruikt worden. De stemming staat vooralsnog gepland voor 15 december.</description>
+    <description>Frankrijk gaat voor Europese goedkeuring van Tesla TAD – voorheen FSD – stemmen. Daarmee is Europese goedkeuring een grote stap dichterbij. Als Spanje, Polen of Roemenië ook voorstemmen, mag het systeem in heel de Europese Unie gebruikt worden. De stemming staat vooralsnog gepland voor 15 december.</description>
     <dc:creator>Hayte Hugo</dc:creator>
     <category>Nieuws / IT Pro / Politiek en recht</category>
     <comments>https://tweakers.net/nieuws/255272/frankrijk-steunt-tesla-tad-en-brengt-europese-goedkeuring-binnen-handbereik.html#reacties</comments>
@@ -4834,76 +4874,6 @@
     <dc:creator>Kevin Krikhaar</dc:creator>
     <category>Nieuws / IT Pro / Internet</category>
     <comments>https://tweakers.net/nieuws/254252/hostingprovider-neostrada-wordt-deel-van-yourhosting-in-plaats-van-versio.html#reacties</comments>
-  </item>
-  <item>
-    <title>EU: TikTok schendt DSA met schadelijke 'rabbit holes'</title>
-    <link>https://tweakers.net/nieuws/254248/eu-tiktok-schendt-dsa-met-schadelijke-rabbit-holes.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254248</guid>
-    <pubDate>Fri, 06 Nov 2026 14:39:50 +0100</pubDate>
-    <description>TikTok schendt volgens onderzoek van de Europese Commissie de Digital Services Act (DSA). Het sociale medium zou met de For You-feed het rabbithole-effect versterken. Hierbij krijgen gebruikers steeds vaker content te zien waarin zij geïnteresseerd zijn, ook als die schadelijk is. TikTok kan nog in beroep gaan en riskeert een miljardenboete.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/254248/eu-tiktok-schendt-dsa-met-schadelijke-rabbit-holes.html#reacties</comments>
-  </item>
-  <item>
-    <title>'New York Times wil filmreviewsite Letterboxd voor 330 miljoen dollar overnemen'</title>
-    <link>https://tweakers.net/nieuws/254250/new-york-times-wil-filmreviewsite-letterboxd-voor-330-miljoen-dollar-overnemen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254250</guid>
-    <pubDate>Fri, 06 Nov 2026 14:11:13 +0100</pubDate>
-    <description>The New York Times Company wil naar verluidt voor ongeveer 330 miljoen dollar Letterboxd overnemen. Gebruikers kunnen via die site kijklijsten voor films bijhouden en filmrecensies delen. De deal is nog niet volledig rond.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254250/new-york-times-wil-filmreviewsite-letterboxd-voor-330-miljoen-dollar-overnemen.html#reacties</comments>
-  </item>
-  <item>
-    <title>GPT 6-Cyber vindt 948 kwetsbaarheden in Linux</title>
-    <link>https://tweakers.net/nieuws/254240/gpt-6-cyber-vindt-948-kwetsbaarheden-in-linux.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254240</guid>
-    <pubDate>Fri, 06 Nov 2026 13:19:12 +0100</pubDate>
-    <description>OpenAI brengt GPT 6-Cyber uit, een cybersecurityvariant van GPT 6-Astra. Gebruikers kunnen met het nieuwe model kwetsbaarheden in software vinden en patches ontwikkelen. In een test van OpenAI vond GPT 6-Cyber 948 kwetsbaarheden in Linux.</description>
-    <dc:creator>Lumen Heijdendael</dc:creator>
-    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
-    <comments>https://tweakers.net/nieuws/254240/gpt-6-cyber-vindt-948-kwetsbaarheden-in-linux.html#reacties</comments>
-  </item>
-  <item>
-    <title>DigiCert maakte intern systeem per ongeluk openbaar, data van klanten lekt uit</title>
-    <link>https://tweakers.net/nieuws/254246/digicert-maakte-intern-systeem-per-ongeluk-openbaar-data-van-klanten-lekt-uit.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254246</guid>
-    <pubDate>Fri, 06 Nov 2026 13:14:35 +0100</pubDate>
-    <description>Certificaatuitgever DigiCert maakte per ongeluk een intern systeem openbaar toegankelijk. Daardoor konden onbevoegden bij klantgegevens komen. Het zou voornamelijk gaan om zakelijke contactgegevens, maar in sommige gevallen ook om gevoelige data, zoals persoonsgegevens en kopieën van rijbewijzen en paspoorten.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254246/digicert-maakte-intern-systeem-per-ongeluk-openbaar-data-van-klanten-lekt-uit.html#reacties</comments>
-  </item>
-  <item>
-    <title>Sony ziet verkoop PlayStation 5 teruglopen, gaat in volgende console investeren</title>
-    <link>https://tweakers.net/nieuws/254234/sony-ziet-verkoop-playstation-5-teruglopen-gaat-in-volgende-console-investeren.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254234</guid>
-    <pubDate>Fri, 06 Nov 2026 11:26:50 +0100</pubDate>
-    <description>Sony verkocht in het afgelopen kwartaal aanzienlijk minder PlayStation 5-consoles dan vorig jaar. Het aantal actieve gebruikers en de verkoop van games blijven wel groeien. Vanaf het volgende boekjaar gaat Sony 'investeren in het nieuwe platform'.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Gaming / Consoles</category>
-    <comments>https://tweakers.net/nieuws/254234/sony-ziet-verkoop-playstation-5-teruglopen-gaat-in-volgende-console-investeren.html#reacties</comments>
-  </item>
-  <item>
-    <title>Preview - Motorola Signature 27 - Motorola trekt alles uit de kast</title>
-    <link>https://tweakers.net/reviews/15570/motorola-signature-27-motorola-trekt-alles-uit-de-kast.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15570</guid>
-    <pubDate>Fri, 06 Nov 2026 11:00:00 +0100</pubDate>
-    <description>Motorola wil graag weer meedoen in het topsegment, bleek vorig jaar. Die wens is klaarblijkelijk nog groter geworden, want de Signature 27 lijkt op papier bijna té interessant.</description>
-    <dc:creator>Dennis de Vries</dc:creator>
-    <category>Preview / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/reviews/15570/motorola-signature-27-motorola-trekt-alles-uit-de-kast.html#reacties</comments>
-  </item>
-  <item>
-    <title>Achtergrond - Google mogelijk op juridisch glad ijs als het AI-functies aan Zoeken koppelt</title>
-    <link>https://tweakers.net/reviews/15576/google-mogelijk-op-juridisch-glad-ijs-als-het-ai-functies-aan-zoeken-koppelt.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15576</guid>
-    <pubDate>Fri, 06 Nov 2026 11:00:00 +0100</pubDate>
-    <description>Scholen die geen AI-diensten van Google willen, krijgen mogelijk ook geen toegang meer tot Google Zoeken. Die koppeling staat op gespannen voet met de mededingingswetgeving.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Achtergrond / IT Pro / Websites en community's</category>
-    <comments>https://tweakers.net/reviews/15576/google-mogelijk-op-juridisch-glad-ijs-als-het-ai-functies-aan-zoeken-koppelt.html#reacties</comments>
   </item>
 </channel>
 </rss>

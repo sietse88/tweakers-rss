@@ -120,61 +120,6 @@
   "pubDate": "Tue, 10 Nov 2026 18:00:00 +0100",
   "title": "AMD zet AI in om serverram deels te vervangen door goedkoper flashgeheugen"
  },
- "https://tweakers.net/nieuws/254234": {
-  "author": "Yannick Spinner",
-  "category": "Nieuws / Gaming / Consoles",
-  "comments": "https://tweakers.net/nieuws/254234/sony-ziet-verkoop-playstation-5-teruglopen-gaat-in-volgende-console-investeren.html#reacties",
-  "description": "Sony verkocht in het afgelopen kwartaal aanzienlijk minder PlayStation 5-consoles dan vorig jaar. Het aantal actieve gebruikers en de verkoop van games blijven wel groeien. Vanaf het volgende boekjaar gaat Sony 'investeren in het nieuwe platform'.",
-  "first": "Fri, 06 Nov 2026 10:37:58 +0000",
-  "guid": "https://tweakers.net/nieuws/254234",
-  "link": "https://tweakers.net/nieuws/254234/sony-ziet-verkoop-playstation-5-teruglopen-gaat-in-volgende-console-investeren.html",
-  "pubDate": "Fri, 06 Nov 2026 11:26:50 +0100",
-  "title": "Sony ziet verkoop PlayStation 5 teruglopen, gaat in volgende console investeren"
- },
- "https://tweakers.net/nieuws/254240": {
-  "author": "Lumen Heijdendael",
-  "category": "Nieuws / IT Pro / Netwerk en systeembeheer",
-  "comments": "https://tweakers.net/nieuws/254240/gpt-6-cyber-vindt-948-kwetsbaarheden-in-linux.html#reacties",
-  "description": "OpenAI brengt GPT 6-Cyber uit, een cybersecurityvariant van GPT 6-Astra. Gebruikers kunnen met het nieuwe model kwetsbaarheden in software vinden en patches ontwikkelen. In een test van OpenAI vond GPT 6-Cyber 948 kwetsbaarheden in Linux.",
-  "first": "Fri, 06 Nov 2026 12:23:07 +0000",
-  "guid": "https://tweakers.net/nieuws/254240",
-  "link": "https://tweakers.net/nieuws/254240/gpt-6-cyber-vindt-948-kwetsbaarheden-in-linux.html",
-  "pubDate": "Fri, 06 Nov 2026 13:19:12 +0100",
-  "title": "GPT 6-Cyber vindt 948 kwetsbaarheden in Linux"
- },
- "https://tweakers.net/nieuws/254246": {
-  "author": "Yannick Spinner",
-  "category": "Nieuws / Computers / Beveiliging en antivirus",
-  "comments": "https://tweakers.net/nieuws/254246/digicert-maakte-intern-systeem-per-ongeluk-openbaar-data-van-klanten-lekt-uit.html#reacties",
-  "description": "Certificaatuitgever DigiCert maakte per ongeluk een intern systeem openbaar toegankelijk. Daardoor konden onbevoegden bij klantgegevens komen. Het zou voornamelijk gaan om zakelijke contactgegevens, maar in sommige gevallen ook om gevoelige data, zoals persoonsgegevens en kopieën van rijbewijzen en paspoorten.",
-  "first": "Fri, 06 Nov 2026 12:23:07 +0000",
-  "guid": "https://tweakers.net/nieuws/254246",
-  "link": "https://tweakers.net/nieuws/254246/digicert-maakte-intern-systeem-per-ongeluk-openbaar-data-van-klanten-lekt-uit.html",
-  "pubDate": "Fri, 06 Nov 2026 13:14:35 +0100",
-  "title": "DigiCert maakte intern systeem per ongeluk openbaar, data van klanten lekt uit"
- },
- "https://tweakers.net/nieuws/254248": {
-  "author": "Yannick Spinner",
-  "category": "Nieuws / IT Pro / Politiek en recht",
-  "comments": "https://tweakers.net/nieuws/254248/eu-tiktok-schendt-dsa-met-schadelijke-rabbit-holes.html#reacties",
-  "description": "TikTok schendt volgens onderzoek van de Europese Commissie de Digital Services Act (DSA). Het sociale medium zou met de For You-feed het rabbithole-effect versterken. Hierbij krijgen gebruikers steeds vaker content te zien waarin zij geïnteresseerd zijn, ook als die schadelijk is. TikTok kan nog in beroep gaan en riskeert een miljardenboete.",
-  "first": "Fri, 06 Nov 2026 15:52:17 +0000",
-  "guid": "https://tweakers.net/nieuws/254248",
-  "link": "https://tweakers.net/nieuws/254248/eu-tiktok-schendt-dsa-met-schadelijke-rabbit-holes.html",
-  "pubDate": "Fri, 06 Nov 2026 14:39:50 +0100",
-  "title": "EU: TikTok schendt DSA met schadelijke 'rabbit holes'"
- },
- "https://tweakers.net/nieuws/254250": {
-  "author": "Kevin Krikhaar",
-  "category": "Nieuws / IT Pro / Bedrijfsnieuws",
-  "comments": "https://tweakers.net/nieuws/254250/new-york-times-wil-filmreviewsite-letterboxd-voor-330-miljoen-dollar-overnemen.html#reacties",
-  "description": "The New York Times Company wil naar verluidt voor ongeveer 330 miljoen dollar Letterboxd overnemen. Gebruikers kunnen via die site kijklijsten voor films bijhouden en filmrecensies delen. De deal is nog niet volledig rond.",
-  "first": "Fri, 06 Nov 2026 15:52:17 +0000",
-  "guid": "https://tweakers.net/nieuws/254250",
-  "link": "https://tweakers.net/nieuws/254250/new-york-times-wil-filmreviewsite-letterboxd-voor-330-miljoen-dollar-overnemen.html",
-  "pubDate": "Fri, 06 Nov 2026 14:11:13 +0100",
-  "title": "'New York Times wil filmreviewsite Letterboxd voor 330 miljoen dollar overnemen'"
- },
  "https://tweakers.net/nieuws/254252": {
   "author": "Kevin Krikhaar",
   "category": "Nieuws / IT Pro / Internet",
@@ -4590,7 +4535,7 @@
   "author": "Hayte Hugo",
   "category": "Nieuws / IT Pro / Politiek en recht",
   "comments": "https://tweakers.net/nieuws/255272/frankrijk-steunt-tesla-tad-en-brengt-europese-goedkeuring-binnen-handbereik.html#reacties",
-  "description": "Frankrijk gaat voor Europese goedkeuring van Tesla TAD – voorheen FSD – stemmen. Daarmee is Europese goedkeuring een grote stap dichterbij. Als Spanje, Polen of Roemenië ook voor stemmen, mag het systeem in heel de Europese Unie gebruikt worden. De stemming staat vooralsnog gepland voor 15 december.",
+  "description": "Frankrijk gaat voor Europese goedkeuring van Tesla TAD – voorheen FSD – stemmen. Daarmee is Europese goedkeuring een grote stap dichterbij. Als Spanje, Polen of Roemenië ook voorstemmen, mag het systeem in heel de Europese Unie gebruikt worden. De stemming staat vooralsnog gepland voor 15 december.",
   "first": "Fri, 04 Dec 2026 12:40:42 +0000",
   "guid": "https://tweakers.net/nieuws/255272",
   "link": "https://tweakers.net/nieuws/255272/frankrijk-steunt-tesla-tad-en-brengt-europese-goedkeuring-binnen-handbereik.html",
@@ -4784,6 +4729,50 @@
   "pubDate": "Sun, 06 Dec 2026 10:06:46 +0100",
   "title": "Intel ontdekt hyperthreadingbug in Core-processors die het niet gaat fixen"
  },
+ "https://tweakers.net/nieuws/255322": {
+  "author": "Jasper Bakker",
+  "category": "Nieuws / IT Pro / Bedrijfsnieuws",
+  "comments": "https://tweakers.net/nieuws/255322/youtube-schrapt-abonnementsuitbetalingen-voor-muziek-die-volledig-ai-is.html#reacties",
+  "description": "YouTube keert niet langer abonnementsgeld uit voor muziek die volgens het platform volledig met AI is gemaakt. Het zegt daarmee artiesten te beschermen en belonen. Het dochterbedrijf van AI-aanbieder Google verwijdert AI-gegenereerde muziek echter niet.",
+  "first": "Sun, 06 Dec 2026 13:43:16 +0000",
+  "guid": "https://tweakers.net/nieuws/255322",
+  "link": "https://tweakers.net/nieuws/255322/youtube-schrapt-abonnementsuitbetalingen-voor-muziek-die-volledig-ai-is.html",
+  "pubDate": "Sun, 06 Dec 2026 13:10:40 +0100",
+  "title": "YouTube schrapt abonnementsuitbetalingen voor muziek die 'volledig AI' is"
+ },
+ "https://tweakers.net/nieuws/255324": {
+  "author": "Jasper Bakker",
+  "category": "Nieuws / Computers / Processors",
+  "comments": "https://tweakers.net/nieuws/255324/nvidia-ceo-nam-zijn-persoonlijke-laptop-en-smartphone-mee-bij-bezoeken-aan-china.html#reacties",
+  "description": "Nvidia-ceo Jensen Huang nam zijn persoonlijke laptop en smartphone mee tijdens bezoeken aan China. Hij bewaart ook bedrijfsdata op die apparaten. De vermeende Chinese spion Alice Huang (geen familie) had fysieke toegang tot die apparaten. Dit gaf de ceo toe in zijn hoorzitting voor het Congres van de VS.",
+  "first": "Sun, 06 Dec 2026 13:43:16 +0000",
+  "guid": "https://tweakers.net/nieuws/255324",
+  "link": "https://tweakers.net/nieuws/255324/nvidia-ceo-nam-zijn-persoonlijke-laptop-en-smartphone-mee-bij-bezoeken-aan-china.html",
+  "pubDate": "Sun, 06 Dec 2026 11:12:27 +0100",
+  "title": "Nvidia-ceo nam zijn persoonlijke laptop en smartphone mee bij bezoeken aan China"
+ },
+ "https://tweakers.net/nieuws/255326": {
+  "author": "Jasper Bakker",
+  "category": "Nieuws / IT Pro / Netwerk en systeembeheer",
+  "comments": "https://tweakers.net/nieuws/255326/gl-punt-inet-gaf-zichzelf-toegang-tot-klantenrouters-tijdens-onderzoek-naar-hack.html#reacties",
+  "description": "GL.iNet onthult dat het zichzelf op afstand toegang gaf tot routers van klanten in zijn onderzoek naar de recente hack van routers en kvm-switches (keyboard, video, mouse) die het bedrijf biedt. Criminelen kregen vorige maand toegang tot een deel van die apparaten. Kort daarna deed de leverancier hetzelfde.",
+  "first": "Sun, 06 Dec 2026 13:43:16 +0000",
+  "guid": "https://tweakers.net/nieuws/255326",
+  "link": "https://tweakers.net/nieuws/255326/gl-punt-inet-gaf-zichzelf-toegang-tot-klantenrouters-tijdens-onderzoek-naar-hack.html",
+  "pubDate": "Sun, 06 Dec 2026 12:43:04 +0100",
+  "title": "GL.iNet gaf zichzelf toegang tot klantenrouters tijdens onderzoek naar hack"
+ },
+ "https://tweakers.net/nieuws/255328": {
+  "author": "Jasper Bakker",
+  "category": "Nieuws / IT Pro / Netwerk en systeembeheer",
+  "comments": "https://tweakers.net/nieuws/255328/anthropic-en-openai-claimen-zwakheden-in-cryptografie-te-hebben-gevonden.html#reacties",
+  "description": "Anthropic en OpenAI hebben los van elkaar zwakheden gevonden in veelgebruikte cryptografie. Dit stellen de twee in een gezamenlijke verklaring waarin ze bewust geen details geven. Deze vondsten zitten achter de oproep van spionagedienst NSA voor versnelde overgang naar postquantumencryptie.",
+  "first": "Sun, 06 Dec 2026 13:43:16 +0000",
+  "guid": "https://tweakers.net/nieuws/255328",
+  "link": "https://tweakers.net/nieuws/255328/anthropic-en-openai-claimen-zwakheden-in-cryptografie-te-hebben-gevonden.html",
+  "pubDate": "Sun, 06 Dec 2026 13:44:05 +0100",
+  "title": "Anthropic en OpenAI claimen zwakheden in cryptografie te hebben gevonden"
+ },
  "https://tweakers.net/reviews/15416": {
   "author": "Dennis de Vries",
   "category": "Review / Tablets en telefoons / Tablets",
@@ -4905,17 +4894,6 @@
   "pubDate": "Sun, 15 Nov 2026 06:00:00 +0100",
   "title": "Achtergrond - 25 jaar XBOX: van geliefde underdog naar wankelend zorgenkind"
  },
- "https://tweakers.net/reviews/15570": {
-  "author": "Dennis de Vries",
-  "category": "Preview / Tablets en telefoons / Smartphones",
-  "comments": "https://tweakers.net/reviews/15570/motorola-signature-27-motorola-trekt-alles-uit-de-kast.html#reacties",
-  "description": "Motorola wil graag weer meedoen in het topsegment, bleek vorig jaar. Die wens is klaarblijkelijk nog groter geworden, want de Signature 27 lijkt op papier bijna té interessant.",
-  "first": "Fri, 06 Nov 2026 10:07:53 +0000",
-  "guid": "https://tweakers.net/reviews/15570",
-  "link": "https://tweakers.net/reviews/15570/motorola-signature-27-motorola-trekt-alles-uit-de-kast.html",
-  "pubDate": "Fri, 06 Nov 2026 11:00:00 +0100",
-  "title": "Preview - Motorola Signature 27 - Motorola trekt alles uit de kast"
- },
  "https://tweakers.net/reviews/15572": {
   "author": "Tomas Hochstenbach",
   "category": "Preview / Computers / Processors",
@@ -4937,17 +4915,6 @@
   "link": "https://tweakers.net/reviews/15574/nederland-streamt-vaker-illegaal-stichting-brein-over-haar-strijd-tegen-iptv.html",
   "pubDate": "Mon, 09 Nov 2026 06:00:00 +0100",
   "title": "Interview - Nederland streamt vaker illegaal: Stichting Brein over haar strijd tegen IPTV"
- },
- "https://tweakers.net/reviews/15576": {
-  "author": "Imre Himmelbauer",
-  "category": "Achtergrond / IT Pro / Websites en community's",
-  "comments": "https://tweakers.net/reviews/15576/google-mogelijk-op-juridisch-glad-ijs-als-het-ai-functies-aan-zoeken-koppelt.html#reacties",
-  "description": "Scholen die geen AI-diensten van Google willen, krijgen mogelijk ook geen toegang meer tot Google Zoeken. Die koppeling staat op gespannen voet met de mededingingswetgeving.",
-  "first": "Fri, 06 Nov 2026 10:07:53 +0000",
-  "guid": "https://tweakers.net/reviews/15576",
-  "link": "https://tweakers.net/reviews/15576/google-mogelijk-op-juridisch-glad-ijs-als-het-ai-functies-aan-zoeken-koppelt.html",
-  "pubDate": "Fri, 06 Nov 2026 11:00:00 +0100",
-  "title": "Achtergrond - Google mogelijk op juridisch glad ijs als het AI-functies aan Zoeken koppelt"
  },
  "https://tweakers.net/reviews/15580": {
   "author": "Sjef Weller",

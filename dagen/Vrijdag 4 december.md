@@ -98,7 +98,7 @@ Een WhatsApp-bètaversie bevat een functie waarmee gebruikers kunnen vragen naar
 
 ## Frankrijk steunt Tesla TAD en brengt Europese goedkeuring binnen handbereik
 
-Frankrijk gaat voor Europese goedkeuring van Tesla TAD – voorheen FSD – stemmen. Daarmee is Europese goedkeuring een grote stap dichterbij. Als Spanje, Polen of Roemenië ook voor stemmen, mag het systeem in heel de Europese Unie gebruikt worden. De stemming staat vooralsnog gepland voor 15 december.
+Frankrijk gaat voor Europese goedkeuring van Tesla TAD – voorheen FSD – stemmen. Daarmee is Europese goedkeuring een grote stap dichterbij. Als Spanje, Polen of Roemenië ook voorstemmen, mag het systeem in heel de Europese Unie gebruikt worden. De stemming staat vooralsnog gepland voor 15 december.
 
 [Lees het hele artikel](https://tweakers.net/nieuws/255272/frankrijk-steunt-tesla-tad-en-brengt-europese-goedkeuring-binnen-handbereik.html)
 

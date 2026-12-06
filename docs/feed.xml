@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 06 Dec 2026 08:49:49 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 09:19:53 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Intel ontdekt hyperthreadingbug in Core-processors die het niet gaat fixen</title>
+    <link>https://tweakers.net/nieuws/255320/intel-ontdekt-hyperthreadingbug-in-core-processors-die-het-niet-gaat-fixen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255320</guid>
+    <pubDate>Sun, 06 Dec 2026 10:06:46 +0100</pubDate>
+    <description>Intel ontdekt een bug in de multithreadingmogelijkheden van zijn Core-processors waardoor een traag uitgevoerde thread ook een andere thread op dezelfde fysieke processorcore kan vertragen. Deze hyperthreadingbug zit in recente Core-processors en de chipmaker is niet van plan het te fixen.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / Computers / Processors</category>
+    <comments>https://tweakers.net/nieuws/255320/intel-ontdekt-hyperthreadingbug-in-core-processors-die-het-niet-gaat-fixen.html#reacties</comments>
+  </item>
   <item>
     <title>Review - HP OmniBook 3 14" en 16" - Snapdragon X houdt het negentien uur vol</title>
     <link>https://tweakers.net/reviews/15664/hp-omnibook-3-14-inch-en-16-inch-snapdragon-x-houdt-het-negentien-uur-vol.html</link>

@@ -4773,6 +4773,17 @@
   "pubDate": "Sat, 05 Dec 2026 12:42:44 +0100",
   "title": "W4 Games maakt consoleporttechnologie beschikbaar voor Godot-ontwikkelaars"
  },
+ "https://tweakers.net/nieuws/255320": {
+  "author": "Jasper Bakker",
+  "category": "Nieuws / Computers / Processors",
+  "comments": "https://tweakers.net/nieuws/255320/intel-ontdekt-hyperthreadingbug-in-core-processors-die-het-niet-gaat-fixen.html#reacties",
+  "description": "Intel ontdekt een bug in de multithreadingmogelijkheden van zijn Core-processors waardoor een traag uitgevoerde thread ook een andere thread op dezelfde fysieke processorcore kan vertragen. Deze hyperthreadingbug zit in recente Core-processors en de chipmaker is niet van plan het te fixen.",
+  "first": "Sun, 06 Dec 2026 09:19:53 +0000",
+  "guid": "https://tweakers.net/nieuws/255320",
+  "link": "https://tweakers.net/nieuws/255320/intel-ontdekt-hyperthreadingbug-in-core-processors-die-het-niet-gaat-fixen.html",
+  "pubDate": "Sun, 06 Dec 2026 10:06:46 +0100",
+  "title": "Intel ontdekt hyperthreadingbug in Core-processors die het niet gaat fixen"
+ },
  "https://tweakers.net/reviews/15416": {
   "author": "Dennis de Vries",
   "category": "Review / Tablets en telefoons / Tablets",

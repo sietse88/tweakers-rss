@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 06 Dec 2026 04:34:18 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 05:04:30 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Review - HP OmniBook 3 14" en 16" - Snapdragon X houdt het negentien uur vol</title>
+    <link>https://tweakers.net/reviews/15664/hp-omnibook-3-14-inch-en-16-inch-snapdragon-x-houdt-het-negentien-uur-vol.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15664</guid>
+    <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
+    <description>De OmniBook 3 is HP's goedkoopste laptop in die serie, maar hij heeft toch een oledscherm. Aantrekkelijke keuze?</description>
+    <dc:creator>Jelle Stuip</dc:creator>
+    <category>Review / Computers / Laptops</category>
+    <comments>https://tweakers.net/reviews/15664/hp-omnibook-3-14-inch-en-16-inch-snapdragon-x-houdt-het-negentien-uur-vol.html#reacties</comments>
+  </item>
   <item>
     <title>W4 Games maakt consoleporttechnologie beschikbaar voor Godot-ontwikkelaars</title>
     <link>https://tweakers.net/nieuws/255318/w4-games-maakt-consoleporttechnologie-beschikbaar-voor-godot-ontwikkelaars.html</link>

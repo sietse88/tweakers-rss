@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 06 Dec 2026 05:04:30 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 06:49:38 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4924,16 +4924,6 @@
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / Computers / Software</category>
     <comments>https://tweakers.net/nieuws/254232/dropbox-voegt-ai-tools-voor-zoeken-en-bewerken-toe-aan-opslagdienst.html#reacties</comments>
-  </item>
-  <item>
-    <title>Google, Meta en TikTok vechten Californisch verbod op verslavende feeds aan</title>
-    <link>https://tweakers.net/nieuws/254228/google-meta-en-tiktok-vechten-californisch-verbod-op-verslavende-feeds-aan.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254228</guid>
-    <pubDate>Fri, 06 Nov 2026 07:40:49 +0100</pubDate>
-    <description>Google, TikTok en Meta verzetten zich in afzonderlijke rechtszaken tegen een Californische wet die verslavende elementen voor tieners tot 16 jaar verbiedt. Volgens de bedrijven achter de grootste sociale media is de wet te breed en maakt die inbreuk op het Eerste Amendement.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/254228/google-meta-en-tiktok-vechten-californisch-verbod-op-verslavende-feeds-aan.html#reacties</comments>
   </item>
 </channel>
 </rss>

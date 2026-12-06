@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 06 Dec 2026 13:43:16 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 14:13:19 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4864,16 +4864,6 @@
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / Tablets en telefoons / Bluetooth trackers</category>
     <comments>https://tweakers.net/nieuws/254254/google-find-hub-kan-melding-geven-bij-buitenshuis-achterlaten-tracker.html#reacties</comments>
-  </item>
-  <item>
-    <title>Hostingprovider Neostrada wordt deel van Yourhosting in plaats van Versio</title>
-    <link>https://tweakers.net/nieuws/254252/hostingprovider-neostrada-wordt-deel-van-yourhosting-in-plaats-van-versio.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254252</guid>
-    <pubDate>Fri, 06 Nov 2026 15:01:52 +0100</pubDate>
-    <description>Het plan om Neostrada op termijn onder te brengen bij Versio is gewijzigd. Het is nu de bedoeling dat de hostingprovider onderdeel wordt van Yourhosting. Alle drie de partijen vallen onder hetzelfde moederbedrijf.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/254252/hostingprovider-neostrada-wordt-deel-van-yourhosting-in-plaats-van-versio.html#reacties</comments>
   </item>
 </channel>
 </rss>

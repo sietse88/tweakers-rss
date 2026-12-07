@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 07 Dec 2026 02:47:03 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 05:07:21 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Quicktest - LG OLED B6-tv - Goedkope oled-tv met compromissen</title>
+    <link>https://tweakers.net/reviews/15686/lg-oled-b6-tv-goedkope-oled-tv-met-compromissen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15686</guid>
+    <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
+    <description>De LG OLED B6 is het betaalbare broertje van de duurdere C6 en G6. Waar lever je precies op in bij dit goedkopere model?</description>
+    <dc:creator>Sjef Weller</dc:creator>
+    <category>Quicktest / Beeld en geluid / Televisies</category>
+    <comments>https://tweakers.net/reviews/15686/lg-oled-b6-tv-goedkope-oled-tv-met-compromissen.html#reacties</comments>
+  </item>
   <item>
     <title>Anthropic en OpenAI claimen zwakheden in cryptografie te hebben gevonden</title>
     <link>https://tweakers.net/nieuws/255328/anthropic-en-openai-claimen-zwakheden-in-cryptografie-te-hebben-gevonden.html</link>
@@ -4794,16 +4804,6 @@
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / Gaming / Games</category>
     <comments>https://tweakers.net/nieuws/254274/gameplatform-gog-is-18-jaar-krijgt-forumfunctie-en-wordt-retro-uitgever.html#reacties</comments>
-  </item>
-  <item>
-    <title>Benchmark - Welke hardware is het snelst voor lokale AI? Apple, Nvidia en AMD getest</title>
-    <link>https://tweakers.net/reviews/15458/welke-hardware-is-het-snelst-voor-lokale-ai-apple-nvidia-en-amd-getest.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15458</guid>
-    <pubDate>Sat, 07 Nov 2026 06:00:00 +0100</pubDate>
-    <description>Voor het draaien van lokale AI-modellen zoals Qwen 3.8 en GLM 5.3 komen steeds meer systemen met heel veel ram op de markt. Maar zijn ze ook een beetje snel?</description>
-    <dc:creator>Tomas Hochstenbach</dc:creator>
-    <category>Benchmark / Computers / Videokaarten</category>
-    <comments>https://tweakers.net/reviews/15458/welke-hardware-is-het-snelst-voor-lokale-ai-apple-nvidia-en-amd-getest.html#reacties</comments>
   </item>
 </channel>
 </rss>

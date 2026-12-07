@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 07 Dec 2026 06:52:30 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 07:22:34 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>'Rusland kocht voor ruim 100 miljoen euro Nvidia-chips voor wapens'</title>
+    <link>https://tweakers.net/nieuws/255336/rusland-kocht-voor-ruim-100-miljoen-euro-nvidia-chips-voor-wapens.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255336</guid>
+    <pubDate>Mon, 07 Dec 2026 08:15:37 +0100</pubDate>
+    <description>Rusland zou voor meer dan honderd miljoen euro via tussenhandelaren Nvidia-hardware hebben gekocht om die in wapens en drones te verwerken. Die zet het land in tegen Oekraïne, zo blijkt uit Oekraïense vondsten.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Computers / Moederborden</category>
+    <comments>https://tweakers.net/nieuws/255336/rusland-kocht-voor-ruim-100-miljoen-euro-nvidia-chips-voor-wapens.html#reacties</comments>
+  </item>
   <item>
     <title>Amsterdamse gamestudio van PUBG-maker is failliet</title>
     <link>https://tweakers.net/nieuws/255332/amsterdamse-gamestudio-van-pubg-maker-is-failliet.html</link>

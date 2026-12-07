@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 07 Dec 2026 14:35:53 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 15:05:56 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,26 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>TCL experimenteert met npu in 320Hz-monitor voor ingebouwde upscaling</title>
+    <link>https://tweakers.net/nieuws/255348/tcl-experimenteert-met-npu-in-320hz-monitor-voor-ingebouwde-upscaling.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255348</guid>
+    <pubDate>Mon, 07 Dec 2026 15:57:33 +0100</pubDate>
+    <description>TCL brengt in zijn thuisland China een monitor uit met een ingebouwde neural processing unit (npu). Deze speciale processor voor AI-berekeningen moet beelden lokaal opschalen. Het scherm is voor omgerekend 459 euro verkrijgbaar, maar vooralsnog komt het niet in de Benelux op de markt.</description>
+    <dc:creator>Yannick Spinner</dc:creator>
+    <category>Nieuws / Computers / Monitors</category>
+    <comments>https://tweakers.net/nieuws/255348/tcl-experimenteert-met-npu-in-320hz-monitor-voor-ingebouwde-upscaling.html#reacties</comments>
+  </item>
+  <item>
+    <title>Minister Sjoerdsma reist met spoed naar VS om exportwet tegen ASML te stoppen</title>
+    <link>https://tweakers.net/nieuws/255352/minister-sjoerdsma-reist-met-spoed-naar-vs-om-exportwet-tegen-asml-te-stoppen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255352</guid>
+    <pubDate>Mon, 07 Dec 2026 15:50:09 +0100</pubDate>
+    <description>De Nederlandse minister van Buitenlandse Handel Sjoerd Sjoerdsma gaat woensdag naar de Verenigde Staten om de voorgestelde Match Act tegen te houden. Deze wet zou ASML indirect exportrestricties opleggen, waardoor het bedrijf minder machines aan Chinese bedrijven zou mogen verkopen.</description>
+    <dc:creator>Yannick Spinner</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255352/minister-sjoerdsma-reist-met-spoed-naar-vs-om-exportwet-tegen-asml-te-stoppen.html#reacties</comments>
+  </item>
   <item>
     <title>CD Projekt RED wil 20 procent meer ontwikkelaars aannemen voor nieuwe games</title>
     <link>https://tweakers.net/nieuws/255354/cd-projekt-red-wil-20-procent-meer-ontwikkelaars-aannemen-voor-nieuwe-games.html</link>

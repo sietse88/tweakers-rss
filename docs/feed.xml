@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 07 Dec 2026 16:51:13 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 17:36:17 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Nederland krijgt geen verbod op AI in basisonderwijs, wel 'landelijke afspraken'</title>
+    <link>https://tweakers.net/nieuws/255364/nederland-krijgt-geen-verbod-op-ai-in-basisonderwijs-wel-landelijke-afspraken.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255364</guid>
+    <pubDate>Mon, 07 Dec 2026 18:34:12 +0100</pubDate>
+    <description>Nederland gaat AI op basisscholen niet verbieden. Er komen wel landelijke afspraken over hoe AI op scholen gebruikt moet worden, zoals met 'educatieve AI'. Een meerderheid van de Tweede Kamer wilde juist dat leerlingen in het basisonderwijs geen generatieve AI meer mogen gebruiken.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255364/nederland-krijgt-geen-verbod-op-ai-in-basisonderwijs-wel-landelijke-afspraken.html#reacties</comments>
+  </item>
   <item>
     <title>TeamViewer dicht kritiek lek dat hackers op afstand code laat uitvoeren</title>
     <link>https://tweakers.net/nieuws/255366/teamviewer-dicht-kritiek-lek-dat-hackers-op-afstand-code-laat-uitvoeren.html</link>

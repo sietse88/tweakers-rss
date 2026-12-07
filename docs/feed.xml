@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 07 Dec 2026 06:22:27 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 06:52:30 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Amsterdamse gamestudio van PUBG-maker is failliet</title>
+    <link>https://tweakers.net/nieuws/255332/amsterdamse-gamestudio-van-pubg-maker-is-failliet.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255332</guid>
+    <pubDate>Mon, 07 Dec 2026 07:47:33 +0100</pubDate>
+    <description>PlayerUnknown Productions, de Amsterdamse gamemaker van PUBG-oprichter Brendan Greene, is failliet. De studio werkte aan het ambitieuze Prologue: Go Wayback, maar annuleerde die game eerder al.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255332/amsterdamse-gamestudio-van-pubg-maker-is-failliet.html#reacties</comments>
+  </item>
   <item>
     <title>Quicktest - LG OLED B6-tv - Goedkope oled-tv met compromissen</title>
     <link>https://tweakers.net/reviews/15686/lg-oled-b6-tv-goedkope-oled-tv-met-compromissen.html</link>

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 07 Dec 2026 15:36:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 16:06:04 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Fraudehelpdesk ontving 280 procent meer digitalefraudemeldingen in 2026</title>
+    <link>https://tweakers.net/nieuws/255358/fraudehelpdesk-ontving-280-procent-meer-digitalefraudemeldingen-in-2026.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255358</guid>
+    <pubDate>Mon, 07 Dec 2026 16:58:33 +0100</pubDate>
+    <description>De Nederlandse Fraudehelpdesk kreeg tot en met november 2026 bijna vier keer zoveel meldingen van digitalefraudepogingen als in heel 2025. Het gaat om 22.539 meldingen, tegenover 5925 in 2025. Criminelen deden zich vooral voor als overheidsinstanties, banken en telecombedrijven.</description>
+    <dc:creator>Lumen Heijdendael</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/255358/fraudehelpdesk-ontving-280-procent-meer-digitalefraudemeldingen-in-2026.html#reacties</comments>
+  </item>
   <item>
     <title>EA 'verkent' SteamOS-ondersteuning voor Apex Legends, Battlefield en Sports FC</title>
     <link>https://tweakers.net/nieuws/255356/ea-verkent-steamos-ondersteuning-voor-apex-legends-battlefield-en-sports-fc.html</link>

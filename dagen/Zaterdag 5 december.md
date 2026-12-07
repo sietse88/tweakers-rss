@@ -48,7 +48,7 @@ Alibaba heeft een nieuwe versie van het AI-model Qwen uitgebracht die in theorie
 
 [Lees het hele artikel](https://tweakers.net/nieuws/255296/qwen4-ai-model-heeft-veel-parameters-maar-draait-goed-op-consumentenhardware.html)
 
-## Shelly brengt RGB-lampen in de vorm van driehoeken, touwen en een stok uit
+## Shelly brengt rgb-lampen in de vorm van driehoeken, touwen en een stok uit
 
 Shelly, dat vooral bekend is van verbonden switches, heeft meerdere nieuwe verlichtingsapparaten uitgebracht onder de Nolu-naam. Dat zijn geen normale lampen, maar onder meer zeshoekige panelen die samen een patroon kunnen vormen, een stokvormige vloerlamp, een bouwwerk met meerdere stangen en een lichtslang. Die hebben allemaal rgb-verlichting.
 
@@ -56,7 +56,7 @@ Shelly, dat vooral bekend is van verbonden switches, heeft meerdere nieuwe verli
 
 ## Chrome en Firefox accepteren 'oude' certs vanwege quantumveiligheid niet meer
 
-Chrome en Firefox vertrouwen vanaf 15 maart geen TLS-certificaten meer met een bepaalde vorm van elliptic curve cryptografie. Het gaat om P-256-certificaten. Die zijn niet verouderd en worden nog veel gebruikt, maar Google en Mozilla willen versneld toewerken naar postquantumveilige verbindingen. P-256 is nu nog veilig, maar kan in theorie snel onveilig worden.
+Chrome en Firefox vertrouwen vanaf 15 maart geen TLS-certificaten meer met een bepaalde vorm van ellipticcurvecryptografie. Het gaat om P-256-certificaten. Die zijn niet verouderd en worden nog veel gebruikt, maar Google en Mozilla willen versneld toewerken naar postquantumveilige verbindingen. P-256 is nu nog veilig, maar kan in theorie snel onveilig worden.
 
 [Lees het hele artikel](https://tweakers.net/nieuws/255302/chrome-en-firefox-accepteren-oude-certs-vanwege-quantumveiligheid-niet-meer.html)
 

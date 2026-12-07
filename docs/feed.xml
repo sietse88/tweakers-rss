@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 07 Dec 2026 15:05:56 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 15:36:00 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>EA 'verkent' SteamOS-ondersteuning voor Apex Legends, Battlefield en Sports FC</title>
+    <link>https://tweakers.net/nieuws/255356/ea-verkent-steamos-ondersteuning-voor-apex-legends-battlefield-en-sports-fc.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255356</guid>
+    <pubDate>Mon, 07 Dec 2026 16:23:28 +0100</pubDate>
+    <description>Electronic Arts 'verkent' de ondersteuning van Javelin Anticheat op SteamOS, zo blijkt uit een vacaturetekst. Doordat die ondersteuning nu ontbreekt, werken bepaalde EA-multiplayergames niet op de Steam Deck en Steam Machine. Mogelijk verandert dat in de toekomst.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255356/ea-verkent-steamos-ondersteuning-voor-apex-legends-battlefield-en-sports-fc.html#reacties</comments>
+  </item>
   <item>
     <title>TCL experimenteert met npu in 320Hz-monitor voor ingebouwde upscaling</title>
     <link>https://tweakers.net/nieuws/255348/tcl-experimenteert-met-npu-in-320hz-monitor-voor-ingebouwde-upscaling.html</link>

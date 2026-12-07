@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 07 Dec 2026 08:07:37 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 13:05:45 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,56 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Energieleveranciers kunnen vanaf 2027 dubbele belasting thuisbatterij voorkomen</title>
+    <link>https://tweakers.net/nieuws/255342/energieleveranciers-kunnen-vanaf-2027-dubbele-belasting-thuisbatterij-voorkomen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255342</guid>
+    <pubDate>Mon, 07 Dec 2026 12:52:15 +0100</pubDate>
+    <description>Energieleveranciers kunnen vanaf 1 januari 2027 voorkomen dat huishoudens met een thuisbatterij dubbele energiebelasting betalen. Daarvoor moeten leveranciers met een slimme meter aantonen dat opgeslagen elektriciteit weer wordt teruggeleverd aan het stroomnet en dus niet wordt gebruikt.</description>
+    <dc:creator>Lumen Heijdendael</dc:creator>
+    <category>Nieuws / Beeld en geluid / Thuisbatterijen</category>
+    <comments>https://tweakers.net/nieuws/255342/energieleveranciers-kunnen-vanaf-2027-dubbele-belasting-thuisbatterij-voorkomen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Corsair stopt tijdelijk verkoop Nautilus II-waterkoeler door lekkende pomp</title>
+    <link>https://tweakers.net/nieuws/255344/corsair-stopt-tijdelijk-verkoop-nautilus-ii-waterkoeler-door-lekkende-pomp.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255344</guid>
+    <pubDate>Mon, 07 Dec 2026 12:28:24 +0100</pubDate>
+    <description>Corsair stopt tijdelijk met de verkoop van de Nautilus II-waterkoeler omdat deze kan lekken. Volgens de fabrikant gaat het om 0,05 procent van alle verkochte modellen. Het bevestigingsmechanisme veroorzaakt het probleem en klanten kunnen gratis een vervangende bevestigingsbeugel aanvragen.</description>
+    <dc:creator>Yannick Spinner</dc:creator>
+    <category>Nieuws / Computers / Waterkoeling</category>
+    <comments>https://tweakers.net/nieuws/255344/corsair-stopt-tijdelijk-verkoop-nautilus-ii-waterkoeler-door-lekkende-pomp.html#reacties</comments>
+  </item>
+  <item>
+    <title>Ugreen brengt Apple AirTag-concurrent uit met e-inkscherm</title>
+    <link>https://tweakers.net/nieuws/255340/ugreen-brengt-apple-airtag-concurrent-uit-met-e-inkscherm.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255340</guid>
+    <pubDate>Mon, 07 Dec 2026 11:19:32 +0100</pubDate>
+    <description>Ugreen heeft een tracker met een e-inkscherm uitgebracht. De Apple AirTag-concurrent werkt alleen met Apple Find My en niet met de Find Hub van Google voor Android, in tegenstelling tot andere trackers van Ugreen.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Bluetooth trackers</category>
+    <comments>https://tweakers.net/nieuws/255340/ugreen-brengt-apple-airtag-concurrent-uit-met-e-inkscherm.html#reacties</comments>
+  </item>
+  <item>
+    <title>Klaptelefoon Commodore Callback 8020 komt uit met Europees besturingssysteem</title>
+    <link>https://tweakers.net/nieuws/255338/klaptelefoon-commodore-callback-8020-komt-uit-met-europees-besturingssysteem.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255338</guid>
+    <pubDate>Mon, 07 Dec 2026 11:13:12 +0100</pubDate>
+    <description>Commodore heeft de Callback 8020 verstuurd naar de eerste klanten. Dat is een klaptelefoon met Sailfish, een Fins besturingssysteem voor smartphones. Het bedrijf is ook gestart met een eigen virtuele provider in de VS en het VK.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255338/klaptelefoon-commodore-callback-8020-komt-uit-met-europees-besturingssysteem.html#reacties</comments>
+  </item>
+  <item>
+    <title>Acculeverancier van grote autofabrikanten legt productie stil na cyberaanval</title>
+    <link>https://tweakers.net/nieuws/255334/acculeverancier-van-grote-autofabrikanten-legt-productie-stil-na-cyberaanval.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255334</guid>
+    <pubDate>Mon, 07 Dec 2026 09:46:54 +0100</pubDate>
+    <description>Accumaker LG Energy Solution heeft de productie van alle accu's stilgelegd na een cyberaanval. Dat heeft de producent bekendgemaakt in een beursmelding. Het is onbekend hoelang de productiestop zal duren en wat de gevolgen gaan zijn.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255334/acculeverancier-van-grote-autofabrikanten-legt-productie-stil-na-cyberaanval.html#reacties</comments>
+  </item>
   <item>
     <title>'Rusland kocht voor ruim 100 miljoen euro Nvidia-chips voor wapens'</title>
     <link>https://tweakers.net/nieuws/255336/rusland-kocht-voor-ruim-100-miljoen-euro-nvidia-chips-voor-wapens.html</link>
@@ -4784,46 +4834,6 @@
     <dc:creator>Tomas Hochstenbach</dc:creator>
     <category>How-to / Computers / Externe harde schijven</category>
     <comments>https://tweakers.net/reviews/15550/het-loont-weer-om-externe-schijven-te-shucken-nu-harddisks-duurder-worden.html#reacties</comments>
-  </item>
-  <item>
-    <title>Canadezen willen gesloten gamestudio BioWare met officiële petitie redden</title>
-    <link>https://tweakers.net/nieuws/254280/canadezen-willen-gesloten-gamestudio-bioware-met-officiele-petitie-redden.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254280</guid>
-    <pubDate>Sat, 07 Nov 2026 12:59:53 +0100</pubDate>
-    <description>Canadese inwoners proberen via een officiële petitie BioWare te redden. De Canadese gamestudio achter de Mass Effect-serie werd onlangs door eigenaar Electronic Arts gesloten. Met het huidige aantal handtekeningen is de Canadese overheid verplicht om te reageren op de petitie, maar het is onwaarschijnlijk dat de overheid daadwerkelijk helpt om de studio open te houden.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254280/canadezen-willen-gesloten-gamestudio-bioware-met-officiele-petitie-redden.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nederlands kabinet wil nationale dronedatabase om illegale vluchten te stoppen</title>
-    <link>https://tweakers.net/nieuws/254278/nederlands-kabinet-wil-nationale-dronedatabase-om-illegale-vluchten-te-stoppen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254278</guid>
-    <pubDate>Sat, 07 Nov 2026 12:15:20 +0100</pubDate>
-    <description>Het Nederlandse kabinet werkt aan een proef voor een nationale dronedatabase. Op die manier wil het ongeautoriseerde dronevluchten aanpakken. De database moet de dronevluchtinformatie van private databases en overheidsdatabases bundelen. Daarnaast komt er in de haven van Rotterdam een praktijkproef voor het opsporen van drones.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/254278/nederlands-kabinet-wil-nationale-dronedatabase-om-illegale-vluchten-te-stoppen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Reuters: Democraten VS willen AI met 'vloedgolf' aan wetten aan banden leggen</title>
-    <link>https://tweakers.net/nieuws/254276/reuters-democraten-vs-willen-ai-met-vloedgolf-aan-wetten-aan-banden-leggen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254276</guid>
-    <pubDate>Sat, 07 Nov 2026 11:38:40 +0100</pubDate>
-    <description>De Amerikaanse Democraten willen AI-bedrijven in de volgende Congrestermijn, die op 3 januari 2027 begint, aan banden leggen. Tot dusver was het Amerikaanse parlement in handen van de Republikeinen, die de toonaangevende techbedrijven juist de vrije loop lieten. Mogelijk kan president Donald Trump de nieuwe wetsvoorstellen wel blokkeren.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Economie en maatschappij</category>
-    <comments>https://tweakers.net/nieuws/254276/reuters-democraten-vs-willen-ai-met-vloedgolf-aan-wetten-aan-banden-leggen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Gameplatform GOG is 18 jaar: krijgt forumfunctie en wordt retro-uitgever</title>
-    <link>https://tweakers.net/nieuws/254274/gameplatform-gog-is-18-jaar-krijgt-forumfunctie-en-wordt-retro-uitgever.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254274</guid>
-    <pubDate>Sat, 07 Nov 2026 10:01:34 +0100</pubDate>
-    <description>Het Poolse gameplatform GOG bestaat deze week 18 jaar. In de eerste showcase van de digitale gamewinkel kondigt eigenaar Michał Kiciński verschillende nieuwe functies en ontwikkelingen aan, waaronder een sociale forumfunctie, een samenwerking met een retrogame-uitgever en een verbeterde Galaxy-launcher, die ook voor Linux uitkomt.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254274/gameplatform-gog-is-18-jaar-krijgt-forumfunctie-en-wordt-retro-uitgever.html#reacties</comments>
   </item>
 </channel>
 </rss>

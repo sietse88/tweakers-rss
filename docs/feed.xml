@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 08 Dec 2026 08:18:29 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 14:14:31 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,66 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>‘Smokkelaars sluizen AI-chips via Europa naar China’</title>
+    <link>https://tweakers.net/nieuws/255394/smokkelaars-sluizen-ai-chips-via-europa-naar-china.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255394</guid>
+    <pubDate>Tue, 08 Dec 2026 14:31:00 +0100</pubDate>
+    <description>Chinese smokkelaars schakelen over naar Europese landen als doorvoerroute om geavanceerde AI-chips in China te krijgen. Dit meldt de Financial Times. De nieuwe route is het gevolg van de strengere aanpak waarmee de Amerikaanse overheid probeert smokkelroutes via Zuidoost-Azië af te knijpen.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / Computers / Processors</category>
+    <comments>https://tweakers.net/nieuws/255394/smokkelaars-sluizen-ai-chips-via-europa-naar-china.html#reacties</comments>
+  </item>
+  <item>
+    <title>Windows 11 maakt duidelijk welke app ervoor zorgt dat verwijderen map niet lukt</title>
+    <link>https://tweakers.net/nieuws/255392/windows-11-maakt-duidelijk-welke-app-ervoor-zorgt-dat-verwijderen-map-niet-lukt.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255392</guid>
+    <pubDate>Tue, 08 Dec 2026 13:48:20 +0100</pubDate>
+    <description>Windows 11 krijgt een functie om gebruikers te laten weten welke app verhindert dat zij een map kunnen verwijderen. Microsoft heeft die ingebouwd in een experimentele build van versie 26H2. De functie zit al in PowerToys, maar komt nu in Verkenner.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Computers / Besturingssystemen</category>
+    <comments>https://tweakers.net/nieuws/255392/windows-11-maakt-duidelijk-welke-app-ervoor-zorgt-dat-verwijderen-map-niet-lukt.html#reacties</comments>
+  </item>
+  <item>
+    <title>Achtergrond - Techreuzen haasten zich naar postquantumencryptie na vaag alarm over AI-vondsten</title>
+    <link>https://tweakers.net/reviews/15720/techreuzen-haasten-zich-naar-postquantumencryptie-na-vaag-alarm-over-ai-vondsten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15720</guid>
+    <pubDate>Tue, 08 Dec 2026 13:45:00 +0100</pubDate>
+    <description>De oproep voor versnelde overstap naar postquantumencryptie geeft zorgen en concrete stappen door techreuzen. Valt encryptie voor AI? Dit weten we nu over deze cryptografiekwestie.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Achtergrond / IT Pro / Netwerk en systeembeheer</category>
+    <comments>https://tweakers.net/reviews/15720/techreuzen-haasten-zich-naar-postquantumencryptie-na-vaag-alarm-over-ai-vondsten.html#reacties</comments>
+  </item>
+  <item>
+    <title>Azure- en AWS-klanten in EU krijgen in 2027 makkelijkere overstapmogelijkheden</title>
+    <link>https://tweakers.net/nieuws/255388/azure-en-aws-klanten-in-eu-krijgen-in-2027-makkelijkere-overstapmogelijkheden.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255388</guid>
+    <pubDate>Tue, 08 Dec 2026 12:01:27 +0100</pubDate>
+    <description>Europese gebruikers van Microsoft Azure en Amazon Web Services (AWS) krijgen binnen een half jaar betere mogelijkheden om over te stappen naar andere clouds. Dit volgt uit het definitieve besluit van de Europese Commissie (EC) om Microsoft en Amazon als poortwachters aan te wijzen onder de Europese Digital Markets Act (DMA).</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
+    <comments>https://tweakers.net/nieuws/255388/azure-en-aws-klanten-in-eu-krijgen-in-2027-makkelijkere-overstapmogelijkheden.html#reacties</comments>
+  </item>
+  <item>
+    <title>Google Pixel 6 en 6 Pro krijgen geen beveiligingsupdates meer - update</title>
+    <link>https://tweakers.net/nieuws/255386/google-pixel-6-en-6-pro-krijgen-geen-beveiligingsupdates-meer.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255386</guid>
+    <pubDate>Tue, 08 Dec 2026 10:50:17 +0100</pubDate>
+    <description>Googles Pixel 6 en Pixel 6 Pro krijgen geen updates meer voor het Android-besturingssysteem. Google heeft de twee toestellen op de lijst met niet langer ondersteunde Pixel-toestellen gezet. Het einde van de ondersteuning geldt ook voor beveiligingsupdates.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / Computers / Besturingssystemen</category>
+    <comments>https://tweakers.net/nieuws/255386/google-pixel-6-en-6-pro-krijgen-geen-beveiligingsupdates-meer.html#reacties</comments>
+  </item>
+  <item>
+    <title>Nvidia-belegger sleept bestuur voor rechter om terughalen Jensen Huang</title>
+    <link>https://tweakers.net/nieuws/255378/nvidia-belegger-sleept-bestuur-voor-rechter-om-terughalen-jensen-huang.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255378</guid>
+    <pubDate>Tue, 08 Dec 2026 09:40:49 +0100</pubDate>
+    <description>Een investeerder in Nvidia sleept het bestuur voor de rechter in de Amerikaanse staat Delaware vanwege schade door de terugkeer van ceo Jensen Huang. Het bestuur had de druk van president Donald Trump moeten weerstaan en eerst zelf de chipsmokkelaffaire rond Huang moeten onderzoeken, aldus de aanklacht.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255378/nvidia-belegger-sleept-bestuur-voor-rechter-om-terughalen-jensen-huang.html#reacties</comments>
+  </item>
   <item>
     <title>AI in WhatsApp waarschuwt gebruikers voortaan voor scams</title>
     <link>https://tweakers.net/nieuws/255380/ai-in-whatsapp-waarschuwt-gebruikers-voortaan-voor-scams.html</link>
@@ -4934,46 +4994,6 @@
     <dc:creator>Kevin Krikhaar</dc:creator>
     <category>Interview / Beeld en geluid / Televisies</category>
     <comments>https://tweakers.net/reviews/15574/nederland-streamt-vaker-illegaal-stichting-brein-over-haar-strijd-tegen-iptv.html#reacties</comments>
-  </item>
-  <item>
-    <title>Odido-klanten in buitenland ervaren door storing problemen met roaming - Update</title>
-    <link>https://tweakers.net/nieuws/254290/odido-klanten-in-buitenland-ervaren-door-storing-problemen-met-roaming.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254290</guid>
-    <pubDate>Sun, 08 Nov 2026 12:21:37 +0100</pubDate>
-    <description>Odido heeft een storing op zijn mobiele netwerk. Daardoor ervaren veel klanten problemen met roamen in het buitenland. De provider zegt op zoek te zijn naar een oplossing.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Internettoegang</category>
-    <comments>https://tweakers.net/nieuws/254290/odido-klanten-in-buitenland-ervaren-door-storing-problemen-met-roaming.html#reacties</comments>
-  </item>
-  <item>
-    <title>'TSMC overweegt productie van geavanceerde geheugenchips op verzoek van Nvidia'</title>
-    <link>https://tweakers.net/nieuws/254288/tsmc-overweegt-productie-van-geavanceerde-geheugenchips-op-verzoek-van-nvidia.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254288</guid>
-    <pubDate>Sun, 08 Nov 2026 12:08:41 +0100</pubDate>
-    <description>TSMC overweegt om zelf geheugenchips te fabriceren, meldt The Information. Nvidia zou de chipfabrikant gevraagd hebben om 3d-dramgeheugen te maken.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Computers / Geheugen intern</category>
-    <comments>https://tweakers.net/nieuws/254288/tsmc-overweegt-productie-van-geavanceerde-geheugenchips-op-verzoek-van-nvidia.html#reacties</comments>
-  </item>
-  <item>
-    <title>Microsoft brengt patch uit voor rce-lek in Paint na eerdere mislukte uitrol</title>
-    <link>https://tweakers.net/nieuws/254286/microsoft-brengt-patch-uit-voor-rce-lek-in-paint-na-eerdere-mislukte-uitrol.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254286</guid>
-    <pubDate>Sun, 08 Nov 2026 11:00:07 +0100</pubDate>
-    <description>Microsoft heeft nu wél de nieuwe versie van Paint uitgebracht, die een remote-code-executionbug verhelpt. Het bedrijf zei dat het de update vorige maand al had uitgebracht, maar veel gebruikers kregen deze niet binnen.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Computers / Besturingssystemen</category>
-    <comments>https://tweakers.net/nieuws/254286/microsoft-brengt-patch-uit-voor-rce-lek-in-paint-na-eerdere-mislukte-uitrol.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nvidia-ceo moet zich verantwoorden voor 'liefdesrelatie' met Chinese spion</title>
-    <link>https://tweakers.net/nieuws/254284/nvidia-ceo-moet-zich-verantwoorden-voor-liefdesrelatie-met-chinese-spion.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254284</guid>
-    <pubDate>Sun, 08 Nov 2026 10:10:20 +0100</pubDate>
-    <description>Nvidia-ceo Jensen Huang moet zich verantwoorden tegenover het Amerikaanse Congres over zijn vermeende band met Alice Huang. Volgens de Financial Times had de directeur van Nvidia een liefdesrelatie met haar. Alice zou informatie hebben doorgespeeld aan de Chinese overheid.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/254284/nvidia-ceo-moet-zich-verantwoorden-voor-liefdesrelatie-met-chinese-spion.html#reacties</comments>
   </item>
 </channel>
 </rss>

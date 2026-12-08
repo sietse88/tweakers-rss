@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 08 Dec 2026 16:59:54 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 17:29:58 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>New York Times eist miljarden dollars van SpaceXSI om auteursrechtenschending</title>
+    <link>https://tweakers.net/nieuws/255390/new-york-times-eist-miljarden-dollars-van-spacexsi-om-auteursrechtenschending.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255390</guid>
+    <pubDate>Tue, 08 Dec 2026 18:26:00 +0100</pubDate>
+    <description>Het bedrijf achter de Amerikaanse krant The New York Times klaagt Elon Musks SpaceXSI aan wegens auteursrechtenschending. The New York Times Company eist miljarden dollars schadevergoeding, omdat SpaceXSI de artikelen van de krant op onrechtmatige wijze zou hebben gebruikt om zijn chatbot Grok te trainen.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Websites en community's</category>
+    <comments>https://tweakers.net/nieuws/255390/new-york-times-eist-miljarden-dollars-van-spacexsi-om-auteursrechtenschending.html#reacties</comments>
+  </item>
   <item>
     <title>Britse minderjarigen verliezen in mei toegang tot tweehonderd sociale media</title>
     <link>https://tweakers.net/nieuws/255402/britse-minderjarigen-verliezen-in-mei-toegang-tot-tweehonderd-sociale-media.html</link>

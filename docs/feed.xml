@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 08 Dec 2026 03:03:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 05:03:11 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Review - Apple Watch Series 12 en Ultra 4 - Beter luisteren, vaker meten</title>
+    <link>https://tweakers.net/reviews/15718/apple-watch-series-12-en-ultra-4-beter-luisteren-vaker-meten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15718</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+    <description>Vorig jaar zagen we dat de Apple Watch Series 11 en Ultra 3 de overstap van een recent model nauwelijks rechtvaardigden. Heeft Apple dit jaar grotere veranderingen doorgevoerd?</description>
+    <dc:creator>Eric van Ballegoie</dc:creator>
+    <category>Review / Tablets en telefoons / Smartwatches</category>
+    <comments>https://tweakers.net/reviews/15718/apple-watch-series-12-en-ultra-4-beter-luisteren-vaker-meten.html#reacties</comments>
+  </item>
   <item>
     <title>Blizzard slaat weer een jaar over: volgende BlizzCon is in november 2028</title>
     <link>https://tweakers.net/nieuws/255374/blizzard-slaat-weer-een-jaar-over-volgende-blizzcon-is-in-november-2028.html</link>
@@ -4954,16 +4964,6 @@
     <dc:creator>Kevin Krikhaar</dc:creator>
     <category>Nieuws / IT Pro / Politiek en recht</category>
     <comments>https://tweakers.net/nieuws/254284/nvidia-ceo-moet-zich-verantwoorden-voor-liefdesrelatie-met-chinese-spion.html#reacties</comments>
-  </item>
-  <item>
-    <title>How-to - Het loont weer om externe schijven te 'shucken' nu harddisks duurder worden</title>
-    <link>https://tweakers.net/reviews/15550/het-loont-weer-om-externe-schijven-te-shucken-nu-harddisks-duurder-worden.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15550</guid>
-    <pubDate>Sun, 08 Nov 2026 06:00:00 +0100</pubDate>
-    <description>Harde schijven zijn flink duurder geworden … Met deze truc kun je meer dan 100 euro per schijf besparen!</description>
-    <dc:creator>Tomas Hochstenbach</dc:creator>
-    <category>How-to / Computers / Externe harde schijven</category>
-    <comments>https://tweakers.net/reviews/15550/het-loont-weer-om-externe-schijven-te-shucken-nu-harddisks-duurder-worden.html#reacties</comments>
   </item>
 </channel>
 </rss>

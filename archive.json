@@ -4949,17 +4949,6 @@
   "pubDate": "Thu, 12 Nov 2026 13:00:00 +0100",
   "title": "Review - GMKtec EVO-X5 Pro - 192GB ram voor gigantische AI-modellen"
  },
- "https://tweakers.net/reviews/15550": {
-  "author": "Tomas Hochstenbach",
-  "category": "How-to / Computers / Externe harde schijven",
-  "comments": "https://tweakers.net/reviews/15550/het-loont-weer-om-externe-schijven-te-shucken-nu-harddisks-duurder-worden.html#reacties",
-  "description": "Harde schijven zijn flink duurder geworden … Met deze truc kun je meer dan 100 euro per schijf besparen!",
-  "first": "Sun, 08 Nov 2026 05:01:44 +0000",
-  "guid": "https://tweakers.net/reviews/15550",
-  "link": "https://tweakers.net/reviews/15550/het-loont-weer-om-externe-schijven-te-shucken-nu-harddisks-duurder-worden.html",
-  "pubDate": "Sun, 08 Nov 2026 06:00:00 +0100",
-  "title": "How-to - Het loont weer om externe schijven te 'shucken' nu harddisks duurder worden"
- },
  "https://tweakers.net/reviews/15556": {
   "author": "Friso Weijers",
   "category": "Round-up / Computers / Monitors",
@@ -5443,5 +5432,16 @@
   "link": "https://tweakers.net/reviews/15712/minder-afhankelijk-van-gps-nederland-gaat-de-tijd-verspreiden-via-glasvezel.html",
   "pubDate": "Sat, 05 Dec 2026 06:00:00 +0100",
   "title": "Achtergrond - Minder afhankelijk van gps: Nederland gaat de tijd verspreiden via glasvezel"
+ },
+ "https://tweakers.net/reviews/15718": {
+  "author": "Eric van Ballegoie",
+  "category": "Review / Tablets en telefoons / Smartwatches",
+  "comments": "https://tweakers.net/reviews/15718/apple-watch-series-12-en-ultra-4-beter-luisteren-vaker-meten.html#reacties",
+  "description": "Vorig jaar zagen we dat de Apple Watch Series 11 en Ultra 3 de overstap van een recent model nauwelijks rechtvaardigden. Heeft Apple dit jaar grotere veranderingen doorgevoerd?",
+  "first": "Tue, 08 Dec 2026 05:03:11 +0000",
+  "guid": "https://tweakers.net/reviews/15718",
+  "link": "https://tweakers.net/reviews/15718/apple-watch-series-12-en-ultra-4-beter-luisteren-vaker-meten.html",
+  "pubDate": "Tue, 08 Dec 2026 06:00:00 +0100",
+  "title": "Review - Apple Watch Series 12 en Ultra 4 - Beter luisteren, vaker meten"
  }
 }

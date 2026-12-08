@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 08 Dec 2026 16:14:47 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 16:29:50 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Play Store-versie van Rabobank-app werkt weer op alternatieve Android-roms</title>
+    <link>https://tweakers.net/nieuws/254608/play-store-versie-van-rabobank-app-werkt-weer-op-alternatieve-android-roms.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/254608</guid>
+    <pubDate>Tue, 08 Dec 2026 17:13:00 +0100</pubDate>
+    <description>De Play Store-versie van de Rabobank-app werkt weer op custom Android-roms, zoals GrapheneOS, /e/OS en LineageOS. Dat meldt Rabobank aan Tweakers na verschillende meldingen van lezers. De Rabobank-app werkte sinds vorig jaar niet meer door strengere Google Play Integrity-checks.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Mobiele besturingssystemen</category>
+    <comments>https://tweakers.net/nieuws/254608/play-store-versie-van-rabobank-app-werkt-weer-op-alternatieve-android-roms.html#reacties</comments>
+  </item>
   <item>
     <title>Studio en game van oud-topman Blizzard stoppen kort na Game Pass-release</title>
     <link>https://tweakers.net/nieuws/255410/studio-en-game-van-oud-topman-blizzard-stoppen-kort-na-game-pass-release.html</link>

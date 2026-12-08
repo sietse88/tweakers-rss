@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 07 Dec 2026 18:21:21 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 03:03:00 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,36 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Blizzard slaat weer een jaar over: volgende BlizzCon is in november 2028</title>
+    <link>https://tweakers.net/nieuws/255374/blizzard-slaat-weer-een-jaar-over-volgende-blizzcon-is-in-november-2028.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255374</guid>
+    <pubDate>Mon, 07 Dec 2026 20:55:14 +0100</pubDate>
+    <description>De volgende BlizzCon is niet in 2027, maar pas eind 2028. Dat is ruim twee jaar na de recentste editie in september dit jaar. Blizzard licht niet toe waarom het weer een jaar overslaat. Tot 2020 was BlizzCon vrijwel jaarlijks, maar sindsdien niet meer.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255374/blizzard-slaat-weer-een-jaar-over-volgende-blizzcon-is-in-november-2028.html#reacties</comments>
+  </item>
+  <item>
+    <title>New York Times koopt filmreviewsite Letterboxd voor 330 miljoen dollar</title>
+    <link>https://tweakers.net/nieuws/255368/new-york-times-koopt-filmreviewsite-letterboxd-voor-330-miljoen-dollar.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255368</guid>
+    <pubDate>Mon, 07 Dec 2026 20:06:10 +0100</pubDate>
+    <description>The New York Times heeft het filmplatform Letterboxd gekocht voor 330 miljoen dollar. Er lijkt vooralsnog niet veel te veranderen voor Letterboxd. Er gaan al een maand geruchten over de overname van de site en app voor filmliefhebbers.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255368/new-york-times-koopt-filmreviewsite-letterboxd-voor-330-miljoen-dollar.html#reacties</comments>
+  </item>
+  <item>
+    <title>Microsoft, Nvidia en OpenAI willen AI-agents meer uitwisselbaar maken</title>
+    <link>https://tweakers.net/nieuws/255370/microsoft-nvidia-en-openai-willen-ai-agents-meer-uitwisselbaar-maken.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255370</guid>
+    <pubDate>Mon, 07 Dec 2026 19:37:10 +0100</pubDate>
+    <description>Microsoft, Nvidia en OpenAI willen ervoor zorgen dat agents makkelijker uitwisselbaar zijn. Hiervoor richten ze het consortium Interoperable Context op. Zo kunnen gebruikers data delen met verschillende agents en kunnen ze eenvoudiger tussen agents schakelen zonder dat ze instructies en documenten opnieuw moeten delen.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255370/microsoft-nvidia-en-openai-willen-ai-agents-meer-uitwisselbaar-maken.html#reacties</comments>
+  </item>
   <item>
     <title>Nederland krijgt geen verbod op AI in basisonderwijs, wel 'landelijke afspraken'</title>
     <link>https://tweakers.net/nieuws/255364/nederland-krijgt-geen-verbod-op-ai-in-basisonderwijs-wel-landelijke-afspraken.html</link>

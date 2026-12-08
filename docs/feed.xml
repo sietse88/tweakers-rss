@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 08 Dec 2026 18:30:03 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 19:15:07 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Raspberry Pi 5 krijgt suspend-to-ram en gebruikt daarmee minder dan 0,6W</title>
+    <link>https://tweakers.net/nieuws/255400/raspberry-pi-5-krijgt-suspend-to-ram-en-gebruikt-daarmee-minder-dan-0-komma-6w.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255400</guid>
+    <pubDate>Tue, 08 Dec 2026 20:03:00 +0100</pubDate>
+    <description>Raspberry Pi komt met een nieuwe functie: suspend-to-ram. Die is nu als bèta beschikbaar voor de Raspberry Pi 5, Compute Module 5 en Pi 500 en 500+. De functie werkt als een soort slaapstand waarbij alleen het ram nog aan staat. Dat moet zorgen voor minder energiegebruik.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Computers / Singleboardcomputers</category>
+    <comments>https://tweakers.net/nieuws/255400/raspberry-pi-5-krijgt-suspend-to-ram-en-gebruikt-daarmee-minder-dan-0-komma-6w.html#reacties</comments>
+  </item>
   <item>
     <title>Bootloaders van oude HTC-telefoons zijn volgend jaar niet meer te ontgrendelen</title>
     <link>https://tweakers.net/nieuws/255398/bootloaders-van-oude-htc-telefoons-zijn-volgend-jaar-niet-meer-te-ontgrendelen.html</link>

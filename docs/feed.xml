@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 08 Dec 2026 16:29:50 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 16:59:54 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Britse minderjarigen verliezen in mei toegang tot tweehonderd sociale media</title>
+    <link>https://tweakers.net/nieuws/255402/britse-minderjarigen-verliezen-in-mei-toegang-tot-tweehonderd-sociale-media.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255402</guid>
+    <pubDate>Tue, 08 Dec 2026 17:52:00 +0100</pubDate>
+    <description>Het Verenigd Koninkrijk voert zijn socialemediaverbod op 26 mei 2027 in. Britse kinderen onder de zestien jaar hebben vanaf dan geen toegang meer tot bepaalde diensten, zoals TikTok en YouTube. De Britse wet is niet de eerste, maar wel een van de strengste socialemediawetten.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255402/britse-minderjarigen-verliezen-in-mei-toegang-tot-tweehonderd-sociale-media.html#reacties</comments>
+  </item>
   <item>
     <title>Play Store-versie van Rabobank-app werkt weer op alternatieve Android-roms</title>
     <link>https://tweakers.net/nieuws/254608/play-store-versie-van-rabobank-app-werkt-weer-op-alternatieve-android-roms.html</link>

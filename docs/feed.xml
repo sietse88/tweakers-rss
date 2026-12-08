@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 08 Dec 2026 05:03:11 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:33:22 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>AI in WhatsApp waarschuwt gebruikers voortaan voor scams</title>
+    <link>https://tweakers.net/nieuws/255380/ai-in-whatsapp-waarschuwt-gebruikers-voortaan-voor-scams.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255380</guid>
+    <pubDate>Tue, 08 Dec 2026 08:22:50 +0100</pubDate>
+    <description>Meta voert een AI-aangedreven functie in voor WhatsApp die gebruikers waarschuwt voor verdachte berichten. Deze scamwaarschuwing is een optionele functie die bij een mogelijke scam de chatconversatie pauzeert en gebruikers informatie geeft zoals de locatie van de afzender.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / E-commerce</category>
+    <comments>https://tweakers.net/nieuws/255380/ai-in-whatsapp-waarschuwt-gebruikers-voortaan-voor-scams.html#reacties</comments>
+  </item>
   <item>
     <title>Review - Apple Watch Series 12 en Ultra 4 - Beter luisteren, vaker meten</title>
     <link>https://tweakers.net/reviews/15718/apple-watch-series-12-en-ultra-4-beter-luisteren-vaker-meten.html</link>

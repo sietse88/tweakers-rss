@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 08 Dec 2026 15:14:40 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 15:44:44 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Harde schijven van 60TB of meer komen in zicht na doorbraak met opslagmateriaal</title>
+    <link>https://tweakers.net/nieuws/255408/harde-schijven-van-60tb-of-meer-komen-in-zicht-na-doorbraak-met-opslagmateriaal.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255408</guid>
+    <pubDate>Tue, 08 Dec 2026 16:38:37 +0100</pubDate>
+    <description>Harde schijven met een capaciteit van 60TB of meer komen mogelijk dichterbij. Onderzoekers van het Japanse National Institute for Materials Science (NIMS) hebben productie-instellingen gevonden voor materiaal met een opslagdichtheid van meer dan 3Tbit per vierkante inch.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Computers / Interne harde schijven</category>
+    <comments>https://tweakers.net/nieuws/255408/harde-schijven-van-60tb-of-meer-komen-in-zicht-na-doorbraak-met-opslagmateriaal.html#reacties</comments>
+  </item>
   <item>
     <title>Cadeaukaarten van bol, HEMA en Rituals blijven deze week nog onbruikbaar</title>
     <link>https://tweakers.net/nieuws/255404/cadeaukaarten-van-bol-hema-en-rituals-blijven-deze-week-nog-onbruikbaar.html</link>

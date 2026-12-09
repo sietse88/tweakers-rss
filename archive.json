@@ -4982,6 +4982,17 @@
   "pubDate": "Wed, 09 Dec 2026 14:01:36 +0100",
   "title": "Spotify ontslaat 400 mensen en wil Nederlands kantoor sluiten"
  },
+ "https://tweakers.net/nieuws/255430": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / Computers / Besturingssystemen",
+  "comments": "https://tweakers.net/nieuws/255430/microsoft-dicht-1329-kwetsbaarheden-waaronder-twee-actief-misbruikte-zerodays.html#reacties",
+  "description": "Microsoft heeft tijdens Patch Tuesday opnieuw meer dan duizend bugs gerepareerd. In totaal fixt Microsoft 1329 kwetsbaarheden, waarvan 811 in Windows. Het aantal bugs is de afgelopen maanden gestegen in rap tempo, maar in december waren het er minder dan in november. Verder wordt de zoekfunctie in het startmenu beter.",
+  "first": "Wed, 09 Dec 2026 14:38:48 +0000",
+  "guid": "https://tweakers.net/nieuws/255430",
+  "link": "https://tweakers.net/nieuws/255430/microsoft-dicht-1329-kwetsbaarheden-waaronder-twee-actief-misbruikte-zerodays.html",
+  "pubDate": "Wed, 09 Dec 2026 15:24:00 +0100",
+  "title": "Microsoft dicht 1329 kwetsbaarheden, waaronder twee actief misbruikte zerodays"
+ },
  "https://tweakers.net/reviews/15416": {
   "author": "Dennis de Vries",
   "category": "Review / Tablets en telefoons / Tablets",
@@ -5564,5 +5575,16 @@
   "link": "https://tweakers.net/reviews/15726/fractal-define-torrent-2-grote-fans-van-dikke-airflow.html",
   "pubDate": "Wed, 09 Dec 2026 15:00:00 +0100",
   "title": "Review - Fractal Define Torrent 2 - Grote fans van dikke airflow"
+ },
+ "https://tweakers.net/reviews/15728": {
+  "author": "Lumen Heijdendael",
+  "category": "Achtergrond / IT Pro / Economie en maatschappij",
+  "comments": "https://tweakers.net/reviews/15728/de-tijd-begint-te-dringen-vijf-vragen-over-de-invloed-van-de-match-act-op-asml.html#reacties",
+  "description": "De tijd begint te dringen voor ASML. Vóór 18 december wordt er waarschijnlijk over de Match Act gestemd. Die kan verregaande gevolgen hebben voor ASML en de wereldwijde chipsector.",
+  "first": "Wed, 09 Dec 2026 14:38:48 +0000",
+  "guid": "https://tweakers.net/reviews/15728",
+  "link": "https://tweakers.net/reviews/15728/de-tijd-begint-te-dringen-vijf-vragen-over-de-invloed-van-de-match-act-op-asml.html",
+  "pubDate": "Wed, 09 Dec 2026 15:30:00 +0100",
+  "title": "Achtergrond - De tijd begint te dringen: vijf vragen over de invloed van de Match Act op ASML"
  }
 }

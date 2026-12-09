@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 09 Dec 2026 14:08:45 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 14:38:48 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,26 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Achtergrond - De tijd begint te dringen: vijf vragen over de invloed van de Match Act op ASML</title>
+    <link>https://tweakers.net/reviews/15728/de-tijd-begint-te-dringen-vijf-vragen-over-de-invloed-van-de-match-act-op-asml.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15728</guid>
+    <pubDate>Wed, 09 Dec 2026 15:30:00 +0100</pubDate>
+    <description>De tijd begint te dringen voor ASML. Vóór 18 december wordt er waarschijnlijk over de Match Act gestemd. Die kan verregaande gevolgen hebben voor ASML en de wereldwijde chipsector.</description>
+    <dc:creator>Lumen Heijdendael</dc:creator>
+    <category>Achtergrond / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/reviews/15728/de-tijd-begint-te-dringen-vijf-vragen-over-de-invloed-van-de-match-act-op-asml.html#reacties</comments>
+  </item>
+  <item>
+    <title>Microsoft dicht 1329 kwetsbaarheden, waaronder twee actief misbruikte zerodays</title>
+    <link>https://tweakers.net/nieuws/255430/microsoft-dicht-1329-kwetsbaarheden-waaronder-twee-actief-misbruikte-zerodays.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255430</guid>
+    <pubDate>Wed, 09 Dec 2026 15:24:00 +0100</pubDate>
+    <description>Microsoft heeft tijdens Patch Tuesday opnieuw meer dan duizend bugs gerepareerd. In totaal fixt Microsoft 1329 kwetsbaarheden, waarvan 811 in Windows. Het aantal bugs is de afgelopen maanden gestegen in rap tempo, maar in december waren het er minder dan in november. Verder wordt de zoekfunctie in het startmenu beter.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Besturingssystemen</category>
+    <comments>https://tweakers.net/nieuws/255430/microsoft-dicht-1329-kwetsbaarheden-waaronder-twee-actief-misbruikte-zerodays.html#reacties</comments>
+  </item>
   <item>
     <title>Review - Fractal Define Torrent 2 - Grote fans van dikke airflow</title>
     <link>https://tweakers.net/reviews/15726/fractal-define-torrent-2-grote-fans-van-dikke-airflow.html</link>

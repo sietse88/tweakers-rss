@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 09 Dec 2026 16:09:03 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 16:24:05 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>ACM: bol wordt transparanter over prijzen en eerlijker voor verkopers</title>
+    <link>https://tweakers.net/nieuws/255422/acm-bol-wordt-transparanter-over-prijzen-en-eerlijker-voor-verkopers.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255422</guid>
+    <pubDate>Wed, 09 Dec 2026 17:15:00 +0100</pubDate>
+    <description>De Nederlandse Autoriteit Consument en Markt accepteert toezeggingen van bol om consumenten en verkopers beter te beschermen. Daardoor wordt het platform volgens de toezichthouder transparanter over prijzen en eerlijker voor verkopers.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / E-commerce</category>
+    <comments>https://tweakers.net/nieuws/255422/acm-bol-wordt-transparanter-over-prijzen-en-eerlijker-voor-verkopers.html#reacties</comments>
+  </item>
   <item>
     <title>Muziekvideodienst Vevo stopt begin 2027</title>
     <link>https://tweakers.net/nieuws/255428/muziekvideodienst-vevo-stopt-begin-2027.html</link>

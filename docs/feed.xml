@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 09 Dec 2026 17:39:16 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 17:54:20 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Nieuwe PlayStation-games kunnen in 2028 fysiek verschijnen, mits op tijd besteld</title>
+    <link>https://tweakers.net/nieuws/255440/nieuwe-playstation-games-kunnen-in-2028-fysiek-verschijnen-mits-op-tijd-besteld.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255440</guid>
+    <pubDate>Wed, 09 Dec 2026 18:46:00 +0100</pubDate>
+    <description>Ontwikkelaars kunnen hun PlayStation-games ook op fysieke schijfjes uitbrengen als ze na 1 januari 2028 verschijnen. Dat meldt gamejournalist Stephen Totilo. Daarbij geldt wel een belangrijke voorwaarde: gamemakers moeten hun schijfjes uiterlijk 1 december 2027 vooruitbestellen.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Gaming / Consoles</category>
+    <comments>https://tweakers.net/nieuws/255440/nieuwe-playstation-games-kunnen-in-2028-fysiek-verschijnen-mits-op-tijd-besteld.html#reacties</comments>
+  </item>
   <item>
     <title>Verzekeraars eisen aparte stroomgroep voor thuisbatterijen boven de 800W</title>
     <link>https://tweakers.net/nieuws/255448/verzekeraars-eisen-aparte-stroomgroep-voor-thuisbatterijen-boven-de-800w.html</link>

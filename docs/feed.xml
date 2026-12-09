@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 09 Dec 2026 16:24:05 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 16:54:09 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -5084,16 +5084,6 @@
     <dc:creator>Hayte Hugo</dc:creator>
     <category>Nieuws / Computers / Servers</category>
     <comments>https://tweakers.net/nieuws/254330/google-kondigt-twee-ai-chipsystemen-aan-met-betere-beveiliging-of-efficientie.html#reacties</comments>
-  </item>
-  <item>
-    <title>Frankrijk: Iran zat achter hacks op koelsystemen van Franse supermarkten</title>
-    <link>https://tweakers.net/nieuws/254332/frankrijk-iran-zat-achter-hacks-op-koelsystemen-van-franse-supermarkten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254332</guid>
-    <pubDate>Mon, 09 Nov 2026 17:51:12 +0100</pubDate>
-    <description>De Franse overheid zegt dat Iraanse staatshackers achter de Franse supermarkthacks van oktober zaten. Bij de aanval verhoogden hackers de temperaturen van koelers en vriezers. Dit leidde tot lege schappen en financiële schade voor supermarkten. Het is niet bekend of Frankrijk een link ziet met de latere hacks op Europese supermarktketens.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254332/frankrijk-iran-zat-achter-hacks-op-koelsystemen-van-franse-supermarkten.html#reacties</comments>
   </item>
 </channel>
 </rss>

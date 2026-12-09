@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 09 Dec 2026 13:08:38 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 13:53:42 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -5074,16 +5074,6 @@
     <dc:creator>Hayte Hugo</dc:creator>
     <category>Nieuws / Tablets en telefoons / Mobiele netwerken</category>
     <comments>https://tweakers.net/nieuws/254316/eu-praat-met-zes-balkanlanden-over-roaming-zonder-extra-kosten.html#reacties</comments>
-  </item>
-  <item>
-    <title>Mensenrechtencollege is kritisch: Nederlandse overheid monitort demonstraties</title>
-    <link>https://tweakers.net/nieuws/254314/mensenrechtencollege-is-kritisch-nederlandse-overheid-monitort-demonstraties.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254314</guid>
-    <pubDate>Mon, 09 Nov 2026 14:38:54 +0100</pubDate>
-    <description>De Nederlandse overheid verzamelt volgens het College voor de Rechten van de Mens steeds meer informatie over demonstraties en demonstranten. Volgens de organisatie zet dit mensenrechten onder druk, omdat het mensen ervan kan weerhouden een demonstratie bij te wonen.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Privacy</category>
-    <comments>https://tweakers.net/nieuws/254314/mensenrechtencollege-is-kritisch-nederlandse-overheid-monitort-demonstraties.html#reacties</comments>
   </item>
 </channel>
 </rss>

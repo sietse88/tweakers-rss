@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 09 Dec 2026 15:08:53 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 15:23:56 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -5084,16 +5084,6 @@
     <dc:creator>Hayte Hugo</dc:creator>
     <category>Nieuws / Computers / Processors</category>
     <comments>https://tweakers.net/nieuws/254324/amd-erkent-dat-driverbug-veel-onnodige-ssd-schrijfacties-oplevert.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nederlandse kabinet wil snellere bouw grote accu’s om netcongestie te verlichten</title>
-    <link>https://tweakers.net/nieuws/254318/nederlandse-kabinet-wil-snellere-bouw-grote-accus-om-netcongestie-te-verlichten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254318</guid>
-    <pubDate>Mon, 09 Nov 2026 16:13:05 +0100</pubDate>
-    <description>Het Nederlandse kabinet, de energieopslagsector, netbeheerders en de Autoriteit Consument &amp; Markt delen plannen om langdurige energieopslag in grote accu's te stimuleren. Dit moet de netcongestie verhelpen en zou tot vier miljard euro aan investeringen in het stroomnet kunnen besparen. De partijen presenteren uiteenlopende actiepunten om dit mogelijk te maken.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/254318/nederlandse-kabinet-wil-snellere-bouw-grote-accus-om-netcongestie-te-verlichten.html#reacties</comments>
   </item>
 </channel>
 </rss>

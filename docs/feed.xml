@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 09 Dec 2026 12:38:34 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 13:08:38 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Spotify ontslaat 400 mensen en wil Nederlands kantoor sluiten</title>
+    <link>https://tweakers.net/nieuws/255424/spotify-ontslaat-400-mensen-en-wil-nederlands-kantoor-sluiten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255424</guid>
+    <pubDate>Wed, 09 Dec 2026 14:01:36 +0100</pubDate>
+    <description>Spotify wil zijn Nederlandse hoofdkantoor sluiten. De muziekstreamingdienst schrapt wereldwijd 400 banen. Een groot deel van die reorganisatie treft Nederland, waar het bedrijf een paar jaar geleden nog 172 werknemers had. Spotify wil zijn teams meer consolideren en verandert zijn flexibele werkbeleid.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/255424/spotify-ontslaat-400-mensen-en-wil-nederlands-kantoor-sluiten.html#reacties</comments>
+  </item>
   <item>
     <title>UWV: AI kost banen bij klantenservice en creatieve beroepen</title>
     <link>https://tweakers.net/nieuws/255414/uwv-ai-kost-banen-bij-klantenservice-en-creatieve-beroepen.html</link>

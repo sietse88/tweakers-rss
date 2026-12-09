@@ -142,17 +142,6 @@
   "pubDate": "Mon, 09 Nov 2026 20:14:37 +0100",
   "title": "Enexis stuurt door storing geen meterstanden naar energieleveranciers"
  },
- "https://tweakers.net/nieuws/254330": {
-  "author": "Hayte Hugo",
-  "category": "Nieuws / Computers / Servers",
-  "comments": "https://tweakers.net/nieuws/254330/google-kondigt-twee-ai-chipsystemen-aan-met-betere-beveiliging-of-efficientie.html#reacties",
-  "description": "Google heeft twee varianten van zijn achtste generatie tpu-AI-chipsystemen aangekondigd. De 8tx-versie is beter beveiligd, terwijl de 8i Max minder ruimte inneemt en meer geheugenbandbreedte biedt. Het is voor het eerst dat Google vier tpu-versies in één jaar aankondigt.",
-  "first": "Mon, 09 Nov 2026 17:39:03 +0000",
-  "guid": "https://tweakers.net/nieuws/254330",
-  "link": "https://tweakers.net/nieuws/254330/google-kondigt-twee-ai-chipsystemen-aan-met-betere-beveiliging-of-efficientie.html",
-  "pubDate": "Mon, 09 Nov 2026 18:26:07 +0100",
-  "title": "Google kondigt twee AI-chipsystemen aan met betere beveiliging of efficiëntie"
- },
  "https://tweakers.net/nieuws/254334": {
   "author": "Hayte Hugo",
   "category": "Nieuws / Gaming / Gamecontrollers",
@@ -4992,6 +4981,28 @@
   "link": "https://tweakers.net/nieuws/255442/telenet-stopt-met-communityforum-netweters-door-afnemende-activiteit.html",
   "pubDate": "Wed, 09 Dec 2026 17:58:00 +0100",
   "title": "Telenet stopt met communityforum Netweters door afnemende activiteit"
+ },
+ "https://tweakers.net/nieuws/255446": {
+  "author": "Imre Himmelbauer",
+  "category": "Nieuws / IT Pro / Software development",
+  "comments": "https://tweakers.net/nieuws/255446/googles-nano-banana-3-model-kan-afbeeldingen-in-lagen-opsplitsen.html#reacties",
+  "description": "Google heeft zijn Nano Banana 3-model uitgebracht. Het beeldgeneratiemodel moet gebruikers meer controle geven bij het bewerken van afbeeldingen. Het is wereldwijd beschikbaar via de Gemini-app, Google Zoeken en Gemini Notebook.",
+  "first": "Wed, 09 Dec 2026 17:39:16 +0000",
+  "guid": "https://tweakers.net/nieuws/255446",
+  "link": "https://tweakers.net/nieuws/255446/googles-nano-banana-3-model-kan-afbeeldingen-in-lagen-opsplitsen.html",
+  "pubDate": "Wed, 09 Dec 2026 18:23:00 +0100",
+  "title": "Googles Nano Banana 3-model kan afbeeldingen in lagen opsplitsen"
+ },
+ "https://tweakers.net/nieuws/255448": {
+  "author": "Jasper Bakker",
+  "category": "Nieuws / IT Pro / Marktontwikkelingen",
+  "comments": "https://tweakers.net/nieuws/255448/verzekeraars-eisen-aparte-stroomgroep-voor-thuisbatterijen-boven-de-800w.html#reacties",
+  "description": "Nederlandse verzekeraars nemen in hun voorwaarden op dat thuisbatterijen met een uitgangsvermogen boven de 800W aangesloten moeten zijn op een eigen stroomgroep. Schade aan of door een thuisbatterij wordt anders niet vergoed. FBTO, Interpolis, Centraal Beheer en InShared voeren dit nu in.",
+  "first": "Wed, 09 Dec 2026 17:39:16 +0000",
+  "guid": "https://tweakers.net/nieuws/255448",
+  "link": "https://tweakers.net/nieuws/255448/verzekeraars-eisen-aparte-stroomgroep-voor-thuisbatterijen-boven-de-800w.html",
+  "pubDate": "Wed, 09 Dec 2026 18:30:00 +0100",
+  "title": "Verzekeraars eisen aparte stroomgroep voor thuisbatterijen boven de 800W"
  },
  "https://tweakers.net/reviews/15416": {
   "author": "Dennis de Vries",

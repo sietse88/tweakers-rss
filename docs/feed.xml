@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 09 Dec 2026 15:54:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 16:09:03 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -5084,16 +5084,6 @@
     <dc:creator>Hayte Hugo</dc:creator>
     <category>Nieuws / Computers / Beveiliging en antivirus</category>
     <comments>https://tweakers.net/nieuws/254332/frankrijk-iran-zat-achter-hacks-op-koelsystemen-van-franse-supermarkten.html#reacties</comments>
-  </item>
-  <item>
-    <title>AMD erkent dat driverbug veel onnodige ssd-schrijfacties oplevert</title>
-    <link>https://tweakers.net/nieuws/254324/amd-erkent-dat-driverbug-veel-onnodige-ssd-schrijfacties-oplevert.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254324</guid>
-    <pubDate>Mon, 09 Nov 2026 17:00:52 +0100</pubDate>
-    <description>AMD bevestigt dat een bug in zijn drivers ervoor kan zorgen dat er veel onnodige schrijfacties op de ssd plaatsvinden. Dit kan de levensduur van de ssd verkorten. De bug zit al zeker een jaar in de driver en wordt deze maand opgelost.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Computers / Processors</category>
-    <comments>https://tweakers.net/nieuws/254324/amd-erkent-dat-driverbug-veel-onnodige-ssd-schrijfacties-oplevert.html#reacties</comments>
   </item>
 </channel>
 </rss>

@@ -44,7 +44,7 @@ Corsair stopt tijdelijk met de verkoop van de Nautilus II-waterkoeler omdat deze
 
 ## Energieleveranciers kunnen vanaf 2027 dubbele belasting thuisbatterij voorkomen
 
-Energieleveranciers kunnen vanaf 1 januari 2027 voorkomen dat huishoudens met een thuisbatterij dubbele energiebelasting betalen. Daarvoor moeten leveranciers met een slimme meter aantonen dat opgeslagen elektriciteit weer wordt teruggeleverd aan het stroomnet en dus niet wordt gebruikt.
+Vanaf 1 januari 2027 kunnen energieleveranciers voorkomen dat er dubbele energiebelasting wordt betaald over stroom die van het net de thuisbatterij in is gegaan en weer wordt teruggeleverd naar het net. Daarvoor moeten leveranciers met een slimme meter aantonen dat opgeslagen elektriciteit weer wordt teruggeleverd aan het stroomnet en dus niet wordt gebruikt.
 
 [Lees het hele artikel](https://tweakers.net/nieuws/255342/energieleveranciers-kunnen-vanaf-2027-dubbele-belasting-thuisbatterij-voorkomen.html)
 

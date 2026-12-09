@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:05:54 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 12:38:34 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -16,14 +16,64 @@
     <height>192</height>
   </image>
   <item>
-    <title>Nederlandse auteursstichting klaagt Meta aan om AI-training op illegale boeken</title>
-    <link>https://tweakers.net/nieuws/255360/nederlandse-auteursstichting-klaagt-meta-aan-om-ai-training-op-illegale-boeken.html</link>
+    <title>UWV: AI kost banen bij klantenservice en creatieve beroepen</title>
+    <link>https://tweakers.net/nieuws/255414/uwv-ai-kost-banen-bij-klantenservice-en-creatieve-beroepen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255414</guid>
+    <pubDate>Wed, 09 Dec 2026 11:47:22 +0100</pubDate>
+    <description>AI kost vooral banen bij de klantenservice, in de reclame en marketing en op financiële afdelingen. Dat concludeert het Nederlandse UWV op basis van onderzoek naar de ontwikkeling van WW-uitkeringen, vacatures en werkgelegenheid. Grote ontslaggolven blijven vooralsnog uit.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Marktontwikkelingen</category>
+    <comments>https://tweakers.net/nieuws/255414/uwv-ai-kost-banen-bij-klantenservice-en-creatieve-beroepen.html#reacties</comments>
+  </item>
+  <item>
+    <title>VS neemt ASML-exportwet ondanks Nederlands verzet op in defensiebegroting</title>
+    <link>https://tweakers.net/nieuws/255420/vs-neemt-asml-exportwet-ondanks-nederlands-verzet-op-in-defensiebegroting.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255420</guid>
+    <pubDate>Wed, 09 Dec 2026 11:19:18 +0100</pubDate>
+    <description>Het Amerikaanse Huis van Afgevaardigden heeft de Match Act opgenomen in de defensiebegroting van de Verenigde Staten. Daarmee is de kans een stuk groter geworden dat de wet wordt aangenomen. De wet legt strengere beperkingen op aan de handel van ASML met Chinese bedrijven.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Computers / Processors</category>
+    <comments>https://tweakers.net/nieuws/255420/vs-neemt-asml-exportwet-ondanks-nederlands-verzet-op-in-defensiebegroting.html#reacties</comments>
+  </item>
+  <item>
+    <title>Anthropic blokkeert Claude voor onderzoek naar kraken van encryptie</title>
+    <link>https://tweakers.net/nieuws/255418/anthropic-blokkeert-claude-voor-onderzoek-naar-kraken-van-encryptie.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255418</guid>
+    <pubDate>Wed, 09 Dec 2026 11:14:06 +0100</pubDate>
+    <description>Anthropic past Claude aan om cryptografisch onderzoek te blokkeren als dat kan leiden tot het kraken van encryptie. Het bedrijf stelt dat leren, doceren, uitleggen, gebruiken en implementeren van cryptografie wel mag, net als het ontwikkelen van nieuwe cryptografie.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Wetenschap</category>
+    <comments>https://tweakers.net/nieuws/255418/anthropic-blokkeert-claude-voor-onderzoek-naar-kraken-van-encryptie.html#reacties</comments>
+  </item>
+  <item>
+    <title>'Samsung schroeft productie A-smartphones terug door tegenvallende verkoop'</title>
+    <link>https://tweakers.net/nieuws/255416/samsung-schroeft-productie-a-smartphones-terug-door-tegenvallende-verkoop.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255416</guid>
+    <pubDate>Wed, 09 Dec 2026 10:15:34 +0100</pubDate>
+    <description>De smartphoneafdeling van Samsung heeft de geplande productie van de Galaxy A-smartphones voor 2027 verlaagd, meldt de Zuid-Koreaanse tak van ZDNet. In oktober was het bedrijf naar verluidt van plan om volgend jaar 193 miljoen A-smartphones te verkopen. Inmiddels verwacht Samsung nog 167 miljoen A-toestellen in 2027 te leveren.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255416/samsung-schroeft-productie-a-smartphones-terug-door-tegenvallende-verkoop.html#reacties</comments>
+  </item>
+  <item>
+    <title>GTA VI is via XBOX-app speelbaar op Samsung-smart-tv’s, console niet nodig</title>
+    <link>https://tweakers.net/nieuws/255412/gta-vi-is-via-xbox-app-speelbaar-op-samsung-smart-tvs-console-niet-nodig.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255412</guid>
+    <pubDate>Wed, 09 Dec 2026 07:52:51 +0100</pubDate>
+    <description>Microsoft maakt Grand Theft Auto VI beschikbaar via de XBOX-app op moderne smart-tv's van Samsung. Daardoor kunnen eigenaars van een compatibele tv de game zonder console spelen. Spelers moeten de game nog wel aanschaffen.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255412/gta-vi-is-via-xbox-app-speelbaar-op-samsung-smart-tvs-console-niet-nodig.html#reacties</comments>
+  </item>
+  <item>
+    <title>Stichting Lira klaagt Meta aan om AI-training op auteursrechtelijke teksten</title>
+    <link>https://tweakers.net/nieuws/255360/stichting-lira-klaagt-meta-aan-om-ai-training-op-auteursrechtelijke-teksten.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255360</guid>
     <pubDate>Wed, 09 Dec 2026 07:00:00 +0100</pubDate>
     <description>De Nederlandse stichting Lira klaagt Meta aan voor het gebruik van auteursrechtelijk beschermde teksten om AI-modellen te trainen. Lira eist dat Meta modellen die met die teksten zijn getraind niet meer mag aanbieden.</description>
     <dc:creator>Lumen Heijdendael</dc:creator>
     <category>Nieuws / IT Pro / Economie en maatschappij</category>
-    <comments>https://tweakers.net/nieuws/255360/nederlandse-auteursstichting-klaagt-meta-aan-om-ai-training-op-illegale-boeken.html#reacties</comments>
+    <comments>https://tweakers.net/nieuws/255360/stichting-lira-klaagt-meta-aan-om-ai-training-op-auteursrechtelijke-teksten.html#reacties</comments>
   </item>
   <item>
     <title>AI-agent Muse van Meta verschijnt in Nederland en België</title>
@@ -340,7 +390,7 @@
     <link>https://tweakers.net/nieuws/255342/energieleveranciers-kunnen-vanaf-2027-dubbele-belasting-thuisbatterij-voorkomen.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255342</guid>
     <pubDate>Mon, 07 Dec 2026 12:52:15 +0100</pubDate>
-    <description>Energieleveranciers kunnen vanaf 1 januari 2027 voorkomen dat huishoudens met een thuisbatterij dubbele energiebelasting betalen. Daarvoor moeten leveranciers met een slimme meter aantonen dat opgeslagen elektriciteit weer wordt teruggeleverd aan het stroomnet en dus niet wordt gebruikt.</description>
+    <description>Vanaf 1 januari 2027 kunnen energieleveranciers voorkomen dat er dubbele energiebelasting wordt betaald over stroom die van het net de thuisbatterij in is gegaan en weer wordt teruggeleverd naar het net. Daarvoor moeten leveranciers met een slimme meter aantonen dat opgeslagen elektriciteit weer wordt teruggeleverd aan het stroomnet en dus niet wordt gebruikt.</description>
     <dc:creator>Lumen Heijdendael</dc:creator>
     <category>Nieuws / Beeld en geluid / Thuisbatterijen</category>
     <comments>https://tweakers.net/nieuws/255342/energieleveranciers-kunnen-vanaf-2027-dubbele-belasting-thuisbatterij-voorkomen.html#reacties</comments>
@@ -5024,76 +5074,6 @@
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / IT Pro / Privacy</category>
     <comments>https://tweakers.net/nieuws/254314/mensenrechtencollege-is-kritisch-nederlandse-overheid-monitort-demonstraties.html#reacties</comments>
-  </item>
-  <item>
-    <title>NYT: Chinese bedrijven krijgen ondanks verbod via omwegen toch Nvidia H200-chips</title>
-    <link>https://tweakers.net/nieuws/254312/nyt-chinese-bedrijven-krijgen-ondanks-verbod-via-omwegen-toch-nvidia-h200-chips.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254312</guid>
-    <pubDate>Mon, 09 Nov 2026 13:19:59 +0100</pubDate>
-    <description>Chinese bedrijven die op een sanctielijst staan, kunnen via een omweg toch aan H200-chips van Nvidia komen. Uit onderzoek van The New York Times blijkt dat zij bijvoorbeeld het verbod omzeilen door de AI-chips via nepbedrijven in te kopen.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Economie en maatschappij</category>
-    <comments>https://tweakers.net/nieuws/254312/nyt-chinese-bedrijven-krijgen-ondanks-verbod-via-omwegen-toch-nvidia-h200-chips.html#reacties</comments>
-  </item>
-  <item>
-    <title>DroidDeck werkt nu ook op recente Samsung- en Pixel-telefoons</title>
-    <link>https://tweakers.net/nieuws/254306/droiddeck-werkt-nu-ook-op-recente-samsung-en-pixel-telefoons.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254306</guid>
-    <pubDate>Mon, 09 Nov 2026 12:24:12 +0100</pubDate>
-    <description>DroidDeck ondersteunt nu ook Mali-, PowerVR- en Xclipse-gpu's. De ontwikkelaars hebben de ondersteuning toegevoegd in versie 0.7.0. Daardoor werkt de app ook op recente Google Pixel- en Samsung-telefoons.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254306/droiddeck-werkt-nu-ook-op-recente-samsung-en-pixel-telefoons.html#reacties</comments>
-  </item>
-  <item>
-    <title>Topgeschenken haalt websites offline vanwege 'incident' - update</title>
-    <link>https://tweakers.net/nieuws/254310/topgeschenken-haalt-websites-offline-vanwege-incident.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254310</guid>
-    <pubDate>Mon, 09 Nov 2026 11:37:10 +0100</pubDate>
-    <description>Topgeschenken, het bedrijf achter onder meer Topbloemen.nl, heeft alle websites offline gehaald na een 'cybersecurityincident'. Ook de klantenservice is onbereikbaar. Het bedrijf zegt dat het de lopende bestellingen wel kan leveren.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254310/topgeschenken-haalt-websites-offline-vanwege-incident.html#reacties</comments>
-  </item>
-  <item>
-    <title>Anthropic geeft drie miljard euro uit aan generatoren voor stroom in datacenters</title>
-    <link>https://tweakers.net/nieuws/254308/anthropic-geeft-drie-miljard-euro-uit-aan-generatoren-voor-stroom-in-datacenters.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254308</guid>
-    <pubDate>Mon, 09 Nov 2026 10:50:00 +0100</pubDate>
-    <description>Anthropic heeft dit najaar een overeenkomst gesloten om drie miljard euro te investeren in generatoren op gas voor zijn Amerikaanse AI-datacenters. AI-bedrijven laten dit doorgaans over aan leveranciers, maar Anthropic heeft dit contract zelf gesloten.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/254308/anthropic-geeft-drie-miljard-euro-uit-aan-generatoren-voor-stroom-in-datacenters.html#reacties</comments>
-  </item>
-  <item>
-    <title>Cadeaubonnendienst Bongo is slachtoffer van hack</title>
-    <link>https://tweakers.net/nieuws/254300/cadeaubonnendienst-bongo-is-slachtoffer-van-hack.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254300</guid>
-    <pubDate>Mon, 09 Nov 2026 09:54:23 +0100</pubDate>
-    <description>Cadeaubonnendienst Bongo meldt dat hij gehackt is. Het bedrijf, ook actief onder de naam Smartbox, heeft dat onder meer aan klanten laten weten. Er zouden geen gevoelige gegevens zijn buitgemaakt.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254300/cadeaubonnendienst-bongo-is-slachtoffer-van-hack.html#reacties</comments>
-  </item>
-  <item>
-    <title>Belgisch PC Helpforum blijft toch bestaan</title>
-    <link>https://tweakers.net/nieuws/254296/belgisch-pc-helpforum-blijft-toch-bestaan.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254296</guid>
-    <pubDate>Mon, 09 Nov 2026 08:01:00 +0100</pubDate>
-    <description>Het Belgische PC Helpforum blijft tóch bestaan. Het leek er een paar weken op dat de kosten te hoog waren om het forum online te houden, maar er is nu een oplossing gevonden. Daardoor kan het blijven bestaan.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/254296/belgisch-pc-helpforum-blijft-toch-bestaan.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nvidia start onderzoek ceo Jensen Huang vanwege contact met spion</title>
-    <link>https://tweakers.net/nieuws/254294/nvidia-start-onderzoek-ceo-jensen-huang-vanwege-contact-met-spion.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254294</guid>
-    <pubDate>Mon, 09 Nov 2026 07:30:44 +0100</pubDate>
-    <description>Het bestuur van Nvidia onderzoekt zijn eigen ceo Jensen Huang. Het bedrijf wil uitzoeken of Huang vertrouwelijke informatie heeft doorgespeeld aan een vermoedelijke spion. Met haar heeft hij een liefdesrelatie gehad.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254294/nvidia-start-onderzoek-ceo-jensen-huang-vanwege-contact-met-spion.html#reacties</comments>
   </item>
 </channel>
 </rss>

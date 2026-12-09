@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 09 Dec 2026 14:38:48 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 14:53:50 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -86,14 +86,14 @@
     <comments>https://tweakers.net/nieuws/255418/anthropic-blokkeert-claude-voor-onderzoek-naar-kraken-van-encryptie.html#reacties</comments>
   </item>
   <item>
-    <title>'Samsung schroeft productie A-smartphones terug door tegenvallende verkoop'</title>
-    <link>https://tweakers.net/nieuws/255416/samsung-schroeft-productie-a-smartphones-terug-door-tegenvallende-verkoop.html</link>
+    <title>'Samsung schroeft productie A-smartphones terug om tegenvallende verkoop'</title>
+    <link>https://tweakers.net/nieuws/255416/samsung-schroeft-productie-a-smartphones-terug-om-tegenvallende-verkoop.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255416</guid>
     <pubDate>Wed, 09 Dec 2026 10:15:34 +0100</pubDate>
     <description>De smartphoneafdeling van Samsung heeft de geplande productie van de Galaxy A-smartphones voor 2027 verlaagd, meldt de Zuid-Koreaanse tak van ZDNet. In oktober was het bedrijf naar verluidt van plan om volgend jaar 193 miljoen A-smartphones te verkopen. Inmiddels verwacht Samsung nog 167 miljoen A-toestellen in 2027 te leveren.</description>
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/255416/samsung-schroeft-productie-a-smartphones-terug-door-tegenvallende-verkoop.html#reacties</comments>
+    <comments>https://tweakers.net/nieuws/255416/samsung-schroeft-productie-a-smartphones-terug-om-tegenvallende-verkoop.html#reacties</comments>
   </item>
   <item>
     <title>GTA VI is via XBOX-app speelbaar op Samsung-smart-tv’s, console niet nodig</title>
@@ -5084,16 +5084,6 @@
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / IT Pro / Politiek en recht</category>
     <comments>https://tweakers.net/nieuws/254318/nederlandse-kabinet-wil-snellere-bouw-grote-accus-om-netcongestie-te-verlichten.html#reacties</comments>
-  </item>
-  <item>
-    <title>‘Marechausseemedewerker stal 6000 euro crypto met code uit politiesysteem’</title>
-    <link>https://tweakers.net/nieuws/254320/marechausseemedewerker-stal-6000-euro-crypto-met-code-uit-politiesysteem.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254320</guid>
-    <pubDate>Mon, 09 Nov 2026 15:50:36 +0100</pubDate>
-    <description>Een voormalig opsporingsambtenaar van de Koninklijke Marechaussee heeft volgens het OM ruim 6000 euro aan cryptovaluta gestolen van een Schiphol-reiziger. Dit was mogelijk doordat de herstelcode van de cryptowallet van het slachtoffer in de politiesystemen stond. Het OM eist zes maanden celstraf.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254320/marechausseemedewerker-stal-6000-euro-crypto-met-code-uit-politiesysteem.html#reacties</comments>
   </item>
 </channel>
 </rss>

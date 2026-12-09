@@ -1542,13 +1542,13 @@
  "https://tweakers.net/nieuws/254608": {
   "author": "Imre Himmelbauer",
   "category": "Nieuws / Tablets en telefoons / Mobiele besturingssystemen",
-  "comments": "https://tweakers.net/nieuws/254608/play-store-versie-van-rabobank-app-werkt-weer-op-alternatieve-android-roms.html#reacties",
-  "description": "De Play Store-versie van de Rabobank-app werkt weer op custom Android-roms, zoals GrapheneOS, /e/OS en LineageOS. Dat meldt Rabobank aan Tweakers na verschillende meldingen van lezers. De Rabobank-app werkte sinds vorig jaar niet meer door strengere Google Play Integrity-checks.",
+  "comments": "https://tweakers.net/nieuws/254608/play-store-versie-rabobank-app-is-weer-beschikbaar-op-alternatieve-android-roms.html#reacties",
+  "description": "De Play Store-versie van de Rabobank-app is weer te installeren op custom Android-roms, zoals GrapheneOS, /e/OS en LineageOS. Dat meldt Rabobank aan Tweakers na verschillende meldingen van lezers. De Play Store-versie van de Rabobank-app was sinds vorig jaar niet meer op custom roms te downloaden door strengere Google Play Integrity-checks.",
   "first": "Tue, 08 Dec 2026 16:29:50 +0000",
   "guid": "https://tweakers.net/nieuws/254608",
-  "link": "https://tweakers.net/nieuws/254608/play-store-versie-van-rabobank-app-werkt-weer-op-alternatieve-android-roms.html",
+  "link": "https://tweakers.net/nieuws/254608/play-store-versie-rabobank-app-is-weer-beschikbaar-op-alternatieve-android-roms.html",
   "pubDate": "Tue, 08 Dec 2026 17:13:00 +0100",
-  "title": "Play Store-versie van Rabobank-app werkt weer op alternatieve Android-roms"
+  "title": "Play Store-versie Rabobank-app is weer beschikbaar op alternatieve Android-roms"
  },
  "https://tweakers.net/nieuws/254610": {
   "author": "Hayte Hugo",
@@ -4970,6 +4970,17 @@
   "link": "https://tweakers.net/nieuws/255404/cadeaukaarten-van-bol-hema-en-rituals-blijven-deze-week-nog-onbruikbaar.html",
   "pubDate": "Tue, 08 Dec 2026 15:32:50 +0100",
   "title": "Cadeaukaarten van bol, HEMA en Rituals blijven deze week nog onbruikbaar"
+ },
+ "https://tweakers.net/nieuws/255406": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Computers / Software",
+  "comments": "https://tweakers.net/nieuws/255406/ai-agent-muse-van-meta-verschijnt-in-nederland-en-belgie.html#reacties",
+  "description": "De AI-agent Muse, van WhatsApp- en Instagram-eigenaar Meta, is verschenen in Nederland, België en de rest van de Europese Unie. De gratis app vraagt om toegang tot data en voert daarna met kunstmatige intelligentie taken uit.",
+  "first": "Wed, 09 Dec 2026 00:50:34 +0000",
+  "guid": "https://tweakers.net/nieuws/255406",
+  "link": "https://tweakers.net/nieuws/255406/ai-agent-muse-van-meta-verschijnt-in-nederland-en-belgie.html",
+  "pubDate": "Tue, 08 Dec 2026 20:48:00 +0100",
+  "title": "AI-agent Muse van Meta verschijnt in Nederland en België"
  },
  "https://tweakers.net/nieuws/255408": {
   "author": "Arnoud Wokke",

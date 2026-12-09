@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 09 Dec 2026 15:23:56 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 15:54:00 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Muziekvideodienst Vevo stopt begin 2027</title>
+    <link>https://tweakers.net/nieuws/255428/muziekvideodienst-vevo-stopt-begin-2027.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255428</guid>
+    <pubDate>Wed, 09 Dec 2026 16:41:00 +0100</pubDate>
+    <description>Muziekvideodienst Vevo stopt na het eerste kwartaal van 2027, zegt het bedrijf in een persbericht. Het draagt de activiteiten gefaseerd over aan Universal Music Group en Sony Music. Alle video's van artiesten blijven beschikbaar op hun officiële YouTube-kanalen.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255428/muziekvideodienst-vevo-stopt-begin-2027.html#reacties</comments>
+  </item>
   <item>
     <title>‘WhatsApp wil gebruikers chatscreenshots met AI laten opsporen en wissen’</title>
     <link>https://tweakers.net/nieuws/255426/whatsapp-wil-gebruikers-chatscreenshots-met-ai-laten-opsporen-en-wissen.html</link>
@@ -46,14 +56,14 @@
     <comments>https://tweakers.net/nieuws/255430/microsoft-dicht-1329-kwetsbaarheden-waaronder-twee-actief-misbruikte-zerodays.html#reacties</comments>
   </item>
   <item>
-    <title>Review - Fractal Define Torrent 2 - Grote fans van dikke airflow</title>
-    <link>https://tweakers.net/reviews/15726/fractal-define-torrent-2-grote-fans-van-dikke-airflow.html</link>
+    <title>Review - Fractal Design Torrent 2 - Grote fans van dikke airflow</title>
+    <link>https://tweakers.net/reviews/15726/fractal-design-torrent-2-grote-fans-van-dikke-airflow.html</link>
     <guid isPermaLink="false">https://tweakers.net/reviews/15726</guid>
     <pubDate>Wed, 09 Dec 2026 15:00:00 +0100</pubDate>
     <description>Grotere fans, meer luchtverplaatsing en betere prestaties. De nieuwe Torrent 2 levert dat allemaal en is ook nog iets stiller dan de oude versie.</description>
     <dc:creator>Willem de Moor</dc:creator>
     <category>Review / Computers / Behuizingen</category>
-    <comments>https://tweakers.net/reviews/15726/fractal-define-torrent-2-grote-fans-van-dikke-airflow.html#reacties</comments>
+    <comments>https://tweakers.net/reviews/15726/fractal-design-torrent-2-grote-fans-van-dikke-airflow.html#reacties</comments>
   </item>
   <item>
     <title>Spotify ontslaat 400 mensen en wil Nederlands kantoor sluiten</title>

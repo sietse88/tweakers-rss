@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 09 Dec 2026 14:53:50 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 15:08:53 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>‘WhatsApp wil gebruikers chatscreenshots met AI laten opsporen en wissen’</title>
+    <link>https://tweakers.net/nieuws/255426/whatsapp-wil-gebruikers-chatscreenshots-met-ai-laten-opsporen-en-wissen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255426</guid>
+    <pubDate>Wed, 09 Dec 2026 16:02:00 +0100</pubDate>
+    <description>WhatsApp zou werken aan een AI-aangedreven mogelijkheid op Android om screenshots van chatberichten te vinden en te wissen. Dit moet gebruikers helpen opslagruimte vrij te maken, meldt WABetaInfo. Het AI-model voor deze screenshotherkenning draait lokaal op Android-apparaten.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
+    <comments>https://tweakers.net/nieuws/255426/whatsapp-wil-gebruikers-chatscreenshots-met-ai-laten-opsporen-en-wissen.html#reacties</comments>
+  </item>
   <item>
     <title>Achtergrond - De tijd begint te dringen: vijf vragen over de invloed van de Match Act op ASML</title>
     <link>https://tweakers.net/reviews/15728/de-tijd-begint-te-dringen-vijf-vragen-over-de-invloed-van-de-match-act-op-asml.html</link>

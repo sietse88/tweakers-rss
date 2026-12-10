@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 10 Dec 2026 19:58:57 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 20:29:01 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Klassieke tv-serie Twin Peaks krijgt isometrische adventuregame met PSX-graphics</title>
+    <link>https://tweakers.net/nieuws/255494/klassieke-tv-serie-twin-peaks-krijgt-isometrische-adventuregame-met-psx-graphics.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255494</guid>
+    <pubDate>Thu, 10 Dec 2026 21:24:00 +0100</pubDate>
+    <description>Twin Peaks, de populaire tv-serie uit de jaren 90, krijgt een volwaardige videogame. De game brengt niet alleen een ode aan de serie, maar ook aan het tijdperk waarin deze is uitgebracht. Het spel is gebaseerd op de adventuregames uit de jaren 90, met graphics die aan de eerste PlayStation doen denken.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255494/klassieke-tv-serie-twin-peaks-krijgt-isometrische-adventuregame-met-psx-graphics.html#reacties</comments>
+  </item>
   <item>
     <title>Phanteks propt 10"-scherm en 1200W-psu in opvallende behuizing van 750 euro</title>
     <link>https://tweakers.net/nieuws/255492/phanteks-propt-10-inch-scherm-en-1200w-psu-in-opvallende-behuizing-van-750-euro.html</link>
@@ -5114,16 +5124,6 @@
     <dc:creator>Dennis de Vries</dc:creator>
     <category>Review / Tablets en telefoons / Tablets</category>
     <comments>https://tweakers.net/reviews/15416/samsung-galaxy-tab-s12+-en-s12-ultra-geweldige-tablets-met-een-flinke-smet.html#reacties</comments>
-  </item>
-  <item>
-    <title>Sony stopt met PlayStation Plus-app voor pc, geen streaming meer op pc</title>
-    <link>https://tweakers.net/nieuws/254376/sony-stopt-met-playstation-plus-app-voor-pc-geen-streaming-meer-op-pc.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254376</guid>
-    <pubDate>Tue, 10 Nov 2026 21:24:41 +0100</pubDate>
-    <description>Sony stopt met het aanbieden van de PlayStation Plus-app voor de pc. Hierdoor is het vanaf 10 december niet meer mogelijk om PlayStation-games op de pc te spelen via de streamingdienst. Sony kadert zijn console-ecosysteem de laatste tijd steeds verder af.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Gaming / Consoles</category>
-    <comments>https://tweakers.net/nieuws/254376/sony-stopt-met-playstation-plus-app-voor-pc-geen-streaming-meer-op-pc.html#reacties</comments>
   </item>
 </channel>
 </rss>

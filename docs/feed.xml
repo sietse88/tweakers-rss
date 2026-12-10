@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 10 Dec 2026 05:15:47 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 07:00:55 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Anthropic-ceo gaf zelf toestemming voor downloaden LibGen-torrents voor Claude</title>
+    <link>https://tweakers.net/nieuws/255454/anthropic-ceo-gaf-zelf-toestemming-voor-downloaden-libgen-torrents-voor-claude.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255454</guid>
+    <pubDate>Thu, 10 Dec 2026 07:46:58 +0100</pubDate>
+    <description>De ceo van Anthropic, Dario Amodei, heeft in een rechtszaak toegegeven dat hij vooraf toestemming heeft gegeven om via LibGen-torrents materiaal te downloaden voor de training van AI-dienst Claude.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Beeld en geluid / Audio</category>
+    <comments>https://tweakers.net/nieuws/255454/anthropic-ceo-gaf-zelf-toestemming-voor-downloaden-libgen-torrents-voor-claude.html#reacties</comments>
+  </item>
   <item>
     <title>Review - ASUS ROG Strix XG27UCMG - Eerste triplemodemonitor valt tegen</title>
     <link>https://tweakers.net/reviews/15700/asus-rog-strix-xg27ucmg-eerste-triplemodemonitor-valt-tegen.html</link>

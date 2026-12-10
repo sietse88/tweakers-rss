@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 09 Dec 2026 17:54:20 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 03:45:37 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,36 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Hackers stelen patiëntengegevens van epilepsie- en slaapcentrum SEIN</title>
+    <link>https://tweakers.net/nieuws/255444/hackers-stelen-patientengegevens-van-epilepsie-en-slaapcentrum-sein.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255444</guid>
+    <pubDate>Wed, 09 Dec 2026 21:04:00 +0100</pubDate>
+    <description>Expertisecentrum voor epilepsie en slaapgeneeskunde SEIN meldt een datalek bij een leverancier. Hierbij zijn persoonsgegevens van patiënten en bewoners gekopieerd. Het gaat onder meer om namen, adressen en burgerservicenummers. Voor zover bekend hebben de hackers geen medische gegevens buitgemaakt.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255444/hackers-stelen-patientengegevens-van-epilepsie-en-slaapcentrum-sein.html#reacties</comments>
+  </item>
+  <item>
+    <title>Meta vangt bot bij rechter over 390 miljoen euro boete om gepersonaliseerde ads</title>
+    <link>https://tweakers.net/nieuws/255434/meta-vangt-bot-bij-rechter-over-390-miljoen-euro-boete-om-gepersonaliseerde-ads.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255434</guid>
+    <pubDate>Wed, 09 Dec 2026 20:05:00 +0100</pubDate>
+    <description>De AVG-boete van 390 miljoen euro die Meta in 2023 kreeg vanwege gepersonaliseerde advertenties was terecht. Dat zegt het Gerecht van het Hof van Justitie van de Europese Unie. Facebook en Instagram dwongen gebruikers om akkoord te gaan met verwerking van gebruikersdata om gepersonaliseerde advertenties te tonen, maar dit mocht dus niet.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255434/meta-vangt-bot-bij-rechter-over-390-miljoen-euro-boete-om-gepersonaliseerde-ads.html#reacties</comments>
+  </item>
+  <item>
+    <title>NCSC: update .NET Framework en HTTP.sys snel, aanvalspogingen al waargenomen</title>
+    <link>https://tweakers.net/nieuws/255436/ncsc-update-net-framework-en-http-punt-sys-snel-aanvalspogingen-al-waargenomen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255436</guid>
+    <pubDate>Wed, 09 Dec 2026 19:30:00 +0100</pubDate>
+    <description>Het Nederlandse Nationaal Cyber Security Centrum (NCSC) waarschuwt voor twee ernstige kwetsbaarheden in Microsofts .NET Framework en Windows HTTP.sys. Het NCSC heeft al gezien dat hackers een van de kwetsbaarheden proberen te misbruiken. Microsoft heeft inmiddels patches voor de kwetsbaarheden uitgebracht.</description>
+    <dc:creator>Lumen Heijdendael</dc:creator>
+    <category>Nieuws / Computers / Networking en security</category>
+    <comments>https://tweakers.net/nieuws/255436/ncsc-update-net-framework-en-http-punt-sys-snel-aanvalspogingen-al-waargenomen.html#reacties</comments>
+  </item>
   <item>
     <title>Nieuwe PlayStation-games kunnen in 2028 fysiek verschijnen, mits op tijd besteld</title>
     <link>https://tweakers.net/nieuws/255440/nieuwe-playstation-games-kunnen-in-2028-fysiek-verschijnen-mits-op-tijd-besteld.html</link>
@@ -5084,36 +5114,6 @@
     <dc:creator>Daan van Monsjou</dc:creator>
     <category>Review / Computers / Besturingssystemen</category>
     <comments>https://tweakers.net/reviews/15494/ubuntu-2610-stonking-stingray-myna-dicteert-ubuntus-nieuwe-koers.html#reacties</comments>
-  </item>
-  <item>
-    <title>EU klaagt IBM, Atos en Leonardo aan om vertraagd grenssysteem</title>
-    <link>https://tweakers.net/nieuws/254336/eu-klaagt-ibm-atos-en-leonardo-aan-om-vertraagd-grenssysteem.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254336</guid>
-    <pubDate>Mon, 09 Nov 2026 21:21:16 +0100</pubDate>
-    <description>De Europese Unie heeft IBM en de twee Europese bedrijven Atos en Leonardo aangeklaagd. De drie bedrijven moesten in 2022 een nieuw grenssysteem invoeren om de vingerafdrukken en gezichtsscans van reizigers van buiten het Schengengebied te kunnen bewaren. Uiteindelijk werd het systeem pas dit jaar ingevoerd.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/254336/eu-klaagt-ibm-atos-en-leonardo-aan-om-vertraagd-grenssysteem.html#reacties</comments>
-  </item>
-  <item>
-    <title>Enexis stuurt door storing geen meterstanden naar energieleveranciers</title>
-    <link>https://tweakers.net/nieuws/254328/enexis-stuurt-door-storing-geen-meterstanden-naar-energieleveranciers.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254328</guid>
-    <pubDate>Mon, 09 Nov 2026 20:14:37 +0100</pubDate>
-    <description>Energieleveranciers in Noord-Brabant, Limburg, Overijssel, Drenthe en Groningen krijgen geen meterstanden meer van Enexis door een storing bij de netbeheerder. Dat meldt NU.nl. Daardoor kloppen de meterstanden in apps niet en kunnen de tarieven voor klanten met een dynamisch energiecontract tijdelijk afwijken.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / IT Pro / Economie en maatschappij</category>
-    <comments>https://tweakers.net/nieuws/254328/enexis-stuurt-door-storing-geen-meterstanden-naar-energieleveranciers.html#reacties</comments>
-  </item>
-  <item>
-    <title>Japanse PlayStation Portal krijgt meer opslag 'voor nieuwe functies'</title>
-    <link>https://tweakers.net/nieuws/254334/japanse-playstation-portal-krijgt-meer-opslag-voor-nieuwe-functies.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254334</guid>
-    <pubDate>Mon, 09 Nov 2026 19:12:17 +0100</pubDate>
-    <description>Sony brengt op 10 december een nieuwe versie van de PlayStation Portal uit. Deze krijgt 'met het oog op toekomstige functies' meer opslag. Sony geeft hier geen details over en zegt ook niet of deze functies straks naar Europa komen. Het bedrijf benadrukt wel dat de handheld alleen in Japan werkt.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Gaming / Gamecontrollers</category>
-    <comments>https://tweakers.net/nieuws/254334/japanse-playstation-portal-krijgt-meer-opslag-voor-nieuwe-functies.html#reacties</comments>
   </item>
 </channel>
 </rss>

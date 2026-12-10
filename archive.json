@@ -131,39 +131,6 @@
   "pubDate": "Tue, 10 Nov 2026 11:41:39 +0100",
   "title": "Growatt: gebruik AURA 5000-thuisbatterij niet omdat aansluitingen kunnen smelten"
  },
- "https://tweakers.net/nieuws/254328": {
-  "author": "Hayte Hugo",
-  "category": "Nieuws / IT Pro / Economie en maatschappij",
-  "comments": "https://tweakers.net/nieuws/254328/enexis-stuurt-door-storing-geen-meterstanden-naar-energieleveranciers.html#reacties",
-  "description": "Energieleveranciers in Noord-Brabant, Limburg, Overijssel, Drenthe en Groningen krijgen geen meterstanden meer van Enexis door een storing bij de netbeheerder. Dat meldt NU.nl. Daardoor kloppen de meterstanden in apps niet en kunnen de tarieven voor klanten met een dynamisch energiecontract tijdelijk afwijken.",
-  "first": "Mon, 09 Nov 2026 19:24:16 +0000",
-  "guid": "https://tweakers.net/nieuws/254328",
-  "link": "https://tweakers.net/nieuws/254328/enexis-stuurt-door-storing-geen-meterstanden-naar-energieleveranciers.html",
-  "pubDate": "Mon, 09 Nov 2026 20:14:37 +0100",
-  "title": "Enexis stuurt door storing geen meterstanden naar energieleveranciers"
- },
- "https://tweakers.net/nieuws/254334": {
-  "author": "Hayte Hugo",
-  "category": "Nieuws / Gaming / Gamecontrollers",
-  "comments": "https://tweakers.net/nieuws/254334/japanse-playstation-portal-krijgt-meer-opslag-voor-nieuwe-functies.html#reacties",
-  "description": "Sony brengt op 10 december een nieuwe versie van de PlayStation Portal uit. Deze krijgt 'met het oog op toekomstige functies' meer opslag. Sony geeft hier geen details over en zegt ook niet of deze functies straks naar Europa komen. Het bedrijf benadrukt wel dat de handheld alleen in Japan werkt.",
-  "first": "Mon, 09 Nov 2026 18:24:09 +0000",
-  "guid": "https://tweakers.net/nieuws/254334",
-  "link": "https://tweakers.net/nieuws/254334/japanse-playstation-portal-krijgt-meer-opslag-voor-nieuwe-functies.html",
-  "pubDate": "Mon, 09 Nov 2026 19:12:17 +0100",
-  "title": "Japanse PlayStation Portal krijgt meer opslag 'voor nieuwe functies'"
- },
- "https://tweakers.net/nieuws/254336": {
-  "author": "Hayte Hugo",
-  "category": "Nieuws / IT Pro / Politiek en recht",
-  "comments": "https://tweakers.net/nieuws/254336/eu-klaagt-ibm-atos-en-leonardo-aan-om-vertraagd-grenssysteem.html#reacties",
-  "description": "De Europese Unie heeft IBM en de twee Europese bedrijven Atos en Leonardo aangeklaagd. De drie bedrijven moesten in 2022 een nieuw grenssysteem invoeren om de vingerafdrukken en gezichtsscans van reizigers van buiten het Schengengebied te kunnen bewaren. Uiteindelijk werd het systeem pas dit jaar ingevoerd.",
-  "first": "Mon, 09 Nov 2026 20:39:23 +0000",
-  "guid": "https://tweakers.net/nieuws/254336",
-  "link": "https://tweakers.net/nieuws/254336/eu-klaagt-ibm-atos-en-leonardo-aan-om-vertraagd-grenssysteem.html",
-  "pubDate": "Mon, 09 Nov 2026 21:21:16 +0100",
-  "title": "EU klaagt IBM, Atos en Leonardo aan om vertraagd grenssysteem"
- },
  "https://tweakers.net/nieuws/254338": {
   "author": "Jasper Bakker",
   "category": "Nieuws / IT Pro / Bedrijfsnieuws",
@@ -4971,6 +4938,28 @@
   "pubDate": "Wed, 09 Dec 2026 15:24:00 +0100",
   "title": "Microsoft dicht 1329 kwetsbaarheden, waaronder twee actief misbruikte zerodays"
  },
+ "https://tweakers.net/nieuws/255434": {
+  "author": "Hayte Hugo",
+  "category": "Nieuws / IT Pro / Politiek en recht",
+  "comments": "https://tweakers.net/nieuws/255434/meta-vangt-bot-bij-rechter-over-390-miljoen-euro-boete-om-gepersonaliseerde-ads.html#reacties",
+  "description": "De AVG-boete van 390 miljoen euro die Meta in 2023 kreeg vanwege gepersonaliseerde advertenties was terecht. Dat zegt het Gerecht van het Hof van Justitie van de Europese Unie. Facebook en Instagram dwongen gebruikers om akkoord te gaan met verwerking van gebruikersdata om gepersonaliseerde advertenties te tonen, maar dit mocht dus niet.",
+  "first": "Thu, 10 Dec 2026 03:45:37 +0000",
+  "guid": "https://tweakers.net/nieuws/255434",
+  "link": "https://tweakers.net/nieuws/255434/meta-vangt-bot-bij-rechter-over-390-miljoen-euro-boete-om-gepersonaliseerde-ads.html",
+  "pubDate": "Wed, 09 Dec 2026 20:05:00 +0100",
+  "title": "Meta vangt bot bij rechter over 390 miljoen euro boete om gepersonaliseerde ads"
+ },
+ "https://tweakers.net/nieuws/255436": {
+  "author": "Lumen Heijdendael",
+  "category": "Nieuws / Computers / Networking en security",
+  "comments": "https://tweakers.net/nieuws/255436/ncsc-update-net-framework-en-http-punt-sys-snel-aanvalspogingen-al-waargenomen.html#reacties",
+  "description": "Het Nederlandse Nationaal Cyber Security Centrum (NCSC) waarschuwt voor twee ernstige kwetsbaarheden in Microsofts .NET Framework en Windows HTTP.sys. Het NCSC heeft al gezien dat hackers een van de kwetsbaarheden proberen te misbruiken. Microsoft heeft inmiddels patches voor de kwetsbaarheden uitgebracht.",
+  "first": "Thu, 10 Dec 2026 03:45:37 +0000",
+  "guid": "https://tweakers.net/nieuws/255436",
+  "link": "https://tweakers.net/nieuws/255436/ncsc-update-net-framework-en-http-punt-sys-snel-aanvalspogingen-al-waargenomen.html",
+  "pubDate": "Wed, 09 Dec 2026 19:30:00 +0100",
+  "title": "NCSC: update .NET Framework en HTTP.sys snel, aanvalspogingen al waargenomen"
+ },
  "https://tweakers.net/nieuws/255440": {
   "author": "Daan van Monsjou",
   "category": "Nieuws / Gaming / Consoles",
@@ -4992,6 +4981,17 @@
   "link": "https://tweakers.net/nieuws/255442/telenet-stopt-met-communityforum-netweters-door-afnemende-activiteit.html",
   "pubDate": "Wed, 09 Dec 2026 17:58:00 +0100",
   "title": "Telenet stopt met communityforum Netweters door afnemende activiteit"
+ },
+ "https://tweakers.net/nieuws/255444": {
+  "author": "Hayte Hugo",
+  "category": "Nieuws / Computers / Beveiliging en antivirus",
+  "comments": "https://tweakers.net/nieuws/255444/hackers-stelen-patientengegevens-van-epilepsie-en-slaapcentrum-sein.html#reacties",
+  "description": "Expertisecentrum voor epilepsie en slaapgeneeskunde SEIN meldt een datalek bij een leverancier. Hierbij zijn persoonsgegevens van patiënten en bewoners gekopieerd. Het gaat onder meer om namen, adressen en burgerservicenummers. Voor zover bekend hebben de hackers geen medische gegevens buitgemaakt.",
+  "first": "Thu, 10 Dec 2026 03:45:37 +0000",
+  "guid": "https://tweakers.net/nieuws/255444",
+  "link": "https://tweakers.net/nieuws/255444/hackers-stelen-patientengegevens-van-epilepsie-en-slaapcentrum-sein.html",
+  "pubDate": "Wed, 09 Dec 2026 21:04:00 +0100",
+  "title": "Hackers stelen patiëntengegevens van epilepsie- en slaapcentrum SEIN"
  },
  "https://tweakers.net/nieuws/255446": {
   "author": "Imre Himmelbauer",

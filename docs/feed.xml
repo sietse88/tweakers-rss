@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 10 Dec 2026 05:00:44 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 05:15:47 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Review - ASUS ROG Strix XG27UCMG - Eerste triplemodemonitor valt tegen</title>
+    <link>https://tweakers.net/reviews/15700/asus-rog-strix-xg27ucmg-eerste-triplemodemonitor-valt-tegen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15700</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
+    <description>Dualmodemonitoren, waarbij je kunt wisselen tussen een hogere resolutie en een hogere refreshrate, zijn er al een tijdje. ASUS heeft nu de eerste monitor met drie standen.</description>
+    <dc:creator>Friso Weijers</dc:creator>
+    <category>Review / Computers / Monitors</category>
+    <comments>https://tweakers.net/reviews/15700/asus-rog-strix-xg27ucmg-eerste-triplemodemonitor-valt-tegen.html#reacties</comments>
+  </item>
   <item>
     <title>Hackers stelen patiëntengegevens van epilepsie- en slaapcentrum SEIN</title>
     <link>https://tweakers.net/nieuws/255444/hackers-stelen-patientengegevens-van-epilepsie-en-slaapcentrum-sein.html</link>

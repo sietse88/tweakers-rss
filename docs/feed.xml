@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 10 Dec 2026 08:01:05 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 09:01:08 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Motorola verhoogt prijs van Signature 27 van 1399 euro naar 1899 euro</title>
+    <link>https://tweakers.net/nieuws/255464/motorola-verhoogt-prijs-van-signature-27-van-1399-euro-naar-1899-euro.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255464</guid>
+    <pubDate>Thu, 10 Dec 2026 09:46:45 +0100</pubDate>
+    <description>Motorola heeft de adviesprijs van zijn Signature 27 in Nederland en België verhoogd van 1399 naar 1899 euro. In Duitsland kostte de telefoon sinds de release vorige maand al 1899 euro. In de Pricewatch is de prijs ook hoger dan een paar weken geleden.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255464/motorola-verhoogt-prijs-van-signature-27-van-1399-euro-naar-1899-euro.html#reacties</comments>
+  </item>
   <item>
     <title>EU wil 'alleen pinnen' verbieden en sluit akkoord over digitale euro</title>
     <link>https://tweakers.net/nieuws/255458/eu-wil-alleen-pinnen-verbieden-en-sluit-akkoord-over-digitale-euro.html</link>
@@ -5114,16 +5124,6 @@
     <dc:creator>Hayte Hugo</dc:creator>
     <category>Nieuws / Beeld en geluid / Thuisbatterijen</category>
     <comments>https://tweakers.net/nieuws/254322/growatt-gebruik-aura-5000-thuisbatterij-niet-omdat-aansluitingen-kunnen-smelten.html#reacties</comments>
-  </item>
-  <item>
-    <title>Apple rekent 50 dollar voor extra AI-gebruik in Logic Pro, meer apps volgen</title>
-    <link>https://tweakers.net/nieuws/254346/apple-rekent-50-dollar-voor-extra-ai-gebruik-in-logic-pro-meer-apps-volgen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254346</guid>
-    <pubDate>Tue, 10 Nov 2026 10:00:43 +0100</pubDate>
-    <description>Apple introduceert de optie om te betalen voor extra gebruik van de AI-mogelijkheden in zijn software. Het eerste zogeheten Intelligence Usage Pack is voor muziekproductieapp Logic Pro en kost 50 dollar. Dit aanbod geldt nog niet in Nederland en België. Tot op heden waren AI-functies van Apple gratis beschikbaar voor gebruikers van zijn software en hardware.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / E-commerce</category>
-    <comments>https://tweakers.net/nieuws/254346/apple-rekent-50-dollar-voor-extra-ai-gebruik-in-logic-pro-meer-apps-volgen.html#reacties</comments>
   </item>
 </channel>
 </rss>

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 10 Dec 2026 19:28:53 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 19:58:57 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Phanteks propt 10"-scherm en 1200W-psu in opvallende behuizing van 750 euro</title>
+    <link>https://tweakers.net/nieuws/255492/phanteks-propt-10-inch-scherm-en-1200w-psu-in-opvallende-behuizing-van-750-euro.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255492</guid>
+    <pubDate>Thu, 10 Dec 2026 20:50:44 +0100</pubDate>
+    <description>Phanteks heeft drie behuizingen in zijn EX6-serie uitgebracht. Ze hebben een opvallend ontwerp, met losse compartimenten voor het moederbord, de videokaart en de voeding. De duurste variant heeft een ingebouwd scherm en een 1200W-psu.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Computers / Behuizingen</category>
+    <comments>https://tweakers.net/nieuws/255492/phanteks-propt-10-inch-scherm-en-1200w-psu-in-opvallende-behuizing-van-750-euro.html#reacties</comments>
+  </item>
   <item>
     <title>Bedrijven kunnen ook buiten gebieden met vol stroomnet dalurencontract krijgen</title>
     <link>https://tweakers.net/nieuws/255490/bedrijven-kunnen-ook-buiten-gebieden-met-vol-stroomnet-dalurencontract-krijgen.html</link>

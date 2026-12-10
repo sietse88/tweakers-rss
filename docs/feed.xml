@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 10 Dec 2026 09:01:08 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 18:58:50 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -16,14 +16,174 @@
     <height>192</height>
   </image>
   <item>
-    <title>Motorola verhoogt prijs van Signature 27 van 1399 euro naar 1899 euro</title>
-    <link>https://tweakers.net/nieuws/255464/motorola-verhoogt-prijs-van-signature-27-van-1399-euro-naar-1899-euro.html</link>
+    <title>Bedrijven kunnen ook buiten gebieden met vol stroomnet dalurencontract krijgen</title>
+    <link>https://tweakers.net/nieuws/255490/bedrijven-kunnen-ook-buiten-gebieden-met-vol-stroomnet-dalurencontract-krijgen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255490</guid>
+    <pubDate>Thu, 10 Dec 2026 19:54:12 +0100</pubDate>
+    <description>Netbeheerder TenneT mag van de ACM nu ook contracten zonder vaste transportcapaciteit aanbieden aan grote bedrijven in gebieden waar het stroomnet nog niet vol is. Voorheen mocht dit alleen in congestiegebieden. Dergelijke bedrijven kunnen korting krijgen als ze hun netaansluiting buiten piekuren gebruiken.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/255490/bedrijven-kunnen-ook-buiten-gebieden-met-vol-stroomnet-dalurencontract-krijgen.html#reacties</comments>
+  </item>
+  <item>
+    <title>AP wil scherper toezicht houden op AVG-inzage, maar dreigt niet met meer boetes</title>
+    <link>https://tweakers.net/nieuws/255488/ap-wil-scherper-toezicht-houden-op-avg-inzage-maar-dreigt-niet-met-meer-boetes.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255488</guid>
+    <pubDate>Thu, 10 Dec 2026 19:11:15 +0100</pubDate>
+    <description>De Autoriteit Persoonsgegevens wil naar eigen zeggen scherper toezicht houden op de naleving van het inzagerecht. Volgens de AP reageren veel organisaties niet of te laat op verzoeken van gebruikers om hun persoonsgegevens in te zien. Toch lijkt de toezichthouder niet van plan om sneller boetes uit te delen.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255488/ap-wil-scherper-toezicht-houden-op-avg-inzage-maar-dreigt-niet-met-meer-boetes.html#reacties</comments>
+  </item>
+  <item>
+    <title>Nederlandse gamelegende Arjan Brussee toont eerste beelden van eigen game-engine</title>
+    <link>https://tweakers.net/nieuws/255486/nederlandse-gamelegende-arjan-brussee-toont-eerste-beelden-van-eigen-game-engine.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255486</guid>
+    <pubDate>Thu, 10 Dec 2026 18:00:41 +0100</pubDate>
+    <description>De Nederlander Arjan Brussee, onder meer medeoprichter van Guerrilla Games en ontwikkelaar van Jazz Jackrabbit, heeft de eerste beelden van zijn game-engine Immens getoond. De Europese engine moet volgend jaar voor de eerste ontwikkelaars beschikbaar komen.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Gaming / Gameontwikkeling</category>
+    <comments>https://tweakers.net/nieuws/255486/nederlandse-gamelegende-arjan-brussee-toont-eerste-beelden-van-eigen-game-engine.html#reacties</comments>
+  </item>
+  <item>
+    <title>Nvidia rolt Reflex 2 uit op alle RTX-gpu's, tot 74 procent minder latency</title>
+    <link>https://tweakers.net/nieuws/255476/nvidia-rolt-reflex-2-uit-op-alle-rtx-gpus-tot-74-procent-minder-latency.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255476</guid>
+    <pubDate>Thu, 10 Dec 2026 17:06:24 +0100</pubDate>
+    <description>Nvidia heeft Reflex 2 met Frame Warp-technologie uitgebracht voor alle GeForce RTX-gpu's. De functie is voorlopig alleen beschikbaar in multiplayershooter The Finals. Volgens Nvidia zorgt de nieuwe technologie voor een lagere latency.</description>
+    <dc:creator>Lumen Heijdendael</dc:creator>
+    <category>Nieuws / Gaming / Game-accessoires</category>
+    <comments>https://tweakers.net/nieuws/255476/nvidia-rolt-reflex-2-uit-op-alle-rtx-gpus-tot-74-procent-minder-latency.html#reacties</comments>
+  </item>
+  <item>
+    <title>EU-wetsvoorstel verplicht registratie voor producten die online verkocht worden</title>
+    <link>https://tweakers.net/nieuws/255484/eu-wetsvoorstel-verplicht-registratie-voor-producten-die-online-verkocht-worden.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255484</guid>
+    <pubDate>Thu, 10 Dec 2026 17:01:19 +0100</pubDate>
+    <description>De Europese Commissie heeft de European Product Act voorgesteld. Dit wetsvoorstel moet de verkoop van schadelijke producten online tegengaan. Voordat een product in de EU online verkocht mag worden, moet het een registratienummer krijgen.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255484/eu-wetsvoorstel-verplicht-registratie-voor-producten-die-online-verkocht-worden.html#reacties</comments>
+  </item>
+  <item>
+    <title>Achtergrond - Digitaal betalen zonder internet: de digitale euro komt eraan</title>
+    <link>https://tweakers.net/reviews/15736/digitaal-betalen-zonder-internet-de-digitale-euro-komt-eraan.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15736</guid>
+    <pubDate>Thu, 10 Dec 2026 16:45:00 +0100</pubDate>
+    <description>De digitale euro komt eraan. Wat hebben we daaraan?</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Achtergrond / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/reviews/15736/digitaal-betalen-zonder-internet-de-digitale-euro-komt-eraan.html#reacties</comments>
+  </item>
+  <item>
+    <title>'GTA VI Online verschijnt op zijn vroegst in zomer van 2027'</title>
+    <link>https://tweakers.net/nieuws/255478/gta-vi-online-verschijnt-op-zijn-vroegst-in-zomer-van-2027.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255478</guid>
+    <pubDate>Thu, 10 Dec 2026 16:03:41 +0100</pubDate>
+    <description>De onlinecomponent van Grand Theft Auto VI zou op zijn vroegst pas in de zomer van 2027 verschijnen, melden verschillende bronnen aan Kotaku. Mogelijk maakt Rockstar Games de onlinemodus eerst beschikbaar als bèta, zoals de ontwikkelaar ook deed met Red Dead Online.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255478/gta-vi-online-verschijnt-op-zijn-vroegst-in-zomer-van-2027.html#reacties</comments>
+  </item>
+  <item>
+    <title>Hey telecom meldt diefstal rekening-, rijksregister- en ID-nummers van klanten</title>
+    <link>https://tweakers.net/nieuws/255482/hey-telecom-meldt-diefstal-rekening-rijksregister-en-id-nummers-van-klanten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255482</guid>
+    <pubDate>Thu, 10 Dec 2026 14:59:34 +0100</pubDate>
+    <description>De Belgische virtuele provider hey telecom, een dochtermerk van Orange, waarschuwt klanten voor een datalek. Daarbij zijn onder meer bankrekeningnummers, ID-nummers en rijksregisternummers gestolen.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255482/hey-telecom-meldt-diefstal-rekening-rijksregister-en-id-nummers-van-klanten.html#reacties</comments>
+  </item>
+  <item>
+    <title>Cloudflare stopt op 2 januari met DNS-resolver 1.1.1.1 in België door rechtszaak</title>
+    <link>https://tweakers.net/nieuws/255474/cloudflare-stopt-op-2-januari-met-dns-resolver-1111-in-belgie-door-rechtszaak.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255474</guid>
+    <pubDate>Thu, 10 Dec 2026 14:59:18 +0100</pubDate>
+    <description>Cloudflare biedt vanaf 2 januari zijn DNS-resolver 1.1.1.1 niet meer aan in België. Het bedrijf moet van de rechter bepaalde piraterijwebsites op DNS-niveau blokkeren, maar weigert dat. Cloudflare claimt dat de stopzetting van de dienst tot 'significante verstoringen' leidt.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Internettoegang</category>
+    <comments>https://tweakers.net/nieuws/255474/cloudflare-stopt-op-2-januari-met-dns-resolver-1111-in-belgie-door-rechtszaak.html#reacties</comments>
+  </item>
+  <item>
+    <title>Nvidia verlaagt salaris van Jensen Huang naar 1 dollar per jaar</title>
+    <link>https://tweakers.net/nieuws/255480/nvidia-verlaagt-salaris-van-jensen-huang-naar-1-dollar-per-jaar.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255480</guid>
+    <pubDate>Thu, 10 Dec 2026 14:26:25 +0100</pubDate>
+    <description>Nvidia verlaagt het salaris van ceo Jensen Huang naar 1 dollar per jaar. Dat schrijft het bedrijf in een 8-K-formulier. Huang trad op 12 november af door affaires met een vermeende Chinese spion en twee medewerkers. Op 23 november keerde hij terug als ceo van Nvidia.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255480/nvidia-verlaagt-salaris-van-jensen-huang-naar-1-dollar-per-jaar.html#reacties</comments>
+  </item>
+  <item>
+    <title>Nestlé bevestigt dat hackers data van klanten en werknemers hebben gestolen</title>
+    <link>https://tweakers.net/nieuws/255472/nestle-bevestigt-dat-hackers-data-van-klanten-en-werknemers-hebben-gestolen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255472</guid>
+    <pubDate>Thu, 10 Dec 2026 13:28:42 +0100</pubDate>
+    <description>Nestlé bevestigt dat hackers gegevens van klanten, partners en werknemers hebben gestolen. Om welke gegevens het precies gaat, is niet bekend. Het bedrijf heeft maatregelen genomen om het incident in te dammen en onderzoekt de hack. De bedrijfsactiviteiten gaan gewoon door.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Internet</category>
+    <comments>https://tweakers.net/nieuws/255472/nestle-bevestigt-dat-hackers-data-van-klanten-en-werknemers-hebben-gestolen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Essent, Vattenfall en Eneco willen dubbele belasting bij thuisbatterij voorkomen</title>
+    <link>https://tweakers.net/nieuws/255460/essent-vattenfall-en-eneco-willen-dubbele-belasting-bij-thuisbatterij-voorkomen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255460</guid>
+    <pubDate>Thu, 10 Dec 2026 12:17:01 +0100</pubDate>
+    <description>Energieleveranciers Essent, Vattenfall en Eneco willen dubbele belasting bij huishoudens met een thuisbatterij gaan voorkomen. De Nederlandse overheid biedt hun die mogelijkheid vanaf 1 januari 2027. De bedrijven weten nog niet wanneer zij die mogelijkheid kunnen bieden.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Marktontwikkelingen</category>
+    <comments>https://tweakers.net/nieuws/255460/essent-vattenfall-en-eneco-willen-dubbele-belasting-bij-thuisbatterij-voorkomen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Makers Untitled Goose Game halen spel uit XBOX Store vanwege boycot rond Israël</title>
+    <link>https://tweakers.net/nieuws/255470/makers-untitled-goose-game-halen-spel-uit-xbox-store-vanwege-boycot-rond-israel.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255470</guid>
+    <pubDate>Thu, 10 Dec 2026 11:43:52 +0100</pubDate>
+    <description>Ontwikkelaar House House heeft Untitled Goose Game uit de XBOX Store gehaald. Dat doet het bedrijf ter ondersteuning van de door Palestijnse organisaties gestarte BDS-boycot. Microsoft werd in april 2025 een prioriteitsdoelwit van die campagne vanwege zijn banden met Israël en het Israëlische leger.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255470/makers-untitled-goose-game-halen-spel-uit-xbox-store-vanwege-boycot-rond-israel.html#reacties</comments>
+  </item>
+  <item>
+    <title>Nederlanders zien in WhatsApp niet-verwijderbare knop voor AI-agent Muse</title>
+    <link>https://tweakers.net/nieuws/255468/nederlanders-zien-in-whatsapp-niet-verwijderbare-knop-voor-ai-agent-muse.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255468</guid>
+    <pubDate>Thu, 10 Dec 2026 10:57:38 +0100</pubDate>
+    <description>Meta heeft in Nederland een knop voor AI-agent Muse in WhatsApp gezet. De niet-verwijderbare knop staat boven de al langer bestaande Meta AI-knop in het overzicht van chats. Meta's AI-agent kwam deze week uit in Nederland en België.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255468/nederlanders-zien-in-whatsapp-niet-verwijderbare-knop-voor-ai-agent-muse.html#reacties</comments>
+  </item>
+  <item>
+    <title>Nederlands kabinet wil vanaf 2029 minder afhankelijk worden van big tech</title>
+    <link>https://tweakers.net/nieuws/255462/nederlands-kabinet-wil-vanaf-2029-minder-afhankelijk-worden-van-big-tech.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255462</guid>
+    <pubDate>Thu, 10 Dec 2026 10:42:16 +0100</pubDate>
+    <description>Het Nederlandse kabinet wil vanaf 2029 digitale autonomie meewegen bij beslissingen over IT. Vanaf dan moeten Nederlandse overheden minder afhankelijk worden van grote buitenlandse techbedrijven.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255462/nederlands-kabinet-wil-vanaf-2029-minder-afhankelijk-worden-van-big-tech.html#reacties</comments>
+  </item>
+  <item>
+    <title>Datalek bij Belgische verzekeraar raakt ook rekening- en rijksregisternummers</title>
+    <link>https://tweakers.net/nieuws/255466/datalek-bij-belgische-verzekeraar-raakt-ook-rekening-en-rijksregisternummers.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255466</guid>
+    <pubDate>Thu, 10 Dec 2026 10:00:34 +0100</pubDate>
+    <description>Bij een klein aantal klanten van de Belgische verzekeraar AG Insurance zijn ook bankrekeningnummers en rijksregisternummers uitgelekt. Dat gebeurt niet vaak bij datalekken. Bij veel meer mensen gaat het om minder gevoelige gegevens.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255466/datalek-bij-belgische-verzekeraar-raakt-ook-rekening-en-rijksregisternummers.html#reacties</comments>
+  </item>
+  <item>
+    <title>Motorola verhoogt prijs van Signature 27 met 500 euro</title>
+    <link>https://tweakers.net/nieuws/255464/motorola-verhoogt-prijs-van-signature-27-met-500-euro.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255464</guid>
     <pubDate>Thu, 10 Dec 2026 09:46:45 +0100</pubDate>
     <description>Motorola heeft de adviesprijs van zijn Signature 27 in Nederland en België verhoogd van 1399 naar 1899 euro. In Duitsland kostte de telefoon sinds de release vorige maand al 1899 euro. In de Pricewatch is de prijs ook hoger dan een paar weken geleden.</description>
     <dc:creator>Arnoud Wokke</dc:creator>
     <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/255464/motorola-verhoogt-prijs-van-signature-27-van-1399-euro-naar-1899-euro.html#reacties</comments>
+    <comments>https://tweakers.net/nieuws/255464/motorola-verhoogt-prijs-van-signature-27-met-500-euro.html#reacties</comments>
   </item>
   <item>
     <title>EU wil 'alleen pinnen' verbieden en sluit akkoord over digitale euro</title>
@@ -4964,166 +5124,6 @@
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / IT Pro / Wetenschap</category>
     <comments>https://tweakers.net/nieuws/254374/google-maakt-gemini-4-carbon-beschikbaar-betere-begrenzing-maar-ook-duurder.html#reacties</comments>
-  </item>
-  <item>
-    <title>Medewerkers Logitech krijgen een vrije gamedag per jaar, net op tijd voor GTA VI</title>
-    <link>https://tweakers.net/nieuws/254370/medewerkers-logitech-krijgen-een-vrije-gamedag-per-jaar-net-op-tijd-voor-gta-vi.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254370</guid>
-    <pubDate>Tue, 10 Nov 2026 19:11:55 +0100</pubDate>
-    <description>Logitech introduceert een speciale dag voor werknemers waarop zij kunnen gamen. Dit moet de werkprestaties van het personeel verbeteren. Het is onduidelijk in hoeverre het voorkomen van onterecht ziekteverzuim rond de release van een grote game als het komende GTA VI meespeelt in de introductie van de ludieke vrije dag.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254370/medewerkers-logitech-krijgen-een-vrije-gamedag-per-jaar-net-op-tijd-voor-gta-vi.html#reacties</comments>
-  </item>
-  <item>
-    <title>Samsung integreert Google Foto's in zijn Galerij-app voor back-ups in Drive</title>
-    <link>https://tweakers.net/nieuws/254368/samsung-integreert-google-fotos-in-zijn-galerij-app-voor-back-ups-in-drive.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254368</guid>
-    <pubDate>Tue, 10 Nov 2026 18:01:10 +0100</pubDate>
-    <description>Samsung integreert Google Foto's in zijn eigen Galerij-app. Hierdoor wordt het mogelijk om op Galaxy-apparaten met de standaardfotoapp een back-up in Googles clouddienst Drive te maken. Ook ondersteunen de diensten nu de synchronisatie van beelden op meerdere toestellen. De functies zijn beschikbaar voor Samsung Galaxy-smartphones en -tablets met One UI 9 of nieuwer.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254368/samsung-integreert-google-fotos-in-zijn-galerij-app-voor-back-ups-in-drive.html#reacties</comments>
-  </item>
-  <item>
-    <title>AMD zet AI in om serverram deels te vervangen door goedkoper flashgeheugen</title>
-    <link>https://tweakers.net/nieuws/254226/amd-zet-ai-in-om-serverram-deels-te-vervangen-door-goedkoper-flashgeheugen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254226</guid>
-    <pubDate>Tue, 10 Nov 2026 18:00:00 +0100</pubDate>
-    <description>AMD wil het werkgeheugen van servers voor een deel gaan vervangen door goedkoper flashgeheugen. Dat zei het bedrijf tijdens een presentatie in Las Vegas. Door de gestegen geheugenprijzen maakt ram inmiddels driekwart van de kostprijs van een server uit. De nieuwe techniek moet dat terugdringen.</description>
-    <dc:creator>Tomas Hochstenbach</dc:creator>
-    <category>Nieuws / Computers / Processors</category>
-    <comments>https://tweakers.net/nieuws/254226/amd-zet-ai-in-om-serverram-deels-te-vervangen-door-goedkoper-flashgeheugen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Preview - AMD Zen 6-processors - Eindelijk meer cores per chiplet</title>
-    <link>https://tweakers.net/reviews/15572/amd-zen-6-processors-eindelijk-meer-cores-per-chiplet.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15572</guid>
-    <pubDate>Tue, 10 Nov 2026 18:00:00 +0100</pubDate>
-    <description>AMD gaat met zijn nieuwe Zen 6-architectuur de grootste stap in jaren zetten. De cores worden niet alleen sneller, maar ook de aantallen gaan omhoog.</description>
-    <dc:creator>Tomas Hochstenbach</dc:creator>
-    <category>Preview / Computers / Processors</category>
-    <comments>https://tweakers.net/reviews/15572/amd-zen-6-processors-eindelijk-meer-cores-per-chiplet.html#reacties</comments>
-  </item>
-  <item>
-    <title>Rockstar mikt met GTA VI op 30fps op consoles, PS5 Pro krijgt schaduwraytracing</title>
-    <link>https://tweakers.net/nieuws/254366/rockstar-mikt-met-gta-vi-op-30fps-op-consoles-ps5-pro-krijgt-schaduwraytracing.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254366</guid>
-    <pubDate>Tue, 10 Nov 2026 17:29:05 +0100</pubDate>
-    <description>Rockstar Games heeft de consoleversie van GTA VI ontworpen om op 30 frames per seconde te draaien. Rockstar noemt 30fps als doel. Het is niet duidelijk of de framerate daadwerkelijk op 30fps is begrensd. Alleen de PlayStation 5 Pro-versie krijgt daarnaast enkele exclusieve grafische functies, zoals PlayStation Spectral Super Resolution-upscaling en raytracing van schaduwen.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254366/rockstar-mikt-met-gta-vi-op-30fps-op-consoles-ps5-pro-krijgt-schaduwraytracing.html#reacties</comments>
-  </item>
-  <item>
-    <title>NZXT voorziet H5- en H7-behuizingen van gebogen glas vanaf 89,90 euro</title>
-    <link>https://tweakers.net/nieuws/254354/nzxt-voorziet-h5-en-h7-behuizingen-van-gebogen-glas-vanaf-89-komma-90-euro.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254354</guid>
-    <pubDate>Tue, 10 Nov 2026 17:00:00 +0100</pubDate>
-    <description>NZXT komt met nieuwe versies van zijn H5- en H7-behuizingen. Die beschikken onder andere over een nieuw uiterlijk met gebogen glas aan de zij- en voorkant. De goedkoopste H5-variant krijgt een adviesprijs van 89,90 euro.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Computers / Behuizingen</category>
-    <comments>https://tweakers.net/nieuws/254354/nzxt-voorziet-h5-en-h7-behuizingen-van-gebogen-glas-vanaf-89-komma-90-euro.html#reacties</comments>
-  </item>
-  <item>
-    <title>NZXT's nieuwe Kraken-aio-koelers krijgen stillere pomp en singleframeventilator</title>
-    <link>https://tweakers.net/nieuws/254358/nzxts-nieuwe-kraken-aio-koelers-krijgen-stillere-pomp-en-singleframeventilator.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254358</guid>
-    <pubDate>Tue, 10 Nov 2026 17:00:00 +0100</pubDate>
-    <description>NZXT komt met een reeks nieuwe aio-waterkoelers en voedingen. De nieuwe Kraken-koelers krijgen onder andere een betere pomp, wat moet zorgen voor minder trillingen. De nieuwe C1000- en C1200-voedingen zijn op hun beurt efficiënter dan hun voorgangers.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Computers / Waterkoeling</category>
-    <comments>https://tweakers.net/nieuws/254358/nzxts-nieuwe-kraken-aio-koelers-krijgen-stillere-pomp-en-singleframeventilator.html#reacties</comments>
-  </item>
-  <item>
-    <title>VanMoof voegt navigatie zonder tracking en advertenties toe aan app</title>
-    <link>https://tweakers.net/nieuws/254362/vanmoof-voegt-navigatie-zonder-tracking-en-advertenties-toe-aan-app.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254362</guid>
-    <pubDate>Tue, 10 Nov 2026 16:23:39 +0100</pubDate>
-    <description>Fietsenmerk VanMoof heeft Rider Nav toegevoegd, een navigatiefunctie in de app die werkt op basis van opensourcetool Magic Lane. De navigatiefunctie kan onder meer de accustatus van de fiets uitlezen en meewegen.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Beeld en geluid / Gadgets</category>
-    <comments>https://tweakers.net/nieuws/254362/vanmoof-voegt-navigatie-zonder-tracking-en-advertenties-toe-aan-app.html#reacties</comments>
-  </item>
-  <item>
-    <title>Orange België verhoogt prijzen van veel abonnementen</title>
-    <link>https://tweakers.net/nieuws/254360/orange-belgie-verhoogt-prijzen-van-veel-abonnementen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254360</guid>
-    <pubDate>Tue, 10 Nov 2026 15:59:50 +0100</pubDate>
-    <description>Orange België verhoogt de prijzen van veel abonnementen vanaf 10 januari volgend jaar. Het Child-abonnement wordt relatief veel duurder, maar krijgt ook een grotere databundel. Andere abonnementen stijgen met ongeveer 4 procent.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Mobiele abonnementen</category>
-    <comments>https://tweakers.net/nieuws/254360/orange-belgie-verhoogt-prijzen-van-veel-abonnementen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Achtergrond - Vijf vragen over de affaire en spionagekwestie rond Nvidia-ceo Jensen Huang</title>
-    <link>https://tweakers.net/reviews/15586/vijf-vragen-over-de-affaire-en-spionagekwestie-rond-nvidia-ceo-jensen-huang.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15586</guid>
-    <pubDate>Tue, 10 Nov 2026 15:45:00 +0100</pubDate>
-    <description>Nvidia-ceo Jensen Huang ligt onder vuur vanwege een buitenechtelijke relatie met een vermeende Chinese spion. Wat weten we inmiddels over deze affaire?</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Achtergrond / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/reviews/15586/vijf-vragen-over-de-affaire-en-spionagekwestie-rond-nvidia-ceo-jensen-huang.html#reacties</comments>
-  </item>
-  <item>
-    <title>Steam Store toont gemiddelde framerates van games, eerst voor Steam Deck</title>
-    <link>https://tweakers.net/nieuws/254348/steam-store-toont-gemiddelde-framerates-van-games-eerst-voor-steam-deck.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254348</guid>
-    <pubDate>Tue, 10 Nov 2026 14:56:12 +0100</pubDate>
-    <description>Valve gaat in de Steam Store de gemiddelde framerates van games weergeven. Daardoor krijgen gamers een beeld uit de praktijk van hoe een game presteert. Deze telemetriedata verschijnt eerst voor gebruikers met een Steam Deck. Later wil Valve die gegevens aan alle gebruikers van zijn gamewinkel tonen.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254348/steam-store-toont-gemiddelde-framerates-van-games-eerst-voor-steam-deck.html#reacties</comments>
-  </item>
-  <item>
-    <title>DPG Media test Nederlands AI-model GPT-NL voor nieuwskoppen en tekstcontrole</title>
-    <link>https://tweakers.net/nieuws/254356/dpg-media-test-nederlands-ai-model-gpt-nl-voor-nieuwskoppen-en-tekstcontrole.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254356</guid>
-    <pubDate>Tue, 10 Nov 2026 14:21:37 +0100</pubDate>
-    <description>Het Belgische mediabedrijf DPG Media test het Nederlandse AI-model GPT-NL. Het model moet inspiratie bieden voor koppen en teksten nakijken op onder meer zinsbouw, zo laat het bedrijf weten.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/254356/dpg-media-test-nederlands-ai-model-gpt-nl-voor-nieuwskoppen-en-tekstcontrole.html#reacties</comments>
-  </item>
-  <item>
-    <title>Samsung zet nieuwe AI-functies vermoedelijk achter betaalmuur</title>
-    <link>https://tweakers.net/nieuws/254350/samsung-zet-nieuwe-ai-functies-vermoedelijk-achter-betaalmuur.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254350</guid>
-    <pubDate>Tue, 10 Nov 2026 13:49:21 +0100</pubDate>
-    <description>Samsung werkt aan abonnementen voor komende AI-diensten op zijn Galaxy-smartphones. Dat melden meerdere bronnen. De Galaxy S27-telefoons krijgen mogelijk een betaalmuur voor onder meer video genereren en het gebruik van een agent.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254350/samsung-zet-nieuwe-ai-functies-vermoedelijk-achter-betaalmuur.html#reacties</comments>
-  </item>
-  <item>
-    <title>Roblox krijgt Nederlandse realtimevertalingen en scheldwoordfilters in chat</title>
-    <link>https://tweakers.net/nieuws/254352/roblox-krijgt-nederlandse-realtimevertalingen-en-scheldwoordfilters-in-chat.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254352</guid>
-    <pubDate>Tue, 10 Nov 2026 13:26:39 +0100</pubDate>
-    <description>Roblox krijgt vanaf dinsdag voor de Nederlandse taal realtimevertalingen en filters voor scheldwoorden. Ook ouderlijk toezicht en voorwaarden zoals het privacybeleid zijn nu in het Nederlands. Hetzelfde geldt voor ontwikkeltool Roblox Studio.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254352/roblox-krijgt-nederlandse-realtimevertalingen-en-scheldwoordfilters-in-chat.html#reacties</comments>
-  </item>
-  <item>
-    <title>Beveiligingsbedrijf N-able haalt cloud offline om zerodays en waarschuwt klanten</title>
-    <link>https://tweakers.net/nieuws/254342/beveiligingsbedrijf-n-able-haalt-cloud-offline-om-zerodays-en-waarschuwt-klanten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254342</guid>
-    <pubDate>Tue, 10 Nov 2026 12:40:05 +0100</pubDate>
-    <description>N-able heeft zijn cloudplatform offline gehaald en waarschuwt klanten die zijn software zelf draaien dat ze hun servers moeten uitschakelen. Dit nadat er 33 beveiligingsgaten bekend werden, inclusief zerodays waarmee aanvallers installaties van N-able kunnen overnemen.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
-    <comments>https://tweakers.net/nieuws/254342/beveiligingsbedrijf-n-able-haalt-cloud-offline-om-zerodays-en-waarschuwt-klanten.html#reacties</comments>
-  </item>
-  <item>
-    <title>Growatt: gebruik AURA 5000-thuisbatterij niet omdat aansluitingen kunnen smelten</title>
-    <link>https://tweakers.net/nieuws/254322/growatt-gebruik-aura-5000-thuisbatterij-niet-omdat-aansluitingen-kunnen-smelten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254322</guid>
-    <pubDate>Tue, 10 Nov 2026 11:41:39 +0100</pubDate>
-    <description>Growatt zegt dat klanten met een AURA 5000 de plug-inthuisbatterij voorlopig niet moeten gebruiken. Volgens het bedrijf kunnen de wisselstroomaansluitingen oververhit raken en gedeeltelijk smelten. Het bedrijf spreekt van een 'beperkt aantal gevallen'. Growatt verwacht uiterlijk 13 november meer te weten over de oorzaak en de vervolgstappen.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Beeld en geluid / Thuisbatterijen</category>
-    <comments>https://tweakers.net/nieuws/254322/growatt-gebruik-aura-5000-thuisbatterij-niet-omdat-aansluitingen-kunnen-smelten.html#reacties</comments>
   </item>
 </channel>
 </rss>

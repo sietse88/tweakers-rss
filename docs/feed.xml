@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 11 Dec 2026 13:41:22 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 13:56:25 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,36 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Game of the Year-winnaar It Takes Two krijgt in 2028 vervolg</title>
+    <link>https://tweakers.net/nieuws/255510/game-of-the-year-winnaar-it-takes-two-krijgt-in-2028-vervolg.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255510</guid>
+    <pubDate>Fri, 11 Dec 2026 14:53:16 +0100</pubDate>
+    <description>Hazelight Studios heeft It Takes Another Two onthuld tijdens de Game Awards. Dat is het vervolg op It Takes Two, dat in 2021 werd uitgeroepen tot Game of the Year. De studio zegt de game in 2028 uit te brengen op de PS5, XBOX Series X|S, Steam en de Switch 2.</description>
+    <dc:creator>Lumen Heijdendael</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255510/game-of-the-year-winnaar-it-takes-two-krijgt-in-2028-vervolg.html#reacties</comments>
+  </item>
+  <item>
+    <title>NS-reizigers met iPhone zien overstaptijd en perron live op lockscreen</title>
+    <link>https://tweakers.net/nieuws/255540/ns-reizigers-met-iphone-zien-overstaptijd-en-perron-live-op-lockscreen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255540</guid>
+    <pubDate>Fri, 11 Dec 2026 14:48:40 +0100</pubDate>
+    <description>Nederlandse treinreizigers met een iPhone kunnen voortaan hun reis live volgen op hun vergrendelscherm. De NS voegt daarvoor een nieuwe functie toe aan zijn iOS-app. Het overzicht toont bijvoorbeeld hoeveel minuten ze hebben om over te stappen en op welk perron ze moeten zijn.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255540/ns-reizigers-met-iphone-zien-overstaptijd-en-perron-live-op-lockscreen.html#reacties</comments>
+  </item>
+  <item>
+    <title>CD Projekt RED haalt Geralt en Iorveth terug in nieuwe trailer The Witcher IV</title>
+    <link>https://tweakers.net/nieuws/255524/cd-projekt-red-haalt-geralt-en-iorveth-terug-in-nieuwe-trailer-the-witcher-iv.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255524</guid>
+    <pubDate>Fri, 11 Dec 2026 14:41:12 +0100</pubDate>
+    <description>CD Projekt RED heeft een nieuwe trailer van The Witcher IV onthuld tijdens de Game Awards. De trailer laat vooral cinematische in-enginebeelden zien, onder andere van voormalig hoofdpersoon Geralt of Rivia. De game komt in 2028 uit voor de PS5, XBOX Series X/S en pc.</description>
+    <dc:creator>Lumen Heijdendael</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255524/cd-projekt-red-haalt-geralt-en-iorveth-terug-in-nieuwe-trailer-the-witcher-iv.html#reacties</comments>
+  </item>
   <item>
     <title>Ziggo's 'storing' in zakelijke modems kwam door cyberaanval</title>
     <link>https://tweakers.net/nieuws/255530/ziggos-storing-in-zakelijke-modems-kwam-door-cyberaanval.html</link>

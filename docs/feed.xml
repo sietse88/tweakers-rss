@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 11 Dec 2026 09:40:55 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 10:10:59 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,26 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>BioShock-bedenker Ken Levine brengt Judas in 2027 uit</title>
+    <link>https://tweakers.net/nieuws/255512/bioshock-bedenker-ken-levine-brengt-judas-in-2027-uit.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255512</guid>
+    <pubDate>Fri, 11 Dec 2026 11:00:45 +0100</pubDate>
+    <description>BioShock-bedenker Ken Levine brengt zijn nieuwe game Judas in 2027 uit. Dat maakt Ghost Story Games, zijn ontwikkelstudio, bekend tijdens de Game Awards. De game verschijnt voor pc, PS5 en Xbox Series X/S. Een precieze releasedatum is er nog niet.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255512/bioshock-bedenker-ken-levine-brengt-judas-in-2027-uit.html#reacties</comments>
+  </item>
+  <item>
+    <title>Tomb Raider-maker onthult The Lord of the Rings: Legolas</title>
+    <link>https://tweakers.net/nieuws/255508/tomb-raider-maker-onthult-the-lord-of-the-rings-legolas.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255508</guid>
+    <pubDate>Fri, 11 Dec 2026 10:53:16 +0100</pubDate>
+    <description>Tomb Raider-maker Crystal Dynamics onthult tijdens de Game Awards de game The Lord of the Rings: Legolas op basis van de Unreal Engine. De game vertelt Legolas' origin story en speelt zich af vóór de War of the Ring, ofwel de gebeurtenissen uit de iconische filmreeks. Er is nog geen releasedatum bekend en ook over de gameplay is niets onthuld.</description>
+    <dc:creator>Yannick Spinner</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255508/tomb-raider-maker-onthult-the-lord-of-the-rings-legolas.html#reacties</comments>
+  </item>
   <item>
     <title>Saber Interactive onthult Star Wars: Knights of the Old Republic-remake opnieuw</title>
     <link>https://tweakers.net/nieuws/255502/saber-interactive-onthult-star-wars-knights-of-the-old-republic-remake-opnieuw.html</link>
@@ -36,14 +56,14 @@
     <comments>https://tweakers.net/nieuws/255506/journalist-frank-west-keert-terug-als-hoofdpersoon-in-dead-rising-wreckoning.html#reacties</comments>
   </item>
   <item>
-    <title>Home Assistant-gebruikers moeten direct updaten vanwege kritiek JSON-lek</title>
-    <link>https://tweakers.net/nieuws/255504/home-assistant-gebruikers-moeten-direct-updaten-vanwege-kritiek-json-lek.html</link>
+    <title>Home Assistant-gebruikers moeten direct updaten vanwege lek in externe library</title>
+    <link>https://tweakers.net/nieuws/255504/home-assistant-gebruikers-moeten-direct-updaten-vanwege-lek-in-externe-library.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255504</guid>
     <pubDate>Fri, 11 Dec 2026 09:08:36 +0100</pubDate>
     <description>Home Assistant-gebruikers moeten zo snel mogelijk versie 2026.12.2 installeren vanwege een kritieke kwetsbaarheid, meldt Nabu Casa. Remote toegang via Home Assistant Link is uit voorzorg uitgeschakeld voor alle gebruikers met een oudere versie.</description>
     <dc:creator>Daan van Monsjou</dc:creator>
     <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/255504/home-assistant-gebruikers-moeten-direct-updaten-vanwege-kritiek-json-lek.html#reacties</comments>
+    <comments>https://tweakers.net/nieuws/255504/home-assistant-gebruikers-moeten-direct-updaten-vanwege-lek-in-externe-library.html#reacties</comments>
   </item>
   <item>
     <title>FromSoftware-game The Duskbloods heeft eindelijk een releasedatum: 18 maart 2027</title>
@@ -5124,16 +5144,6 @@
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / IT Pro / Websites en community's</category>
     <comments>https://tweakers.net/nieuws/254394/reddit-verhelpt-bug-die-desktopsite-blokkeerde-met-ios-appmelding.html#reacties</comments>
-  </item>
-  <item>
-    <title>Sony schrapt online schietspel Fairgames nog voor release</title>
-    <link>https://tweakers.net/nieuws/254390/sony-schrapt-online-schietspel-fairgames-nog-voor-release.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254390</guid>
-    <pubDate>Wed, 11 Nov 2026 11:03:45 +0100</pubDate>
-    <description>Sony heeft het online schietspel Fairgames geschrapt, meldt Bloomberg. Het bedrijf kondigde de game in 2023 aan, maar bracht hem nooit volledig uit. Het in 2022 door Sony overgenomen Haven Studios ontwikkelde het spel.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Gaming / Gameontwikkeling</category>
-    <comments>https://tweakers.net/nieuws/254390/sony-schrapt-online-schietspel-fairgames-nog-voor-release.html#reacties</comments>
   </item>
 </channel>
 </rss>

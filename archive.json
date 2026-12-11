@@ -120,17 +120,6 @@
   "pubDate": "Wed, 11 Nov 2026 16:49:48 +0100",
   "title": "Combinatie van ssd en hdd keert terug met Seagate FireCuda Forge van 8TB"
  },
- "https://tweakers.net/nieuws/254390": {
-  "author": "Imre Himmelbauer",
-  "category": "Nieuws / Gaming / Gameontwikkeling",
-  "comments": "https://tweakers.net/nieuws/254390/sony-schrapt-online-schietspel-fairgames-nog-voor-release.html#reacties",
-  "description": "Sony heeft het online schietspel Fairgames geschrapt, meldt Bloomberg. Het bedrijf kondigde de game in 2023 aan, maar bracht hem nooit volledig uit. Het in 2022 door Sony overgenomen Haven Studios ontwikkelde het spel.",
-  "first": "Wed, 11 Nov 2026 10:20:24 +0000",
-  "guid": "https://tweakers.net/nieuws/254390",
-  "link": "https://tweakers.net/nieuws/254390/sony-schrapt-online-schietspel-fairgames-nog-voor-release.html",
-  "pubDate": "Wed, 11 Nov 2026 11:03:45 +0100",
-  "title": "Sony schrapt online schietspel Fairgames nog voor release"
- },
  "https://tweakers.net/nieuws/254392": {
   "author": "Imre Himmelbauer",
   "category": "Nieuws / Computers / Nas",
@@ -5040,13 +5029,13 @@
  "https://tweakers.net/nieuws/255504": {
   "author": "Daan van Monsjou",
   "category": "Nieuws / Computers / Beveiliging en antivirus",
-  "comments": "https://tweakers.net/nieuws/255504/home-assistant-gebruikers-moeten-direct-updaten-vanwege-kritiek-json-lek.html#reacties",
+  "comments": "https://tweakers.net/nieuws/255504/home-assistant-gebruikers-moeten-direct-updaten-vanwege-lek-in-externe-library.html#reacties",
   "description": "Home Assistant-gebruikers moeten zo snel mogelijk versie 2026.12.2 installeren vanwege een kritieke kwetsbaarheid, meldt Nabu Casa. Remote toegang via Home Assistant Link is uit voorzorg uitgeschakeld voor alle gebruikers met een oudere versie.",
   "first": "Fri, 11 Dec 2026 09:40:55 +0000",
   "guid": "https://tweakers.net/nieuws/255504",
-  "link": "https://tweakers.net/nieuws/255504/home-assistant-gebruikers-moeten-direct-updaten-vanwege-kritiek-json-lek.html",
+  "link": "https://tweakers.net/nieuws/255504/home-assistant-gebruikers-moeten-direct-updaten-vanwege-lek-in-externe-library.html",
   "pubDate": "Fri, 11 Dec 2026 09:08:36 +0100",
-  "title": "Home Assistant-gebruikers moeten direct updaten vanwege kritiek JSON-lek"
+  "title": "Home Assistant-gebruikers moeten direct updaten vanwege lek in externe library"
  },
  "https://tweakers.net/nieuws/255506": {
   "author": "Yannick Spinner",
@@ -5058,6 +5047,28 @@
   "link": "https://tweakers.net/nieuws/255506/journalist-frank-west-keert-terug-als-hoofdpersoon-in-dead-rising-wreckoning.html",
   "pubDate": "Fri, 11 Dec 2026 09:56:22 +0100",
   "title": "Journalist Frank West keert terug als hoofdpersoon in Dead Rising: Wreckoning"
+ },
+ "https://tweakers.net/nieuws/255508": {
+  "author": "Yannick Spinner",
+  "category": "Nieuws / Gaming / Games",
+  "comments": "https://tweakers.net/nieuws/255508/tomb-raider-maker-onthult-the-lord-of-the-rings-legolas.html#reacties",
+  "description": "Tomb Raider-maker Crystal Dynamics onthult tijdens de Game Awards de game The Lord of the Rings: Legolas op basis van de Unreal Engine. De game vertelt Legolas' origin story en speelt zich af vóór de War of the Ring, ofwel de gebeurtenissen uit de iconische filmreeks. Er is nog geen releasedatum bekend en ook over de gameplay is niets onthuld.",
+  "first": "Fri, 11 Dec 2026 10:10:59 +0000",
+  "guid": "https://tweakers.net/nieuws/255508",
+  "link": "https://tweakers.net/nieuws/255508/tomb-raider-maker-onthult-the-lord-of-the-rings-legolas.html",
+  "pubDate": "Fri, 11 Dec 2026 10:53:16 +0100",
+  "title": "Tomb Raider-maker onthult The Lord of the Rings: Legolas"
+ },
+ "https://tweakers.net/nieuws/255512": {
+  "author": "Daan van Monsjou",
+  "category": "Nieuws / Gaming / Games",
+  "comments": "https://tweakers.net/nieuws/255512/bioshock-bedenker-ken-levine-brengt-judas-in-2027-uit.html#reacties",
+  "description": "BioShock-bedenker Ken Levine brengt zijn nieuwe game Judas in 2027 uit. Dat maakt Ghost Story Games, zijn ontwikkelstudio, bekend tijdens de Game Awards. De game verschijnt voor pc, PS5 en Xbox Series X/S. Een precieze releasedatum is er nog niet.",
+  "first": "Fri, 11 Dec 2026 10:10:59 +0000",
+  "guid": "https://tweakers.net/nieuws/255512",
+  "link": "https://tweakers.net/nieuws/255512/bioshock-bedenker-ken-levine-brengt-judas-in-2027-uit.html",
+  "pubDate": "Fri, 11 Dec 2026 11:00:45 +0100",
+  "title": "BioShock-bedenker Ken Levine brengt Judas in 2027 uit"
  },
  "https://tweakers.net/reviews/15506": {
   "author": "Jelle Stuip",

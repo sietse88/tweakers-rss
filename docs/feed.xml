@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 11 Dec 2026 13:26:20 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 13:41:22 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -5154,16 +5154,6 @@
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / Computers / Besturingssystemen</category>
     <comments>https://tweakers.net/nieuws/254030/cyanogen-maker-wil-linux-distro-met-vrij-te-kiezen-ai-in-2027-uitbrengen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Ocarina of Time-remake verkoopt in vier dagen meer dan 5 miljoen stuks</title>
-    <link>https://tweakers.net/nieuws/254402/ocarina-of-time-remake-verkoopt-in-vier-dagen-meer-dan-5-miljoen-stuks.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254402</guid>
-    <pubDate>Wed, 11 Nov 2026 14:37:41 +0100</pubDate>
-    <description>Nintendo heeft in de eerste vier dagen na de release meer dan 5,2 miljoen exemplaren verkocht van de remake van The Legend of Zelda: Ocarina of Time voor de Nintendo Switch 2. Volgens het bedrijf is het de snelst verkopende Switch 2-game van Nintendo tot nu toe.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254402/ocarina-of-time-remake-verkoopt-in-vier-dagen-meer-dan-5-miljoen-stuks.html#reacties</comments>
   </item>
 </channel>
 </rss>

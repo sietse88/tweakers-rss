@@ -120,50 +120,6 @@
   "pubDate": "Wed, 11 Nov 2026 16:49:48 +0100",
   "title": "Combinatie van ssd en hdd keert terug met Seagate FireCuda Forge van 8TB"
  },
- "https://tweakers.net/nieuws/254378": {
-  "author": "Imre Himmelbauer",
-  "category": "Nieuws / IT Pro / Internet",
-  "comments": "https://tweakers.net/nieuws/254378/hackers-stelen-gegevens-bij-sportverenigingen-en-bonden-door-lek-beheersysteem.html#reacties",
-  "description": "Hackers hebben ingebroken bij AllUnited. Veel sportbonden en -clubs gebruiken het beheersysteem van het bedrijf. Daardoor konden de hackers persoonlijke gegevens stelen van leden van alle clubs en bonden die de software van AllUnited gebruiken. Het bedrijf heeft het lek gedicht.",
-  "first": "Wed, 11 Nov 2026 07:17:30 +0000",
-  "guid": "https://tweakers.net/nieuws/254378",
-  "link": "https://tweakers.net/nieuws/254378/hackers-stelen-gegevens-bij-sportverenigingen-en-bonden-door-lek-beheersysteem.html",
-  "pubDate": "Wed, 11 Nov 2026 08:02:32 +0100",
-  "title": "Hackers stelen gegevens bij sportverenigingen en -bonden door lek beheersysteem"
- },
- "https://tweakers.net/nieuws/254380": {
-  "author": "Imre Himmelbauer",
-  "category": "Nieuws / IT Pro / Websites en community's",
-  "comments": "https://tweakers.net/nieuws/254380/apple-sluit-op-20-november-support-community-forum.html#reacties",
-  "description": "Apple sluit op 20 november de Apple Support Community, schrijft het bedrijf. Gebruikers kunnen al geen nieuwe berichten meer plaatsen. Apple verwijst gebruikers door naar de officiële Apple-supportwebsite.",
-  "first": "Wed, 11 Nov 2026 07:32:32 +0000",
-  "guid": "https://tweakers.net/nieuws/254380",
-  "link": "https://tweakers.net/nieuws/254380/apple-sluit-op-20-november-support-community-forum.html",
-  "pubDate": "Wed, 11 Nov 2026 08:16:30 +0100",
-  "title": "Apple sluit op 20 november Support Community-forum"
- },
- "https://tweakers.net/nieuws/254382": {
-  "author": "Imre Himmelbauer",
-  "category": "Nieuws / Gaming / Gameontwikkeling",
-  "comments": "https://tweakers.net/nieuws/254382/microsoft-brengt-auto-sr-naar-xbox-ally-x-en-x20-ook-in-handheldmodus.html#reacties",
-  "description": "Microsoft heeft Automatic Super Resolution (Auto SR) officieel beschikbaar gesteld. De upscalingtechnologie werkt op de ROG XBOX Ally X, Ally X20 en bepaalde Windows Copilot+-systemen met een AMD Ryzen-chip.",
-  "first": "Wed, 11 Nov 2026 08:35:06 +0000",
-  "guid": "https://tweakers.net/nieuws/254382",
-  "link": "https://tweakers.net/nieuws/254382/microsoft-brengt-auto-sr-naar-xbox-ally-x-en-x20-ook-in-handheldmodus.html",
-  "pubDate": "Wed, 11 Nov 2026 09:26:34 +0100",
-  "title": "Microsoft brengt Auto SR naar XBOX Ally X en X20, ook in handheldmodus"
- },
- "https://tweakers.net/nieuws/254384": {
-  "author": "Imre Himmelbauer",
-  "category": "Nieuws / IT Pro / E-commerce",
-  "comments": "https://tweakers.net/nieuws/254384/reddit-reviews-moet-zoeken-naar-productervaringen-makkelijker-maken.html#reacties",
-  "description": "Reddit introduceert Reddit Reviews, een nieuwe pagina die Reddit-gesprekken over producten organiseert en de belangrijkste conclusies uitlicht. Het bedrijf rolt de functie de komende weken uit naar Amerikaanse gebruikers op iOS, Android en via de website.",
-  "first": "Wed, 11 Nov 2026 09:20:13 +0000",
-  "guid": "https://tweakers.net/nieuws/254384",
-  "link": "https://tweakers.net/nieuws/254384/reddit-reviews-moet-zoeken-naar-productervaringen-makkelijker-maken.html",
-  "pubDate": "Wed, 11 Nov 2026 10:04:32 +0100",
-  "title": "Reddit Reviews moet zoeken naar productervaringen makkelijker maken"
- },
  "https://tweakers.net/nieuws/254390": {
   "author": "Imre Himmelbauer",
   "category": "Nieuws / Gaming / Gameontwikkeling",
@@ -5008,7 +4964,7 @@
   "author": "Kevin Krikhaar",
   "category": "Nieuws / IT Pro / Economie en maatschappij",
   "comments": "https://tweakers.net/nieuws/255490/bedrijven-kunnen-ook-buiten-gebieden-met-vol-stroomnet-dalurencontract-krijgen.html#reacties",
-  "description": "Netbeheerder TenneT mag van de ACM nu ook contracten zonder vaste transportcapaciteit aanbieden aan grote bedrijven in gebieden waar het stroomnet nog niet vol is. Voorheen mocht dit alleen in congestiegebieden. Dergelijke bedrijven kunnen korting krijgen als ze hun netaansluiting buiten piekuren gebruiken.",
+  "description": "De Nederlandse netbeheerder TenneT mag van de ACM nu ook contracten zonder vaste transportcapaciteit aanbieden aan grote bedrijven in gebieden waar het stroomnet nog niet vol is. Voorheen mocht dit alleen in congestiegebieden. Dergelijke bedrijven kunnen korting krijgen als ze hun netaansluiting buiten piekuren gebruiken.",
   "first": "Thu, 10 Dec 2026 18:58:50 +0000",
   "guid": "https://tweakers.net/nieuws/255490",
   "link": "https://tweakers.net/nieuws/255490/bedrijven-kunnen-ook-buiten-gebieden-met-vol-stroomnet-dalurencontract-krijgen.html",
@@ -5037,16 +4993,71 @@
   "pubDate": "Thu, 10 Dec 2026 21:24:00 +0100",
   "title": "Klassieke tv-serie Twin Peaks krijgt isometrische adventuregame met PSX-graphics"
  },
- "https://tweakers.net/reviews/15416": {
-  "author": "Dennis de Vries",
-  "category": "Review / Tablets en telefoons / Tablets",
-  "comments": "https://tweakers.net/reviews/15416/samsung-galaxy-tab-s12+-en-s12-ultra-geweldige-tablets-met-een-flinke-smet.html#reacties",
-  "description": "Samsung brengt met de Galaxy Tab S12+ en S12 Ultra zijn twee toptablets van 2026 uit. Weet het duo genoeg indruk te maken om de hogere prijzen te rechtvaardigen?",
-  "first": "Wed, 11 Nov 2026 05:02:17 +0000",
-  "guid": "https://tweakers.net/reviews/15416",
-  "link": "https://tweakers.net/reviews/15416/samsung-galaxy-tab-s12+-en-s12-ultra-geweldige-tablets-met-een-flinke-smet.html",
-  "pubDate": "Wed, 11 Nov 2026 06:00:00 +0100",
-  "title": "Review - Samsung Galaxy Tab S12+ en S12 Ultra - Geweldige tablets met één flinke smet"
+ "https://tweakers.net/nieuws/255496": {
+  "author": "Daan van Monsjou",
+  "category": "Nieuws / Gaming / Games",
+  "comments": "https://tweakers.net/nieuws/255496/gta-vi-sleept-game-of-the-year-en-zeven-andere-game-awards-prijzen-binnen.html#reacties",
+  "description": "Grand Theft Auto VI is de grote winnaar van The Game Awards 2026. De uitreiking daarvan vond plaats in de nacht van donderdag op vrijdag. De game ontving onder andere de belangrijkste prijs: Game of the Year. In totaal sleepte de game acht prijzen in de wacht, bijvoorbeeld voor beste regie, verhaal en muziek.",
+  "first": "Fri, 11 Dec 2026 09:40:55 +0000",
+  "guid": "https://tweakers.net/nieuws/255496",
+  "link": "https://tweakers.net/nieuws/255496/gta-vi-sleept-game-of-the-year-en-zeven-andere-game-awards-prijzen-binnen.html",
+  "pubDate": "Fri, 11 Dec 2026 07:55:33 +0100",
+  "title": "GTA VI sleept Game of the Year en zeven andere Game Awards-prijzen binnen"
+ },
+ "https://tweakers.net/nieuws/255498": {
+  "author": "Daan van Monsjou",
+  "category": "Nieuws / Gaming / Games",
+  "comments": "https://tweakers.net/nieuws/255498/2k-games-onthult-bioshock-memento-mori-en-remake-van-eerste-bioshock-game.html#reacties",
+  "description": "2K Games deelde tijdens The Game Awards voor het eerst in jaren details over twee nieuwe BioShock-games. De studio onthulde een geheel nieuwe game in de franchise, genaamd Memento Mori. Het origineel krijgt in 2028 een volledige remake.",
+  "first": "Fri, 11 Dec 2026 09:40:55 +0000",
+  "guid": "https://tweakers.net/nieuws/255498",
+  "link": "https://tweakers.net/nieuws/255498/2k-games-onthult-bioshock-memento-mori-en-remake-van-eerste-bioshock-game.html",
+  "pubDate": "Fri, 11 Dec 2026 08:22:26 +0100",
+  "title": "2K Games onthult BioShock: Memento Mori en remake van eerste BioShock-game"
+ },
+ "https://tweakers.net/nieuws/255500": {
+  "author": "Daan van Monsjou",
+  "category": "Nieuws / Gaming / Games",
+  "comments": "https://tweakers.net/nieuws/255500/fromsoftware-game-the-duskbloods-heeft-eindelijk-een-releasedatum-18-maart-2027.html#reacties",
+  "description": "The Duskbloods, de volgende game van Elden Ring- en Dark Souls-maker FromSoftware, heeft eindelijk een concrete releasedatum. De multiplayergame staat nu op de planning voor 17 maart 2027. De titel verschijnt dan exclusief voor de Nintendo Switch 2.",
+  "first": "Fri, 11 Dec 2026 09:40:55 +0000",
+  "guid": "https://tweakers.net/nieuws/255500",
+  "link": "https://tweakers.net/nieuws/255500/fromsoftware-game-the-duskbloods-heeft-eindelijk-een-releasedatum-18-maart-2027.html",
+  "pubDate": "Fri, 11 Dec 2026 08:41:56 +0100",
+  "title": "FromSoftware-game The Duskbloods heeft eindelijk een releasedatum: 18 maart 2027"
+ },
+ "https://tweakers.net/nieuws/255502": {
+  "author": "Daan van Monsjou",
+  "category": "Nieuws / Gaming / Games",
+  "comments": "https://tweakers.net/nieuws/255502/saber-interactive-onthult-star-wars-knights-of-the-old-republic-remake-opnieuw.html#reacties",
+  "description": "De langverwachte remake van Star Wars: Knights of the Old Republic is opnieuw onthuld tijdens de Game Awards. Ontwikkelaar Saber Interactive toonde daar onder andere korte gameplaybeelden. De game komt naar de PS5, XBOX Series X/S en pc, maar heeft nog geen releasedatum.",
+  "first": "Fri, 11 Dec 2026 09:40:55 +0000",
+  "guid": "https://tweakers.net/nieuws/255502",
+  "link": "https://tweakers.net/nieuws/255502/saber-interactive-onthult-star-wars-knights-of-the-old-republic-remake-opnieuw.html",
+  "pubDate": "Fri, 11 Dec 2026 10:15:27 +0100",
+  "title": "Saber Interactive onthult Star Wars: Knights of the Old Republic-remake opnieuw"
+ },
+ "https://tweakers.net/nieuws/255504": {
+  "author": "Daan van Monsjou",
+  "category": "Nieuws / Computers / Beveiliging en antivirus",
+  "comments": "https://tweakers.net/nieuws/255504/home-assistant-gebruikers-moeten-direct-updaten-vanwege-kritiek-json-lek.html#reacties",
+  "description": "Home Assistant-gebruikers moeten zo snel mogelijk versie 2026.12.2 installeren vanwege een kritieke kwetsbaarheid, meldt Nabu Casa. Remote toegang via Home Assistant Link is uit voorzorg uitgeschakeld voor alle gebruikers met een oudere versie.",
+  "first": "Fri, 11 Dec 2026 09:40:55 +0000",
+  "guid": "https://tweakers.net/nieuws/255504",
+  "link": "https://tweakers.net/nieuws/255504/home-assistant-gebruikers-moeten-direct-updaten-vanwege-kritiek-json-lek.html",
+  "pubDate": "Fri, 11 Dec 2026 09:08:36 +0100",
+  "title": "Home Assistant-gebruikers moeten direct updaten vanwege kritiek JSON-lek"
+ },
+ "https://tweakers.net/nieuws/255506": {
+  "author": "Yannick Spinner",
+  "category": "Nieuws / Gaming / Games",
+  "comments": "https://tweakers.net/nieuws/255506/journalist-frank-west-keert-terug-als-hoofdpersoon-in-dead-rising-wreckoning.html#reacties",
+  "description": "Capcom kondigt tijdens de Game Awards Dead Rising: Wreckoning aan. In de zombiegame staat de oorspronkelijke hoofdrolspeler Frank West weer centraal. Dead Rising: Wreckoning komt in 2028 uit voor de pc, Nintendo Switch 2, PlayStation 5 en XBOX Series X en S.",
+  "first": "Fri, 11 Dec 2026 09:40:55 +0000",
+  "guid": "https://tweakers.net/nieuws/255506",
+  "link": "https://tweakers.net/nieuws/255506/journalist-frank-west-keert-terug-als-hoofdpersoon-in-dead-rising-wreckoning.html",
+  "pubDate": "Fri, 11 Dec 2026 09:56:22 +0100",
+  "title": "Journalist Frank West keert terug als hoofdpersoon in Dead Rising: Wreckoning"
  },
  "https://tweakers.net/reviews/15506": {
   "author": "Jelle Stuip",
@@ -5147,17 +5158,6 @@
   "pubDate": "Wed, 11 Nov 2026 21:30:00 +0100",
   "title": "Review - Home Assistant Connect AUX-2 - Veel meer dan een audiostreamer"
  },
- "https://tweakers.net/reviews/15588": {
-  "author": "Lumen Heijdendael",
-  "category": "Achtergrond / Gaming / Consoles",
-  "comments": "https://tweakers.net/reviews/15588/waarom-switch-2-games-zo-snel-op-pc-konden-draaien.html#reacties",
-  "description": "In een paar weken tijd is het hackers gelukt om de Switch 2 te kraken en games op de pc speelbaar te maken. Hoe deden ze dat en wat zijn de gevolgen voor Nintendo?",
-  "first": "Wed, 11 Nov 2026 09:35:15 +0000",
-  "guid": "https://tweakers.net/reviews/15588",
-  "link": "https://tweakers.net/reviews/15588/waarom-switch-2-games-zo-snel-op-pc-konden-draaien.html",
-  "pubDate": "Wed, 11 Nov 2026 10:30:00 +0100",
-  "title": "Achtergrond - Waarom Switch 2-games zo snel op pc konden draaien"
- },
  "https://tweakers.net/reviews/15590": {
   "author": "Tijs Hofmans",
   "category": ".Community / IT Pro / Websites en community's",
@@ -5201,6 +5201,17 @@
   "link": "https://tweakers.net/reviews/15598/call-of-duty-modern-warfare-4-doet-denken-aan-vervlogen-tijden.html",
   "pubDate": "Fri, 13 Nov 2026 06:00:00 +0100",
   "title": "Review - Call of Duty: Modern Warfare 4 - Doet denken aan vervlogen tijden"
+ },
+ "https://tweakers.net/reviews/15600": {
+  "author": "Imre Himmelbauer",
+  "category": "Achtergrond / IT Pro / Netwerk en systeembeheer",
+  "comments": "https://tweakers.net/reviews/15600/europese-overheden-willen-af-van-microsoft-maar-overstappen-blijkt-lastig.html#reacties",
+  "description": "Europese overheden willen diensten van Amerikaanse bedrijven inruilen voor Europese alternatieven, het liefst open source. Overstappen blijkt alleen niet altijd makkelijk.",
+  "first": "Fri, 11 Dec 2026 09:40:55 +0000",
+  "guid": "https://tweakers.net/reviews/15600",
+  "link": "https://tweakers.net/reviews/15600/europese-overheden-willen-af-van-microsoft-maar-overstappen-blijkt-lastig.html",
+  "pubDate": "Fri, 11 Dec 2026 06:00:00 +0100",
+  "title": "Achtergrond - Europese overheden willen af van Microsoft, maar overstappen blijkt lastig"
  },
  "https://tweakers.net/reviews/15602": {
   "author": "Willem de Moor",

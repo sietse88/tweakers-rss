@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 11 Dec 2026 11:11:08 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:41:11 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>TIME roept Anthropic-ceo Dario Amodei uit tot Persoon van het Jaar 2026</title>
+    <link>https://tweakers.net/nieuws/255520/time-roept-anthropic-ceo-dario-amodei-uit-tot-persoon-van-het-jaar-2026.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255520</guid>
+    <pubDate>Fri, 11 Dec 2026 12:31:33 +0100</pubDate>
+    <description>TIME roept Dario Amodei, de ceo van AI-bedrijf Anthropic, uit tot Persoon van het Jaar. Het tijdschrift benoemt daarbij de 'historische beslissingen' die hij als leider van de AI-race neemt over de vormgeving van die nieuwe technologie.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / IT Pro / Wetenschap</category>
+    <comments>https://tweakers.net/nieuws/255520/time-roept-anthropic-ceo-dario-amodei-uit-tot-persoon-van-het-jaar-2026.html#reacties</comments>
+  </item>
   <item>
     <title>NCSC: kritiek lek in Microsoft .NET Framework wordt actief misbruikt</title>
     <link>https://tweakers.net/nieuws/255516/ncsc-kritiek-lek-in-microsoft-net-framework-wordt-actief-misbruikt.html</link>

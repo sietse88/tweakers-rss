@@ -15,7 +15,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 350   # bijwerken.sh loopt 330 minuten; GitHub stopt na 360
+    timeout-minutes: 10    # een run haalt één keer op en duurt een halve minuut
     steps:
       # De nieuwste stand van main, niet die van het moment dat de run in de rij
       # werd gezet: een run die moest wachten, begon anders achter wat de vorige
@@ -30,10 +30,9 @@ jobs:
         with:
           python-version: "3.12"
 
-      # GitHub slaat de meeste geplande runs over. Daarom loopt elke run
-      # 5,5 uur door en haalt hij elk kwartier op (zie bijwerken.sh), zodat
-      # het dagbestand kort na 17:00 klaarstaat.
-      - name: Feed elk kwartier bijwerken, 5,5 uur lang
+      # Eén keer ophalen en stoppen (zie bijwerken.sh). Geen lange runs meer:
+      # GitHub blokkeerde het NOS-project in nov 2026 om dat gebruik.
+      - name: Feed bijwerken
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

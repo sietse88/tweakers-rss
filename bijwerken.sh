@@ -1,17 +1,20 @@
 #!/usr/bin/env bash
-# Werkt de feed elk kwartier bij, LOOPTIJD_MINUTEN lang (standaard 330 = 5,5 uur).
+# Werkt de feed één keer bij en stopt dan (LOOPTIJD_MINUTEN 0).
 #
-# GitHub voert de geplande runs maar een paar keer per dag uit (bij Tweakers
-# 4 à 6 keer, ook met vier starts per uur in de planning). Door elke run lang
-# door te laten lopen en tussentijds op te halen, wordt toch het grootste deel
-# van de dag gekeken, en staat het dagbestand kort na 17:00 klaar.
+# Tot december 2026 liep elke run 5,5 uur door en haalde hij elk kwartier op.
+# GitHub blokkeerde op 23 nov 2026 het NOS-project, dat net zo draaide, wegens
+# de gebruiksvoorwaarden: Actions is niet bedoeld om de hele dag een robot te
+# laten draaien. Nu duurt een run een halve minuut, zoals bij NRC en FD. De
+# nieuwsfeed van Tweakers bevat zelf twee dagen aan artikelen, dus ook met
+# uren tussen de runs gaat er niets verloren; alleen het dagbestand komt soms
+# later dan 17:00.
 #
 # Er wordt alleen gecommit als de artikelen veranderen (nieuw artikel, andere
 # tekst, dagbestand), niet als alleen lastBuildDate verschuift. Aan het eind
-# volgt nog één commit, voor het geval een push eerder mislukte.
+# wordt nog gepusht wat eerder niet weg kon.
 set -u
 
-LOOPTIJD_MINUTEN="${LOOPTIJD_MINUTEN:-330}"
+LOOPTIJD_MINUTEN="${LOOPTIJD_MINUTEN:-0}"
 INTERVAL_MINUTEN="${INTERVAL_MINUTEN:-15}"
 BESTANDEN="docs/feed.xml archive.json dagen/"
 
@@ -78,5 +81,9 @@ while :; do
   [ $(( $(date +%s) + INTERVAL_MINUTEN * 60 )) -lt "$einde" ] || break
   sleep $(( INTERVAL_MINUTEN * 60 ))
 done
-commit_en_push
+# Alleen een nieuwe bouwtijd is geen reden voor een commit: anders gaf elke
+# korte run een commit. Wel nog pushen wat eerder gecommit is maar niet weg kon.
+if ! git fetch -q origin main || [ "$(git rev-list --count origin/main..HEAD)" != 0 ]; then
+  commit_en_push
+fi
 rm -f "$vorige"

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 11 Dec 2026 12:41:16 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 13:26:20 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,26 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Ziggo's 'storing' in zakelijke modems kwam door cyberaanval</title>
+    <link>https://tweakers.net/nieuws/255530/ziggos-storing-in-zakelijke-modems-kwam-door-cyberaanval.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255530</guid>
+    <pubDate>Fri, 11 Dec 2026 14:22:03 +0100</pubDate>
+    <description>De reden dat Ziggo in augustus duizenden modems van zakelijke gebruikers moest vervangen, was een cyberaanval. De provider zegt dat hackers een tot dan toe onbekende kwetsbaarheid in de firmware van de apparaten misbruikten en die daarmee onbruikbaar maakten. Ziggo zegt dat er geen data van klanten is gestolen en dat het niet weet wat het doel van de aanvallers was.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255530/ziggos-storing-in-zakelijke-modems-kwam-door-cyberaanval.html#reacties</comments>
+  </item>
+  <item>
+    <title>Elden Ring-maker FromSoftware toont nieuwe Armored Core-game met online co-op</title>
+    <link>https://tweakers.net/nieuws/255522/elden-ring-maker-fromsoftware-toont-nieuwe-armored-core-game-met-online-co-op.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255522</guid>
+    <pubDate>Fri, 11 Dec 2026 14:11:13 +0100</pubDate>
+    <description>Elden Ring-maker FromSoftware werkt aan een nieuwe Armored Core-game. De volgende titel in die franchise heet Prisoner's Vigil. De game krijgt voor het eerst een online co-opmodus, maar wordt ook gewoon solo speelbaar. De game komt volgend jaar uit voor pc, PS5 en XBOX Series X/S.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255522/elden-ring-maker-fromsoftware-toont-nieuwe-armored-core-game-met-online-co-op.html#reacties</comments>
+  </item>
   <item>
     <title>Discord brengt nieuwe Rust-apps die veel minder ram gebruiken uit voor abonnees</title>
     <link>https://tweakers.net/nieuws/255526/discord-brengt-nieuwe-rust-apps-die-veel-minder-ram-gebruiken-uit-voor-abonnees.html</link>
@@ -5144,26 +5164,6 @@
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / Gaming / Games</category>
     <comments>https://tweakers.net/nieuws/254402/ocarina-of-time-remake-verkoopt-in-vier-dagen-meer-dan-5-miljoen-stuks.html#reacties</comments>
-  </item>
-  <item>
-    <title>Europese Commissie wil pay-to-win bij kinderen verbieden in Digital Fairness Act</title>
-    <link>https://tweakers.net/nieuws/254400/europese-commissie-wil-pay-to-win-bij-kinderen-verbieden-in-digital-fairness-act.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254400</guid>
-    <pubDate>Wed, 11 Nov 2026 14:26:00 +0100</pubDate>
-    <description>De Europese Commissie heeft een voorstel voor de Digital Fairness Act (DFA) gepresenteerd. Daarin staan maatregelen die consumenten online beter moeten beschermen. De EC verwacht dat inwoners van de EU jaarlijks 13,7 miljard euro besparen door de nieuwe regels.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/254400/europese-commissie-wil-pay-to-win-bij-kinderen-verbieden-in-digital-fairness-act.html#reacties</comments>
-  </item>
-  <item>
-    <title>Belastingdienst overtreedt AVG tien jaar na invoering nog steeds</title>
-    <link>https://tweakers.net/nieuws/254398/belastingdienst-overtreedt-avg-tien-jaar-na-invoering-nog-steeds.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254398</guid>
-    <pubDate>Wed, 11 Nov 2026 14:13:48 +0100</pubDate>
-    <description>De Nederlandse Belastingdienst voldoet meer dan tien jaar na invoering van de Algemene verordening gegevensbescherming (AVG) nog steeds niet aan de privacywet. De Autoriteit Persoonsgegevens is bang voor mogelijke discriminatie en mensenrechtenschendingen door slechte ict en privacyprocessen bij de fiscus. Zo kan de dienst niet aantonen dat hij algoritmische besluiten controleert en is de beveiliging van persoonsgegevens niet op orde.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / IT Pro / Privacy</category>
-    <comments>https://tweakers.net/nieuws/254398/belastingdienst-overtreedt-avg-tien-jaar-na-invoering-nog-steeds.html#reacties</comments>
   </item>
 </channel>
 </rss>

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 11 Dec 2026 14:11:27 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 14:26:29 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Amerika stelt stemming uit over wet die ASML exportbeperkingen oplegt</title>
+    <link>https://tweakers.net/nieuws/255532/amerika-stelt-stemming-uit-over-wet-die-asml-exportbeperkingen-oplegt.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255532</guid>
+    <pubDate>Fri, 11 Dec 2026 15:11:40 +0100</pubDate>
+    <description>Het Amerikaanse Congres heeft vooralsnog niet gestemd over de controversiële Match Act, waarmee onder andere ASML exportbeperkingen opgelegd zou krijgen. De Match Act werd opgenomen in de jaarlijkse defensiebegroting, maar het Huis van Afgevaardigden heeft de stemming daarover vooruitgeschoven vanwege onenigheid met de Senaat.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255532/amerika-stelt-stemming-uit-over-wet-die-asml-exportbeperkingen-oplegt.html#reacties</comments>
+  </item>
   <item>
     <title>Game of the Year-winnaar It Takes Two krijgt in 2028 vervolg</title>
     <link>https://tweakers.net/nieuws/255510/game-of-the-year-winnaar-it-takes-two-krijgt-in-2028-vervolg.html</link>
@@ -5164,16 +5174,6 @@
     <dc:creator>Hayte Hugo</dc:creator>
     <category>Achtergrond / Gaming / Consoles</category>
     <comments>https://tweakers.net/reviews/15594/playstation-zette-vol-in-op-liveservicegames-maar-schrapt-nu-spel-op-spel.html#reacties</comments>
-  </item>
-  <item>
-    <title>Overheid werkt aan NL Wallet zonder afhankelijkheid van Apple of Google</title>
-    <link>https://tweakers.net/nieuws/254404/overheid-werkt-aan-nl-wallet-zonder-afhankelijkheid-van-apple-of-google.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254404</guid>
-    <pubDate>Wed, 11 Nov 2026 15:24:26 +0100</pubDate>
-    <description>De Nederlandse overheid werkt aan een optie om NL Wallet op smartphones zonder Apple- of Google-diensten te gebruiken. Dat zeggen de ontwikkelaars van de app. Op dit moment is de app niet bruikbaar op onder andere Linux-telefoons en telefoons met alternatieve Android-roms.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Software development</category>
-    <comments>https://tweakers.net/nieuws/254404/overheid-werkt-aan-nl-wallet-zonder-afhankelijkheid-van-apple-of-google.html#reacties</comments>
   </item>
 </channel>
 </rss>

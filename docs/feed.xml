@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 11 Dec 2026 14:26:29 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 14:41:32 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Unreal Engine 5.9 kan games experimenteel in webbrowser laten draaien</title>
+    <link>https://tweakers.net/nieuws/255538/unreal-engine-59-kan-games-experimenteel-in-webbrowser-laten-draaien.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255538</guid>
+    <pubDate>Fri, 11 Dec 2026 15:32:17 +0100</pubDate>
+    <description>Epic Games heeft Unreal Engine 5.9 uitgebracht. Die bevat verschillende nieuwe functies, waaronder een experimentele mogelijkheid om games in een webbrowser te laten draaien. Dat werkt dan via de WebAssembly- en WebGPU-standaarden.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255538/unreal-engine-59-kan-games-experimenteel-in-webbrowser-laten-draaien.html#reacties</comments>
+  </item>
   <item>
     <title>Amerika stelt stemming uit over wet die ASML exportbeperkingen oplegt</title>
     <link>https://tweakers.net/nieuws/255532/amerika-stelt-stemming-uit-over-wet-die-asml-exportbeperkingen-oplegt.html</link>

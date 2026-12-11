@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 11 Dec 2026 13:56:25 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 14:11:27 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -5174,16 +5174,6 @@
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / IT Pro / Software development</category>
     <comments>https://tweakers.net/nieuws/254404/overheid-werkt-aan-nl-wallet-zonder-afhankelijkheid-van-apple-of-google.html#reacties</comments>
-  </item>
-  <item>
-    <title>Cyanogen-maker wil Linux-distro met vrij te kiezen AI in 2027 uitbrengen</title>
-    <link>https://tweakers.net/nieuws/254030/cyanogen-maker-wil-linux-distro-met-vrij-te-kiezen-ai-in-2027-uitbrengen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254030</guid>
-    <pubDate>Wed, 11 Nov 2026 15:11:02 +0100</pubDate>
-    <description>Een van de oprichters van Android-alternatief Cyanogen onthult een Linux-distributie met AI-modellen en -agents als onderdeel van het besturingssysteem. Gebruikers kunnen AI zelf instellen en lokaal draaien. Chipmaker Qualcomm en AI-bedrijf Humain werken mee en KORA moet in 2027 uitkomen.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / Computers / Besturingssystemen</category>
-    <comments>https://tweakers.net/nieuws/254030/cyanogen-maker-wil-linux-distro-met-vrij-te-kiezen-ai-in-2027-uitbrengen.html#reacties</comments>
   </item>
 </channel>
 </rss>

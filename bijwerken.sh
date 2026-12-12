@@ -6,22 +6,20 @@
 # de gebruiksvoorwaarden: Actions is niet bedoeld om de hele dag een robot te
 # laten draaien. Nu duurt een run een halve minuut, zoals bij NRC en FD. De
 # nieuwsfeed van Tweakers bevat zelf twee dagen aan artikelen, dus ook met
-# uren tussen de runs gaat er niets verloren; alleen het dagbestand komt soms
-# later dan 17:00.
+# uren tussen de runs gaat er niets verloren.
 #
 # Er wordt alleen gecommit als de artikelen veranderen (nieuw artikel, andere
-# tekst, dagbestand), niet als alleen lastBuildDate verschuift. Aan het eind
+# tekst), niet als alleen lastBuildDate verschuift. Aan het eind
 # wordt nog gepusht wat eerder niet weg kon.
 set -u
 
 LOOPTIJD_MINUTEN="${LOOPTIJD_MINUTEN:-0}"
 INTERVAL_MINUTEN="${INTERVAL_MINUTEN:-15}"
-BESTANDEN="docs/feed.xml archive.json dagen/"
+BESTANDEN="docs/feed.xml archive.json"
 
-# Wat de lezer ziet: de feed zonder bouwtijd, plus de dagbestanden.
+# Wat de lezer ziet: de feed zonder bouwtijd.
 inhoud() {
   grep -v '<lastBuildDate>' docs/feed.xml 2>/dev/null
-  cat dagen/* 2>/dev/null
 }
 
 klaarzetten() {

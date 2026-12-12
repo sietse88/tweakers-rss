@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 11 Dec 2026 14:56:34 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 02:54:54 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,86 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Nvidia lijkt productie van RTX 3070 Ti weer op te starten in China</title>
+    <link>https://tweakers.net/nieuws/255556/nvidia-lijkt-productie-van-rtx-3070-ti-weer-op-te-starten-in-china.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255556</guid>
+    <pubDate>Fri, 11 Dec 2026 20:32:02 +0100</pubDate>
+    <description>Nvidia zou van plan zijn de RTX 3070 Ti terug in productie te brengen. Volgens het Chinese Board Channels-forum heeft het bedrijf overeenkomsten gesloten met boardpartners om de Ampere-gpu's weer uit te brengen. Dat zou nog deze maand kunnen gebeuren, maar het is niet zeker of dat wereldwijd of alleen in China gebeurt.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Videokaarten</category>
+    <comments>https://tweakers.net/nieuws/255556/nvidia-lijkt-productie-van-rtx-3070-ti-weer-op-te-starten-in-china.html#reacties</comments>
+  </item>
+  <item>
+    <title>Hack op FBI trof veel meer slachtoffers, waaronder ambtenaren en rechters</title>
+    <link>https://tweakers.net/nieuws/255554/hack-op-fbi-trof-veel-meer-slachtoffers-waaronder-ambtenaren-en-rechters.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255554</guid>
+    <pubDate>Fri, 11 Dec 2026 19:51:38 +0100</pubDate>
+    <description>Bij de hack op de Amerikaanse FBI eerder dit jaar zijn niet alleen gevoelige gegevens van politiemensen gestolen, maar ook van politici, rechters en ambtenaren. Het zou gaan om 'veel meer dan de eerdergenoemde 100.000 slachtoffers'.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255554/hack-op-fbi-trof-veel-meer-slachtoffers-waaronder-ambtenaren-en-rechters.html#reacties</comments>
+  </item>
+  <item>
+    <title>'Netflix bemachtigt in Amerika de uitzendrechten voor WK mannenvoetbal'</title>
+    <link>https://tweakers.net/nieuws/255552/netflix-bemachtigt-in-amerika-de-uitzendrechten-voor-wk-mannenvoetbal.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255552</guid>
+    <pubDate>Fri, 11 Dec 2026 19:31:51 +0100</pubDate>
+    <description>Netflix lijkt in Amerika de rechten te hebben gekocht om het WK mannenvoetbal in 2030 en 2034 uit te zenden. De streamingdienst betaalt daar tussen de 3,5 en 4 miljard dollar voor. Voor Nederland en België maakt de deal waarschijnlijk geen verschil, maar internationaal gezien is het een belangrijke zet van Netflix, dat zich steeds meer op sport richt.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Beeld en geluid / Televisies</category>
+    <comments>https://tweakers.net/nieuws/255552/netflix-bemachtigt-in-amerika-de-uitzendrechten-voor-wk-mannenvoetbal.html#reacties</comments>
+  </item>
+  <item>
+    <title>OpenAI opent Chinees kantoor, waarschijnlijk voor aankoop van hardware</title>
+    <link>https://tweakers.net/nieuws/255550/openai-opent-chinees-kantoor-waarschijnlijk-voor-aankoop-van-hardware.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255550</guid>
+    <pubDate>Fri, 11 Dec 2026 18:42:38 +0100</pubDate>
+    <description>OpenAI heeft in China een kantoor geopend dat de hele toeleveringsketen voor het bedrijf in dat land sneller moet kunnen regelen. Het is onbekend wat OpenAI precies in China wil gaan doen, omdat ChatGPT daar verboden is. Waarschijnlijk gaat het om de coördinatie van consumentenhardwarefabrikage.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/255550/openai-opent-chinees-kantoor-waarschijnlijk-voor-aankoop-van-hardware.html#reacties</comments>
+  </item>
+  <item>
+    <title>Forza Horizon 6 krijgt in januari uitbreiding die zich op Okinawa afspeelt</title>
+    <link>https://tweakers.net/nieuws/255548/forza-horizon-6-krijgt-in-januari-uitbreiding-die-zich-op-okinawa-afspeelt.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255548</guid>
+    <pubDate>Fri, 11 Dec 2026 17:25:28 +0100</pubDate>
+    <description>Forza Horizon 6 krijgt in januari dlc die zich afspeelt in Okinawa. Spelers kunnen dan over het tropische eiland racen in wat ontwikkelaar Playground Games 'de grootste map voor een Forza-uitbreiding ooit' noemt.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255548/forza-horizon-6-krijgt-in-januari-uitbreiding-die-zich-op-okinawa-afspeelt.html#reacties</comments>
+  </item>
+  <item>
+    <title>WhatsApp laat betalende gebruikers foto's versturen zonder compressie</title>
+    <link>https://tweakers.net/nieuws/255546/whatsapp-laat-betalende-gebruikers-fotos-versturen-zonder-compressie.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255546</guid>
+    <pubDate>Fri, 11 Dec 2026 17:11:30 +0100</pubDate>
+    <description>WhatsApp werkt aan een nieuwe functie waarmee gebruikers foto's en video's in originele kwaliteit naar anderen kunnen sturen, dus zonder enige compressie. Die functie is wel alleen beschikbaar voor betalende gebruikers.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Websites en community's</category>
+    <comments>https://tweakers.net/nieuws/255546/whatsapp-laat-betalende-gebruikers-fotos-versturen-zonder-compressie.html#reacties</comments>
+  </item>
+  <item>
+    <title>Google lijkt nieuwe lay-out voor Android Auto met widgets uit te rollen</title>
+    <link>https://tweakers.net/nieuws/255544/google-lijkt-nieuwe-lay-out-voor-android-auto-met-widgets-uit-te-rollen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255544</guid>
+    <pubDate>Fri, 11 Dec 2026 16:53:25 +0100</pubDate>
+    <description>Google lijkt te zijn begonnen met de uitrol van een nieuwe versie van Android Auto. Verschillende gebruikers melden op sociale media dat ze de nieuwe lay-out zien op diverse apparaten en in uiteenlopende automodellen. Het nieuwe Android Auto toont onder andere de navigatiedienst over de hele breedte van het scherm, met apps zoals muziekspelers die daar als een widget overheen staan.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Beeld en geluid / Cartech</category>
+    <comments>https://tweakers.net/nieuws/255544/google-lijkt-nieuwe-lay-out-voor-android-auto-met-widgets-uit-te-rollen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Proton wil met Lumo Code kunnen concurreren met Claude en Codex</title>
+    <link>https://tweakers.net/nieuws/255542/proton-wil-met-lumo-code-kunnen-concurreren-met-claude-en-codex.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255542</guid>
+    <pubDate>Fri, 11 Dec 2026 15:57:47 +0100</pubDate>
+    <description>Proton heeft een versie van zijn AI-assistent Lumo uitgebracht die specifiek voor programmeertaken bedoeld is. Dat is vergelijkbaar met Claude Code of OpenAI's Codex. Het onderliggende taalmodel is hetzelfde als de normale Lumo, maar het is mogelijk die in editors te zetten of via een api te gebruiken.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Software development</category>
+    <comments>https://tweakers.net/nieuws/255542/proton-wil-met-lumo-code-kunnen-concurreren-met-claude-en-codex.html#reacties</comments>
+  </item>
   <item>
     <title>Unreal Engine 5.9 kan games experimenteel in webbrowser laten draaien</title>
     <link>https://tweakers.net/nieuws/255538/unreal-engine-59-kan-games-experimenteel-in-webbrowser-laten-draaien.html</link>
@@ -120,7 +200,7 @@
     <link>https://tweakers.net/nieuws/255514/activision-toont-toch-the-simpsons-hit-en-run-remaster-na-annuleringsgeruchten.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255514</guid>
     <pubDate>Fri, 11 Dec 2026 11:18:50 +0100</pubDate>
-    <description>Activision brengt in de zomer van 2027 een remaster van The Simpsons: Hit &amp; Run uit. Dat maakte de uitgever met een trailer tijdens The Game Awards. Het spel komt uit op XBOX Series S/X, PlayStation 5, Nintendo Switch 2 en Steam. Beenox, de studio achter Crash Team Racing Nitro-Fueled, is verantwoordelijk voor de ontwikkeling van de game.</description>
+    <description>Activision brengt in de zomer van 2027 een remaster van The Simpsons: Hit &amp; Run uit. Dat maakte de uitgever bekend met een trailer tijdens The Game Awards. Het spel komt uit op XBOX Series S/X, PlayStation 5, Nintendo Switch 2 en Steam. Beenox, de studio achter Crash Team Racing Nitro-Fueled, is verantwoordelijk voor de ontwikkeling van de game.</description>
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / Gaming / Games</category>
     <comments>https://tweakers.net/nieuws/255514/activision-toont-toch-the-simpsons-hit-en-run-remaster-na-annuleringsgeruchten.html#reacties</comments>
@@ -5084,106 +5164,6 @@
     <dc:creator>Arnoud Wokke</dc:creator>
     <category>Nieuws / Computers / Videokaarten</category>
     <comments>https://tweakers.net/nieuws/254428/nvidia-bestuur-zou-ontslag-van-ceo-jensen-huang-overwegen-na-tweede-affaire.html#reacties</comments>
-  </item>
-  <item>
-    <title>Review - Home Assistant Connect AUX-2 - Veel meer dan een audiostreamer</title>
-    <link>https://tweakers.net/reviews/15582/home-assistant-connect-aux-2-veel-meer-dan-een-audiostreamer.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15582</guid>
-    <pubDate>Wed, 11 Nov 2026 21:30:00 +0100</pubDate>
-    <description>Nabu Casa komt met een audiostreamer voor Music Assistant. Sommigen zullen hem niet eens daarvoor, maar voor andere doelen kopen. Wij bekijken alle functies.</description>
-    <dc:creator>Olaf Weijers</dc:creator>
-    <category>Review / Beeld en geluid / Smarthome-accessoires</category>
-    <comments>https://tweakers.net/reviews/15582/home-assistant-connect-aux-2-veel-meer-dan-een-audiostreamer.html#reacties</comments>
-  </item>
-  <item>
-    <title>Hackers stelen bsn's en financiële details bij beleggingssite Lynx</title>
-    <link>https://tweakers.net/nieuws/254426/hackers-stelen-bsns-en-financiele-details-bij-beleggingssite-lynx.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254426</guid>
-    <pubDate>Wed, 11 Nov 2026 19:56:30 +0100</pubDate>
-    <description>Gebruikers van beleggingssite Lynx zijn slachtoffer van een hackaanval waarbij uitgebreide persoons- en financiële gegevens zijn gestolen. Naast namen, adressen en telefoonnummers gaat het ook om de waarde van beleggingsportefeuilles, werkgeversnamen, nummers van identiteitsbewijzen en bsn's.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254426/hackers-stelen-bsns-en-financiele-details-bij-beleggingssite-lynx.html#reacties</comments>
-  </item>
-  <item>
-    <title>Na hack offline gehaalde Topgeschenken-sites komen deels weer online</title>
-    <link>https://tweakers.net/nieuws/254424/na-hack-offline-gehaalde-topgeschenken-sites-komen-deels-weer-online.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254424</guid>
-    <pubDate>Wed, 11 Nov 2026 19:06:52 +0100</pubDate>
-    <description>De na een hack offline gehaalde winkelsites van Topgeschenken, waaronder Topbloemen.nl, zijn weer online, maar nog niet volledig hersteld. Wachtwoorden zijn uit voorzorg gereset. Het is nog niet duidelijk welke klanten en organisaties zijn geraakt door de hack waarbij persoonsgegevens zijn gestolen.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / E-commerce</category>
-    <comments>https://tweakers.net/nieuws/254424/na-hack-offline-gehaalde-topgeschenken-sites-komen-deels-weer-online.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nederlandse onderzoekers waarschuwen voor gaten in bijgewerkte koelsystemen</title>
-    <link>https://tweakers.net/nieuws/254420/nederlandse-onderzoekers-waarschuwen-voor-gaten-in-bijgewerkte-koelsystemen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254420</guid>
-    <pubDate>Wed, 11 Nov 2026 17:55:45 +0100</pubDate>
-    <description>Koelsystemen van Danfoss, die recent op grote schaal werden gehackt, zijn volgens Nederlandse onderzoekers ook met de nieuwste updates nog onveilig. Ze adviseren gebruikers om die apparaten los te koppelen van internet. Aanvallers kunnen de controle overnemen en apparaten zelfs bricken.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
-    <comments>https://tweakers.net/nieuws/254420/nederlandse-onderzoekers-waarschuwen-voor-gaten-in-bijgewerkte-koelsystemen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Gerucht: Nvidia stelt 24GB-variant van RTX 5080 voor onbepaalde tijd uit</title>
-    <link>https://tweakers.net/nieuws/254418/gerucht-nvidia-stelt-24gb-variant-van-rtx-5080-voor-onbepaalde-tijd-uit.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254418</guid>
-    <pubDate>Wed, 11 Nov 2026 17:25:44 +0100</pubDate>
-    <description>Nvidia zou de release van een 24GB-uitvoering van zijn RTX 5080-videokaart alsnog schrappen. Dat zou komen door de hoge kosten van 3GB-GDDR7-chips, waardoor een 24GB-model te duur zou zijn. De 16GB-uitvoering die Nvidia zou uitfaseren, lijkt toch te blijven.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / Computers / Videokaarten</category>
-    <comments>https://tweakers.net/nieuws/254418/gerucht-nvidia-stelt-24gb-variant-van-rtx-5080-voor-onbepaalde-tijd-uit.html#reacties</comments>
-  </item>
-  <item>
-    <title>Modder brengt tool uit om ssd-bug in AMD-drivers op te lossen</title>
-    <link>https://tweakers.net/nieuws/254408/modder-brengt-tool-uit-om-ssd-bug-in-amd-drivers-op-te-lossen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254408</guid>
-    <pubDate>Wed, 11 Nov 2026 17:02:00 +0100</pubDate>
-    <description>Een modder heeft een opensourcetool uitgebracht die voorkomt dat AMD-drivers onnodig vaak naar een ssd schrijven. De bug kan de levensduur van ssd's verkorten. AMD erkent de bug en gaat het probleem deze maand oplossen.</description>
-    <dc:creator>Lumen Heijdendael</dc:creator>
-    <category>Nieuws / Computers / Laptops</category>
-    <comments>https://tweakers.net/nieuws/254408/modder-brengt-tool-uit-om-ssd-bug-in-amd-drivers-op-te-lossen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Meer Windows 11-gebruikers krijgen geheugenbescherming die games kan vertragen</title>
-    <link>https://tweakers.net/nieuws/254412/meer-windows-11-gebruikers-krijgen-geheugenbescherming-die-games-kan-vertragen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254412</guid>
-    <pubDate>Wed, 11 Nov 2026 16:54:37 +0100</pubDate>
-    <description>Microsoft schakelt zijn geheugenbescherming in Windows 11 standaard in voor meer pc's. Deze functie voor geheugenintegriteit moet beschermen tegen schadelijke drivers. Die bescherming kan de gameprestaties verminderen. Gebruikers kunnen de functie wel handmatig uitschakelen.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / Computers / Besturingssystemen</category>
-    <comments>https://tweakers.net/nieuws/254412/meer-windows-11-gebruikers-krijgen-geheugenbescherming-die-games-kan-vertragen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Combinatie van ssd en hdd keert terug met Seagate FireCuda Forge van 8TB</title>
-    <link>https://tweakers.net/nieuws/254372/combinatie-van-ssd-en-hdd-keert-terug-met-seagate-firecuda-forge-van-8tb.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254372</guid>
-    <pubDate>Wed, 11 Nov 2026 16:49:48 +0100</pubDate>
-    <description>Seagate kondigt de FireCuda Forge aan, een externe harde schijf met ruimte voor een M.2-ssd. Hij kost ten minste 856 euro exclusief ssd. Het apparaat werkt niet zonder een door de gebruiker geïnstalleerde ssd. Rond 2015 was de combinatie van een ssd en een hdd ook eventjes populair, maar sindsdien daalde de interesse hierin aanzienlijk.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Computers / Externe harde schijven</category>
-    <comments>https://tweakers.net/nieuws/254372/combinatie-van-ssd-en-hdd-keert-terug-met-seagate-firecuda-forge-van-8tb.html#reacties</comments>
-  </item>
-  <item>
-    <title>Achtergrond - Dit wil de EU veranderen aan lootboxes, dark patterns en proefabonnementen</title>
-    <link>https://tweakers.net/reviews/15596/dit-wil-de-eu-veranderen-aan-lootboxes-dark-patterns-en-proefabonnementen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15596</guid>
-    <pubDate>Wed, 11 Nov 2026 16:45:00 +0100</pubDate>
-    <description>Europa heeft de Digital Fairness Act gepresenteerd. Deze wet moet consumenten online beter beschermen, bijvoorbeeld door misleidende designkeuzes te verbieden. Wat staat erin?</description>
-    <dc:creator>Lumen Heijdendael</dc:creator>
-    <category>Achtergrond / IT Pro / Internet</category>
-    <comments>https://tweakers.net/reviews/15596/dit-wil-de-eu-veranderen-aan-lootboxes-dark-patterns-en-proefabonnementen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Achtergrond - PlayStation zette vol in op liveservicegames, maar schrapt nu spel op spel</title>
-    <link>https://tweakers.net/reviews/15594/playstation-zette-vol-in-op-liveservicegames-maar-schrapt-nu-spel-op-spel.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15594</guid>
-    <pubDate>Wed, 11 Nov 2026 16:00:00 +0100</pubDate>
-    <description>PlayStation zette vol in op liveservicegames in de hoop zo meer geld te verdienen, maar schrapt nu spel op spel. Het is maar de vraag wat er nu over is van die strategie.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Achtergrond / Gaming / Consoles</category>
-    <comments>https://tweakers.net/reviews/15594/playstation-zette-vol-in-op-liveservicegames-maar-schrapt-nu-spel-op-spel.html#reacties</comments>
   </item>
 </channel>
 </rss>

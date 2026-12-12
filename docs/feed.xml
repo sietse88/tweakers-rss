@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 12 Dec 2026 02:54:54 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 17:58:29 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,56 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>ID-bedrijf lekt identiteitsbewijzen van klanten van Saxo Bank</title>
+    <link>https://tweakers.net/nieuws/255566/id-bedrijf-lekt-identiteitsbewijzen-van-klanten-van-saxo-bank.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255566</guid>
+    <pubDate>Sat, 12 Dec 2026 12:59:12 +0100</pubDate>
+    <description>Bij een datalek van een bedrijf dat identiteiten verifieert, zijn persoonsgegevens van 'een beperkt aantal' klanten van beleggingsbank Saxo gestolen. Het gaat om kopieën van identiteitskaarten en paspoorten.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255566/id-bedrijf-lekt-identiteitsbewijzen-van-klanten-van-saxo-bank.html#reacties</comments>
+  </item>
+  <item>
+    <title>OpenAI komt maand na 'gebruiksonvriendelijke' GPT-6.2 Astra met opvolger</title>
+    <link>https://tweakers.net/nieuws/255564/openai-komt-maand-na-gebruiksonvriendelijke-gpt-62-astra-met-opvolger.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255564</guid>
+    <pubDate>Sat, 12 Dec 2026 12:25:47 +0100</pubDate>
+    <description>OpenAI heeft een nieuwe versie van zijn topmodel GPT-6 Astra uitgebracht. Deze kan onder meer rechtstreeks audio en video's verwerken. Het vorige model, GPT-6.2 Astra, werd door gebruikers matig ontvangen. Ceo Sam Altman claimt dat de kritiekpunten zijn aangepakt.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Computers / Software</category>
+    <comments>https://tweakers.net/nieuws/255564/openai-komt-maand-na-gebruiksonvriendelijke-gpt-62-astra-met-opvolger.html#reacties</comments>
+  </item>
+  <item>
+    <title>VS beperkt export van quantumtechnologie uit angst voor het kraken van encryptie</title>
+    <link>https://tweakers.net/nieuws/255562/vs-beperkt-export-van-quantumtechnologie-uit-angst-voor-het-kraken-van-encryptie.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255562</guid>
+    <pubDate>Sat, 12 Dec 2026 11:36:29 +0100</pubDate>
+    <description>De Verenigde Staten heeft exportrestricties ingevoerd op technologie die wordt gebruikt voor de productie van quantumcomputers. Amerikaanse bedrijven hebben voortaan een vergunning nodig om quantumtechnologie naar andere landen te leveren.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255562/vs-beperkt-export-van-quantumtechnologie-uit-angst-voor-het-kraken-van-encryptie.html#reacties</comments>
+  </item>
+  <item>
+    <title>Cisco overweegt vanaf 17 december te stoppen met OpenDNS in België</title>
+    <link>https://tweakers.net/nieuws/255560/cisco-overweegt-vanaf-17-december-te-stoppen-met-opendns-in-belgie.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255560</guid>
+    <pubDate>Sat, 12 Dec 2026 10:35:25 +0100</pubDate>
+    <description>Cisco overweegt om te stoppen met OpenDNS in België na een gerechtelijke uitspraak. De publieke DNS-resolver zou mogelijk al op 17 december uit de lucht gaan. De soortgelijke DNS-dienst 1.1.1.1 dreigt om dezelfde reden ook te stoppen in België.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Internettoegang</category>
+    <comments>https://tweakers.net/nieuws/255560/cisco-overweegt-vanaf-17-december-te-stoppen-met-opendns-in-belgie.html#reacties</comments>
+  </item>
+  <item>
+    <title>Review - Wat is het beste Android-vlaggenschip? Motorola vs. OPPO vs. Xiaomi</title>
+    <link>https://tweakers.net/reviews/15688/wat-is-het-beste-android-vlaggenschip-motorola-vs-oppo-vs-xiaomi.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15688</guid>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
+    <description>Kort voor 2026 ten einde komt, verschijnen er drie smartphonezwaargewichten. Welke is de beste telefoon van het jaar?</description>
+    <dc:creator>Dennis de Vries</dc:creator>
+    <category>Review / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/reviews/15688/wat-is-het-beste-android-vlaggenschip-motorola-vs-oppo-vs-xiaomi.html#reacties</comments>
+  </item>
   <item>
     <title>Nvidia lijkt productie van RTX 3070 Ti weer op te starten in China</title>
     <link>https://tweakers.net/nieuws/255556/nvidia-lijkt-productie-van-rtx-3070-ti-weer-op-te-starten-in-china.html</link>
@@ -4954,216 +5004,6 @@
     <dc:creator>Daan van Monsjou</dc:creator>
     <category>Nieuws / Gaming / Games</category>
     <comments>https://tweakers.net/nieuws/254448/valve-rolt-achievementsets-met-eigen-voortgangsbalk-uit-op-steam.html#reacties</comments>
-  </item>
-  <item>
-    <title>Voormalig Nvidia-ceo Jensen Huang legt binnenkort verantwoording af voor Congres</title>
-    <link>https://tweakers.net/nieuws/254478/voormalig-nvidia-ceo-jensen-huang-legt-binnenkort-verantwoording-af-voor-congres.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254478</guid>
-    <pubDate>Thu, 12 Nov 2026 18:50:07 +0100</pubDate>
-    <description>Voormalig Nvidia-baas Jensen Huang gaat verantwoording afleggen tegenover het Amerikaanse Congres. Congresleden hadden daarom gevraagd, na berichtgeving dat de topman een affaire had met een vermeende Chinese spion.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254478/voormalig-nvidia-ceo-jensen-huang-legt-binnenkort-verantwoording-af-voor-congres.html#reacties</comments>
-  </item>
-  <item>
-    <title>Microsoft brengt gratis XBOX Cloud Gaming-versie met advertenties uit</title>
-    <link>https://tweakers.net/nieuws/254476/microsoft-brengt-gratis-xbox-cloud-gaming-versie-met-advertenties-uit.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254476</guid>
-    <pubDate>Thu, 12 Nov 2026 18:25:56 +0100</pubDate>
-    <description>Microsoft heeft een gratis versie van XBOX Cloud Gaming uitgebracht. Daarmee kunnen gamers games streamen via de cloud, zonder daarvoor een abonnement af te sluiten. De gratis dienst wordt gefinancierd met advertenties.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254476/microsoft-brengt-gratis-xbox-cloud-gaming-versie-met-advertenties-uit.html#reacties</comments>
-  </item>
-  <item>
-    <title>Chinese retailer JD.com voltooit overname MediaMarkt-eigenaar</title>
-    <link>https://tweakers.net/nieuws/254472/chinese-retailer-jd-punt-com-voltooit-overname-mediamarkt-eigenaar.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254472</guid>
-    <pubDate>Thu, 12 Nov 2026 17:56:35 +0100</pubDate>
-    <description>Chinese retailer JD.com heeft zijn overname van MediaMarkt-eigenaar Ceconomy voltooid. Dat liet Ceconomy op donderdag weten. Eerder deze maand gaf Europa onder voorwaarden groen licht voor de overname.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254472/chinese-retailer-jd-punt-com-voltooit-overname-mediamarkt-eigenaar.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nederland gaat 4G- en 5G-banden ook na 2030 weer via veiling verdelen</title>
-    <link>https://tweakers.net/nieuws/254468/nederland-gaat-4g-en-5g-banden-ook-na-2030-weer-via-veiling-verdelen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254468</guid>
-    <pubDate>Thu, 12 Nov 2026 16:15:56 +0100</pubDate>
-    <description>De Nederlandse overheid gaat de zendfrequenties voor 4G en 5G niet automatisch verlengen als de vergunningen daarvan aflopen. Dat gebeurt in 2030. In het jaar daarvoor wil de overheid een nieuwe frequentieveiling voor de 800-, 900-, 1800- en 2600MHz-banden houden.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Netwerk</category>
-    <comments>https://tweakers.net/nieuws/254468/nederland-gaat-4g-en-5g-banden-ook-na-2030-weer-via-veiling-verdelen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Internetknooppunt NL-ix ziet recordverkeer van ruim 14Tbit/s door GTA VI</title>
-    <link>https://tweakers.net/nieuws/254466/internetknooppunt-nl-ix-ziet-recordverkeer-van-ruim-14tbit-s-door-gta-vi.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254466</guid>
-    <pubDate>Thu, 12 Nov 2026 15:11:37 +0100</pubDate>
-    <description>Het Nederlandse internetknooppunt NL-ix zag in de nacht van dinsdag op woensdag een recordhoeveelheid dataverkeer. Dat is waarschijnlijk een gevolg van GTA VI, dat nu alvast te downloaden is. Het knooppunt zegt tegen Tweakers dat het een piek van 14,15 terabit per seconde zag. De piek is zo'n vijf procent hoger dan een eerder record.</description>
-    <dc:creator>Lumen Heijdendael</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254466/internetknooppunt-nl-ix-ziet-recordverkeer-van-ruim-14tbit-s-door-gta-vi.html#reacties</comments>
-  </item>
-  <item>
-    <title>Jensen Huang treedt af als ceo van Nvidia na affaires</title>
-    <link>https://tweakers.net/nieuws/254470/jensen-huang-treedt-af-als-ceo-van-nvidia-na-affaires.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254470</guid>
-    <pubDate>Thu, 12 Nov 2026 15:05:06 +0100</pubDate>
-    <description>Jensen Huang treedt af als ceo van Nvidia. Hij kwam onder vuur te liggen na meerdere affaires, waardoor zijn positie niet meer houdbaar was. Colette Kress, de huidige cfo van het bedrijf, volgt hem tijdelijk op.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Videokaarten</category>
-    <comments>https://tweakers.net/nieuws/254470/jensen-huang-treedt-af-als-ceo-van-nvidia-na-affaires.html#reacties</comments>
-  </item>
-  <item>
-    <title>Fairphone komt in de VS voor het eerst te koop samen met mobiel abonnement</title>
-    <link>https://tweakers.net/nieuws/254450/fairphone-komt-in-de-vs-voor-het-eerst-te-koop-samen-met-mobiel-abonnement.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254450</guid>
-    <pubDate>Thu, 12 Nov 2026 15:00:00 +0100</pubDate>
-    <description>Het van oorsprong Nederlandse Fairphone gaat in de Verenigde Staten voor het eerst samenwerken met een provider. De telefoon komt te koop in combinatie met een abonnement van Boost Mobile. De stap is belangrijk, omdat Amerikanen hun telefoons doorgaans samen met hun abonnement kopen. SpaceX is op dit moment in gesprek om die provider over te nemen.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254450/fairphone-komt-in-de-vs-voor-het-eerst-te-koop-samen-met-mobiel-abonnement.html#reacties</comments>
-  </item>
-  <item>
-    <title>Noctua brengt thermalpad van koolstofnanotubes uit voor 24,95 euro</title>
-    <link>https://tweakers.net/nieuws/254464/noctua-brengt-thermalpad-van-koolstofnanotubes-uit-voor-24-komma-95-euro.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254464</guid>
-    <pubDate>Thu, 12 Nov 2026 14:59:30 +0100</pubDate>
-    <description>Noctua heeft donderdag de thermalpads van koolstofnanotubes van Carbice officieel uitgebracht. De pads zijn een vervanger voor koelpasta en kosten 24,95 euro per pad.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Processorkoeling</category>
-    <comments>https://tweakers.net/nieuws/254464/noctua-brengt-thermalpad-van-koolstofnanotubes-uit-voor-24-komma-95-euro.html#reacties</comments>
-  </item>
-  <item>
-    <title>Hackers maken firmware voor onlinebediening supportloze Neato-stofzuigers</title>
-    <link>https://tweakers.net/nieuws/254460/hackers-maken-firmware-voor-onlinebediening-supportloze-neato-stofzuigers.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254460</guid>
-    <pubDate>Thu, 12 Nov 2026 14:06:41 +0100</pubDate>
-    <description>Hackers hebben eigen firmware uitgebracht voor Neato-robotstofzuigers die niet meer via internet aan te sturen zijn. De software heet Vacuula en is inmiddels in een stabiele eerste release vrijgegeven. Gebruikers hoeven op het apparaat alleen de firmware te installeren, maar moeten wel een eigen server opzetten.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Beeld en geluid / Smarthome</category>
-    <comments>https://tweakers.net/nieuws/254460/hackers-maken-firmware-voor-onlinebediening-supportloze-neato-stofzuigers.html#reacties</comments>
-  </item>
-  <item>
-    <title>TransIP verhoogt vrijwel alle prijzen voor domeinen, vps'en en Stack</title>
-    <link>https://tweakers.net/nieuws/254462/transip-verhoogt-vrijwel-alle-prijzen-voor-domeinen-vpsen-en-stack.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254462</guid>
-    <pubDate>Thu, 12 Nov 2026 13:45:08 +0100</pubDate>
-    <description>TransIP verhoogt per direct de meeste prijzen. Dat geldt voor nieuwe klanten, maar ook voor bestaande. De prijzen van .nl-domeinen en vps- en opslagdiensten stijgen met 10 tot 25 procent. Bij veel andere diensten is de verhoging aanzienlijk hoger. TransIP noemt geen oorzaak voor de prijsstijgingen.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / IT Pro / Economie en maatschappij</category>
-    <comments>https://tweakers.net/nieuws/254462/transip-verhoogt-vrijwel-alle-prijzen-voor-domeinen-vpsen-en-stack.html#reacties</comments>
-  </item>
-  <item>
-    <title>.Community - Lijden onder succes: in oktober braken tipgevers maar liefst vier records</title>
-    <link>https://tweakers.net/reviews/15590/lijden-onder-succes-in-oktober-braken-tipgevers-maar-liefst-vier-records.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15590</guid>
-    <pubDate>Thu, 12 Nov 2026 13:37:00 +0100</pubDate>
-    <description>In oktober braken jullie op maar liefst vier vlakken records rond nieuwstips.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>.Community / IT Pro / Websites en community's</category>
-    <comments>https://tweakers.net/reviews/15590/lijden-onder-succes-in-oktober-braken-tipgevers-maar-liefst-vier-records.html#reacties</comments>
-  </item>
-  <item>
-    <title>Review - GMKtec EVO-X5 Pro - 192GB ram voor gigantische AI-modellen</title>
-    <link>https://tweakers.net/reviews/15548/gmktec-evo-x5-pro-192gb-ram-voor-gigantische-ai-modellen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15548</guid>
-    <pubDate>Thu, 12 Nov 2026 13:00:00 +0100</pubDate>
-    <description>De GMKtec EVO-X5 Pro is de eerste mini-pc die we testen met AMD's Ryzen AI Max+ Pro 495. De processor is iets sneller dan zijn voorganger en stuurt 50 procent meer geheugen aan.</description>
-    <dc:creator>Tomas Hochstenbach</dc:creator>
-    <category>Review / Computers / Pc's</category>
-    <comments>https://tweakers.net/reviews/15548/gmktec-evo-x5-pro-192gb-ram-voor-gigantische-ai-modellen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nintendo richt zijn pijlen ook op modchipfirmware en laat repo’s offline halen</title>
-    <link>https://tweakers.net/nieuws/254454/nintendo-richt-zijn-pijlen-ook-op-modchipfirmware-en-laat-repos-offline-halen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254454</guid>
-    <pubDate>Thu, 12 Nov 2026 12:12:20 +0100</pubDate>
-    <description>GitHub heeft 144 repository's verwijderd die firmware voor Nintendo Switch-modchips hostten. Dat deed het platform na een verzoek van Nintendo. Dat bedrijf treedt altijd hard op tegen piraterij en specifiek tegen de verkoop van fysieke modchips, maar tot nu toe deed Nintendo weinig tegen modchipfirmware.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Gaming / Consoles</category>
-    <comments>https://tweakers.net/nieuws/254454/nintendo-richt-zijn-pijlen-ook-op-modchipfirmware-en-laat-repos-offline-halen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Braziliaanse rechter beboet Meta, maar ziet geen opzet in Bolsonaro-voorkeur</title>
-    <link>https://tweakers.net/nieuws/254446/braziliaanse-rechter-beboet-meta-maar-ziet-geen-opzet-in-bolsonaro-voorkeur.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254446</guid>
-    <pubDate>Thu, 12 Nov 2026 11:11:40 +0100</pubDate>
-    <description>Meta heeft een boete gekregen in Brazilië omdat het bedrijf niet voldeed aan bevelen. De rechtbank zag geen opzet in de voorkeur die posts van kandidaat Flávio Bolsonaro leken te krijgen op platforms van het bedrijf.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/254446/braziliaanse-rechter-beboet-meta-maar-ziet-geen-opzet-in-bolsonaro-voorkeur.html#reacties</comments>
-  </item>
-  <item>
-    <title>Apache dicht HTTP/2-lek waarmee aanvallers op afstand code kunnen uitvoeren</title>
-    <link>https://tweakers.net/nieuws/254440/apache-dicht-http-2-lek-waarmee-aanvallers-op-afstand-code-kunnen-uitvoeren.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254440</guid>
-    <pubDate>Thu, 12 Nov 2026 10:35:09 +0100</pubDate>
-    <description>Apache heeft een ernstige kwetsbaarheid gerepareerd in zijn webserver. Het gaat om een bug in de HTTP/2-module, waardoor aanvallers op afstand code konden uitvoeren op servers. Volgens de ontdekkers zou 64 procent van alle cloudomgevingen kwetsbaar zijn.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254440/apache-dicht-http-2-lek-waarmee-aanvallers-op-afstand-code-kunnen-uitvoeren.html#reacties</comments>
-  </item>
-  <item>
-    <title>Review - Acer Googlebook 14 - Premiumprijs, smartphonesoftware</title>
-    <link>https://tweakers.net/reviews/15506/acer-googlebook-14-premiumprijs-smartphonesoftware.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15506</guid>
-    <pubDate>Thu, 12 Nov 2026 10:00:00 +0100</pubDate>
-    <description>Wat is een Googlebook en hoe onderscheidt het zich van een Chromebook? Je leest het in dit artikel.</description>
-    <dc:creator>Jelle Stuip</dc:creator>
-    <category>Review / Computers / Laptops</category>
-    <comments>https://tweakers.net/reviews/15506/acer-googlebook-14-premiumprijs-smartphonesoftware.html#reacties</comments>
-  </item>
-  <item>
-    <title>Huawei introduceert volgende week nieuw merk en vermoedelijk brede telefoons</title>
-    <link>https://tweakers.net/nieuws/254442/huawei-introduceert-volgende-week-nieuw-merk-en-vermoedelijk-brede-telefoons.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254442</guid>
-    <pubDate>Thu, 12 Nov 2026 09:58:06 +0100</pubDate>
-    <description>Huawei kondigt volgende week een nieuw merk voor onder andere smartphones en wearables aan: OSTA. Huawei had jarenlang Honor, maar verkocht dat merk enkele jaren geleden. Het nieuwe merk zou onder meer smartphones met brede schermen in het assortiment hebben.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartwatches</category>
-    <comments>https://tweakers.net/nieuws/254442/huawei-introduceert-volgende-week-nieuw-merk-en-vermoedelijk-brede-telefoons.html#reacties</comments>
-  </item>
-  <item>
-    <title>PS5 wordt vierde PlayStation met 100 miljoen geleverde consoles</title>
-    <link>https://tweakers.net/nieuws/254434/ps5-wordt-vierde-playstation-met-100-miljoen-geleverde-consoles.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254434</guid>
-    <pubDate>Thu, 12 Nov 2026 09:56:19 +0100</pubDate>
-    <description>Sony heeft meer dan honderd miljoen exemplaren geleverd van de PlayStation 5. Dat heeft het bedrijf bevestigd. Er zijn enkele PlayStation-generaties waarvan de totale leveringen nog hoger liggen.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Gaming / Consoles</category>
-    <comments>https://tweakers.net/nieuws/254434/ps5-wordt-vierde-playstation-met-100-miljoen-geleverde-consoles.html#reacties</comments>
-  </item>
-  <item>
-    <title>GrapheneOS zal toch uitkomen voor Google Pixel 11</title>
-    <link>https://tweakers.net/nieuws/254430/grapheneos-zal-toch-uitkomen-voor-google-pixel-11.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254430</guid>
-    <pubDate>Thu, 12 Nov 2026 08:14:31 +0100</pubDate>
-    <description>GrapheneOS zal toch uitkomen voor de Google Pixel 11-telefoons. Dat heeft de organisatie achter de custom rom bekendgemaakt. Het leek er lang op dat GrapheneOS, dat doorgaans voor Pixels verschijnt, niet zou uitkomen voor de nieuwste Google-telefoon.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254430/grapheneos-zal-toch-uitkomen-voor-google-pixel-11.html#reacties</comments>
-  </item>
-  <item>
-    <title>Analistenbureau: preorders GTA VI leverden Rockstar 1 miljard dollar omzet op</title>
-    <link>https://tweakers.net/nieuws/254432/analistenbureau-preorders-gta-vi-leverden-rockstar-1-miljard-dollar-omzet-op.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254432</guid>
-    <pubDate>Thu, 12 Nov 2026 07:49:57 +0100</pubDate>
-    <description>Rockstar zou in de preorders tot nu toe een omzet van een miljard dollar hebben binnengehaald met GTA VI, zo meldt analistenbureau Sensor Tower. Het aantal preorders zou 10,3 miljoen bedragen.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254432/analistenbureau-preorders-gta-vi-leverden-rockstar-1-miljard-dollar-omzet-op.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nvidia-bestuur zou ontslag van ceo Jensen Huang overwegen na tweede affaire</title>
-    <link>https://tweakers.net/nieuws/254428/nvidia-bestuur-zou-ontslag-van-ceo-jensen-huang-overwegen-na-tweede-affaire.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254428</guid>
-    <pubDate>Thu, 12 Nov 2026 07:33:40 +0100</pubDate>
-    <description>Het bestuur van Nvidia zou overwegen om oprichter en directeur Jensen Huang te ontslaan na de onthulling van een tweede affaire. De medewerker met wie hij die buitenechtelijke relatie heeft of had, valt direct onder hem.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Videokaarten</category>
-    <comments>https://tweakers.net/nieuws/254428/nvidia-bestuur-zou-ontslag-van-ceo-jensen-huang-overwegen-na-tweede-affaire.html#reacties</comments>
   </item>
 </channel>
 </rss>

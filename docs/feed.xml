@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 13 Dec 2026 07:29:32 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 23:04:25 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,47 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Franse schatkist haalt IT-diensten offline na hack via Microsoft-lek</title>
+    <link>https://tweakers.net/nieuws/255576/franse-schatkist-haalt-it-diensten-offline-na-hack-via-microsoft-lek.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255576</guid>
+    <pubDate>Sun, 13 Dec 2026 13:21:03 +0100</pubDate>
+    <description>De Franse ministeries van Economische Zaken en Financiën, Arbeid en Volksgezondheid zijn gehackt. Bij het eerstgenoemde ministerie kwamen de hackers binnen via een kwetsbaarheid in software van Microsoft. Het is niet bekend of de hackers gegevens hebben gestolen.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Internet</category>
+    <comments>https://tweakers.net/nieuws/255576/franse-schatkist-haalt-it-diensten-offline-na-hack-via-microsoft-lek.html#reacties</comments>
+  </item>
+  <item>
+    <title>Microsoft brengt tweede Windows-noodupdate in twee dagen tijd uit</title>
+    <link>https://tweakers.net/nieuws/255572/microsoft-brengt-tweede-windows-noodupdate-in-twee-dagen-tijd-uit.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255572</guid>
+    <pubDate>Sun, 13 Dec 2026 11:45:24 +0100</pubDate>
+    <description>Microsoft heeft op 11 december de tweede noodupdate uitgebracht sinds de Patch Tuesday-update van december 2026. Update KB5143899 voor Windows 11 verhelpt een bug waardoor apparaten niet meer via bluetooth konden bellen of gebeld konden worden.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Computers / Besturingssystemen</category>
+    <comments>https://tweakers.net/nieuws/255572/microsoft-brengt-tweede-windows-noodupdate-in-twee-dagen-tijd-uit.html#reacties</comments>
+  </item>
+  <item>
+    <title>GrapheneOS brengt release uit met Pixel 11-ondersteuning</title>
+    <link>https://tweakers.net/nieuws/255570/grapheneos-brengt-release-uit-met-pixel-11-ondersteuning.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255570</guid>
+    <pubDate>Sun, 13 Dec 2026 10:45:28 +0100</pubDate>
+    <description>GrapheneOS heeft zijn eerste volledige release met ondersteuning voor alle smartphones van de Pixel 11-serie uitgebracht. De ontwikkelaars noemen de ondersteuning in versie 2026121000 nog wel 'experimenteel'. Gebruikers kunnen kiezen uit het stabiele, bèta- of alfakanaal. Op dit moment bevat elk kanaal nog dezelfde release.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255570/grapheneos-brengt-release-uit-met-pixel-11-ondersteuning.html#reacties</comments>
+  </item>
+  <item>
+    <title>OpenAI toont AI-apparaat van Jony Ive niet meer dit jaar</title>
+    <link>https://tweakers.net/nieuws/255568/openai-toont-ai-apparaat-van-jony-ive-niet-meer-dit-jaar.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255568</guid>
+    <pubDate>Sun, 13 Dec 2026 10:05:54 +0100</pubDate>
+    <description>OpenAI onthult het AI-apparaat dat het ontwikkelt met voormalig Apple-ontwerper Jony Ive pas in 2027. Eerder hoopte het bedrijf zijn hardware
+ naar verluidt al dit jaar te tonen. OpenAI bevestigt de vertraging aan Fortune, maar noemt geen reden.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Beeld en geluid / Speakers</category>
+    <comments>https://tweakers.net/nieuws/255568/openai-toont-ai-apparaat-van-jony-ive-niet-meer-dit-jaar.html#reacties</comments>
+  </item>
   <item>
     <title>Review - Kindle en Paperwhite Signature Edition - Verleiden met metaal en pogopins</title>
     <link>https://tweakers.net/reviews/15704/kindle-en-paperwhite-signature-edition-verleiden-met-metaal-en-pogopins.html</link>
@@ -4774,196 +4815,6 @@
     <dc:creator>Sjef Weller</dc:creator>
     <category>Review / Beeld en geluid / Televisies</category>
     <comments>https://tweakers.net/reviews/15540/philips-oled911-tv-een-titaan-ondanks-titan.html#reacties</comments>
-  </item>
-  <item>
-    <title>Grote pokersite GGPoker meldt datalek, maar ID-bewijzen en tegoeden zijn veilig</title>
-    <link>https://tweakers.net/nieuws/254528/grote-pokersite-ggpoker-meldt-datalek-maar-id-bewijzen-en-tegoeden-zijn-veilig.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254528</guid>
-    <pubDate>Fri, 13 Nov 2026 20:56:49 +0100</pubDate>
-    <description>Een van 's werelds grootste pokerwebsites, GGPoker, waarschuwt klanten voor een datalek. Daarbij zijn onder andere e-mailadressen en statistieken van spelers uitgelekt. Het platform zegt dat echte namen, identiteitsdocumenten of bankgegevens vooralsnog niet lijken te zijn gestolen. Desondanks gaat het om gevoelige informatie, omdat het een goksite betreft.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254528/grote-pokersite-ggpoker-meldt-datalek-maar-id-bewijzen-en-tegoeden-zijn-veilig.html#reacties</comments>
-  </item>
-  <item>
-    <title>Corsairs Shift Crystal-voeding met doorzichtige zijpanelen kost 290 euro</title>
-    <link>https://tweakers.net/nieuws/254526/corsairs-shift-crystal-voeding-met-doorzichtige-zijpanelen-kost-290-euro.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254526</guid>
-    <pubDate>Fri, 13 Nov 2026 20:37:00 +0100</pubDate>
-    <description>Corsair brengt de transparante HX1000i-voeding uit voor 290 euro. De HX1000i Shift Crystal is een modulaire voeding met aansluitingen aan de zijkant en een aansluiting die overbelasting van de 12V-2x6-kabels kan detecteren. Maar de voeding valt vooral op vanwege de drie doorzichtige plastic zijpanelen waardoor gebruikers de binnenkant van de psu kunnen zien.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Voedingen</category>
-    <comments>https://tweakers.net/nieuws/254526/corsairs-shift-crystal-voeding-met-doorzichtige-zijpanelen-kost-290-euro.html#reacties</comments>
-  </item>
-  <item>
-    <title>Axelera's Titania-chip werkt met Lpddr-geheugen en past in bestaande datacenters</title>
-    <link>https://tweakers.net/nieuws/254518/axeleras-titania-chip-werkt-met-lpddr-geheugen-en-past-in-bestaande-datacenters.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254518</guid>
-    <pubDate>Fri, 13 Nov 2026 19:37:49 +0100</pubDate>
-    <description>De Nederlandse AI-start-up Axelera heeft de specificaties bekendgemaakt van zijn AI-chiplet Titania. Die chip is gemaakt zodat gpu's in bestaande datacenterracks met luchtkoeling kunnen worden gezet, zonder dat speciale vloeistofkoeling nodig is. De chip gebruikt verder Lpddr6-geheugen in plaats van HBM, terwijl dat laatste juist gangbaarder is voor AI-systemen.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Videokaarten</category>
-    <comments>https://tweakers.net/nieuws/254518/axeleras-titania-chip-werkt-met-lpddr-geheugen-en-past-in-bestaande-datacenters.html#reacties</comments>
-  </item>
-  <item>
-    <title>Google geeft bedrijven korter de tijd om bugs te fixen vanwege AI</title>
-    <link>https://tweakers.net/nieuws/254520/google-geeft-bedrijven-korter-de-tijd-om-bugs-te-fixen-vanwege-ai.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254520</guid>
-    <pubDate>Fri, 13 Nov 2026 18:45:41 +0100</pubDate>
-    <description>Google gaat de termijn verkorten waarbinnen bedrijven aangedragen bugs mogen repareren. Googles responsibledisclosurebeleid gaat nu uit van maximaal 120 dagen, maar dat gaat in stappen naar 30 dagen. Het gaat dan om bugs die Google vindt in diensten van andere bedrijven en via responsible disclosure bij hen onder de aandacht brengt. Google noemt AI en llm's als belangrijkste reden om de termijn te verkleinen.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254520/google-geeft-bedrijven-korter-de-tijd-om-bugs-te-fixen-vanwege-ai.html#reacties</comments>
-  </item>
-  <item>
-    <title>Humble Bundle zet vorm van 2fa weer terug na kritiek op 'gevibecodede nieuwe UI'</title>
-    <link>https://tweakers.net/nieuws/254516/humble-bundle-zet-vorm-van-2fa-weer-terug-na-kritiek-op-gevibecodede-nieuwe-ui.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254516</guid>
-    <pubDate>Fri, 13 Nov 2026 17:36:35 +0100</pubDate>
-    <description>De digitale winkel Humble Bundle heeft na kritiek toch weer een vorm van tweetrapsauthenticatie toegevoegd. Eerder deze week ging de winkel volledig op de schop, wat volgens critici geen verbetering was. Daarbij werd tweetrapsauthenticatie juist verwijderd. Inmiddels vraagt Humble Bundle om e-mailverificatie, maar inloggen met authenticatieapps of sleutels is niet mogelijk.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254516/humble-bundle-zet-vorm-van-2fa-weer-terug-na-kritiek-op-gevibecodede-nieuwe-ui.html#reacties</comments>
-  </item>
-  <item>
-    <title>Belgen krijgen langere garantie op gerepareerde producten</title>
-    <link>https://tweakers.net/nieuws/254514/belgen-krijgen-langere-garantie-op-gerepareerde-producten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254514</guid>
-    <pubDate>Fri, 13 Nov 2026 17:06:51 +0100</pubDate>
-    <description>Belgen krijgen vanaf volgend jaar meer rechten bij reparatie en garantie. Het Belgische parlement heeft een wet goedgekeurd die de Europese Right to Repair-richtlijn implementeert. Dat moest eigenlijk al deze zomer gebeuren. In Nederland is die richtlijn nog steeds niet doorgevoerd.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / IT Pro / Economie en maatschappij</category>
-    <comments>https://tweakers.net/nieuws/254514/belgen-krijgen-langere-garantie-op-gerepareerde-producten.html#reacties</comments>
-  </item>
-  <item>
-    <title>Versio-klanten kunnen sites al weken niet beheren, nog geen oplossing in zicht</title>
-    <link>https://tweakers.net/nieuws/254506/versio-klanten-kunnen-sites-al-weken-niet-beheren-nog-geen-oplossing-in-zicht.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254506</guid>
-    <pubDate>Fri, 13 Nov 2026 16:27:01 +0100</pubDate>
-    <description>Klanten van Versio kunnen na bijna twee maanden in veel gevallen nog steeds hun domeinen niet zelf beheren. De hostingprovider is bezig met het upgraden van de beheerdersomgeving, maar dat duurt al weken. Klanten moeten hun beheer regelen via de klantenservice, maar krijgen daar regelmatig pas na dagen antwoord.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Servers</category>
-    <comments>https://tweakers.net/nieuws/254506/versio-klanten-kunnen-sites-al-weken-niet-beheren-nog-geen-oplossing-in-zicht.html#reacties</comments>
-  </item>
-  <item>
-    <title>Tien jaar na NotPetya is Maersk opnieuw slachtoffer van ransomwareaanval</title>
-    <link>https://tweakers.net/nieuws/254512/tien-jaar-na-notpetya-is-maersk-opnieuw-slachtoffer-van-ransomwareaanval.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254512</guid>
-    <pubDate>Fri, 13 Nov 2026 16:02:57 +0100</pubDate>
-    <description>Transportgigant Maersk is getroffen door een ransomwareaanval. Hackers zijn de systemen van het bedrijf binnengedrongen en hebben gegevens gestolen, al lijken daar vooralsnog geen gevoelige gegevens bij te zitten. Ook heeft de aanval geen impact op de logistiek, zegt het bedrijf. Maersk was in 2017 ook een van de grootste slachtoffers van NotPetya. Dat was een van de eerste grote, notoir destructieve ransomwarevarianten.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254512/tien-jaar-na-notpetya-is-maersk-opnieuw-slachtoffer-van-ransomwareaanval.html#reacties</comments>
-  </item>
-  <item>
-    <title>'SpaceX kondigt mogelijk in december fusie met Tesla aan'</title>
-    <link>https://tweakers.net/nieuws/254510/spacex-kondigt-mogelijk-in-december-fusie-met-tesla-aan.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254510</guid>
-    <pubDate>Fri, 13 Nov 2026 15:21:44 +0100</pubDate>
-    <description>SpaceX en Tesla Inc. boeken vooruitgang in de onderhandelingen over een fusie, meldt Bloomberg. Volgens bronnen van het persbureau kondigen de twee bedrijven mogelijk al in december een overeenkomst aan.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254510/spacex-kondigt-mogelijk-in-december-fusie-met-tesla-aan.html#reacties</comments>
-  </item>
-  <item>
-    <title>Purism werkt aan nieuwe versie van PureOS-telefoon Librem 5 met RISC-V-soc</title>
-    <link>https://tweakers.net/nieuws/254502/purism-werkt-aan-nieuwe-versie-van-pureos-telefoon-librem-5-met-risc-v-soc.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254502</guid>
-    <pubDate>Fri, 13 Nov 2026 15:11:06 +0100</pubDate>
-    <description>Purism is van plan om een nieuwe telefoon te maken. Het gaat om een nieuwe versie van de Librem 5, die op een RISC-V-processor moet draaien. Op de Librem 5 v2 moet net als op het eerdere model PureOS draaien. Purisms eerdere crowdfundingcampagne was geen succes. Het bedrijf leverde toen veel later dan het beloofde.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254502/purism-werkt-aan-nieuwe-versie-van-pureos-telefoon-librem-5-met-risc-v-soc.html#reacties</comments>
-  </item>
-  <item>
-    <title>Hackers stelen sleutels uit 1835 GitHub-repo's met gestolen inloggegevens</title>
-    <link>https://tweakers.net/nieuws/254452/hackers-stelen-sleutels-uit-1835-github-repos-met-gestolen-inloggegevens.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254452</guid>
-    <pubDate>Fri, 13 Nov 2026 15:01:33 +0100</pubDate>
-    <description>Hackers hebben met gestolen inloggegevens van GitHub-accounts van ontwikkelaars ingebroken op repository's om wachtwoorden en api-sleutels te stelen uit GitHub-projecten. Ze stalen gegevens van minimaal 1835 GitHub-repository's.</description>
-    <dc:creator>Lumen Heijdendael</dc:creator>
-    <category>Nieuws / IT Pro / Software development</category>
-    <comments>https://tweakers.net/nieuws/254452/hackers-stelen-sleutels-uit-1835-github-repos-met-gestolen-inloggegevens.html#reacties</comments>
-  </item>
-  <item>
-    <title>Achtergrond - Jensen Huang weg bij Nvidia: hoe kwam het zover en wie kan hem opvolgen?</title>
-    <link>https://tweakers.net/reviews/15604/jensen-huang-weg-bij-nvidia-hoe-kwam-het-zover-en-wie-kan-hem-opvolgen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15604</guid>
-    <pubDate>Fri, 13 Nov 2026 15:00:00 +0100</pubDate>
-    <description>Jensen Huang stapt op als Nvidia-ceo, nadat meerdere schandalen aan het licht kwamen. Hoe moet het verder met het grootste chipbedrijf ter wereld?</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Achtergrond / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/reviews/15604/jensen-huang-weg-bij-nvidia-hoe-kwam-het-zover-en-wie-kan-hem-opvolgen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Google introduceert goedkoper AI-model Gemini 4 Hydrogen als vervanger van Flash</title>
-    <link>https://tweakers.net/nieuws/254496/google-introduceert-goedkoper-ai-model-gemini-4-hydrogen-als-vervanger-van-flash.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254496</guid>
-    <pubDate>Fri, 13 Nov 2026 14:15:27 +0100</pubDate>
-    <description>Google heeft het AI-model Gemini 4 Hydrogen uitgebracht. Dat is goedkoper dan de eerder uitgebrachte Carbon- en Argon-modellen. Hydrogen vervangt Gemini 3.8 Flash. Het AI-model is beschikbaar voor alle betalende gebruikers in onder meer de Gemini-app en Google AI Studio.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/254496/google-introduceert-goedkoper-ai-model-gemini-4-hydrogen-als-vervanger-van-flash.html#reacties</comments>
-  </item>
-  <item>
-    <title>CNN: geen doorslaggevend bewijs dat Alice Huang Chinese spion is</title>
-    <link>https://tweakers.net/nieuws/254498/cnn-geen-doorslaggevend-bewijs-dat-alice-huang-chinese-spion-is.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254498</guid>
-    <pubDate>Fri, 13 Nov 2026 12:54:53 +0100</pubDate>
-    <description>Er is nog geen doorslaggevend bewijs gevonden dat Alice Huang een spion was voor de Chinese overheid. Dat melden bronnen van Amerikaanse veiligheidsdiensten aan CNN. Mede door de affaire met Alice Huang besloot Jensen Huang (geen familie) af te treden als ceo van Nvidia.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Computers / Videokaarten</category>
-    <comments>https://tweakers.net/nieuws/254498/cnn-geen-doorslaggevend-bewijs-dat-alice-huang-chinese-spion-is.html#reacties</comments>
-  </item>
-  <item>
-    <title>Claude heeft storing: gebruikers hebben moeite met inloggen - update</title>
-    <link>https://tweakers.net/nieuws/254500/claude-heeft-storing-gebruikers-hebben-moeite-met-inloggen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254500</guid>
-    <pubDate>Fri, 13 Nov 2026 12:07:10 +0100</pubDate>
-    <description>Sommige diensten van AI-chatbot Claude zijn vrijdagochtend deels of helemaal niet beschikbaar. Gebruikers hebben problemen met het inloggen bij Claude.ai en Claude Code. Hoe de problemen zijn ontstaan, is niet bekend.</description>
-    <dc:creator>Lumen Heijdendael</dc:creator>
-    <category>Nieuws / IT Pro / Economie en maatschappij</category>
-    <comments>https://tweakers.net/nieuws/254500/claude-heeft-storing-gebruikers-hebben-moeite-met-inloggen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Ontwikkelaar MachineGames werkt aan Wolfenstein 3</title>
-    <link>https://tweakers.net/nieuws/254494/ontwikkelaar-machinegames-werkt-aan-wolfenstein-3.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254494</guid>
-    <pubDate>Fri, 13 Nov 2026 10:35:49 +0100</pubDate>
-    <description>MachineGames ontwikkelt een nieuwe Wolfenstein-game. Dat bevestigt XBOX-ceo Asha Sharma in een bericht op X. Het is niet bekend wanneer het spel uitkomt. MachineGames ontwikkelde verschillende eerdere Wolfenstein-games.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254494/ontwikkelaar-machinegames-werkt-aan-wolfenstein-3.html#reacties</comments>
-  </item>
-  <item>
-    <title>Microsoft heeft nog steeds last van storing, geen aanwijzingen voor cyberaanval</title>
-    <link>https://tweakers.net/nieuws/254492/microsoft-heeft-nog-steeds-last-van-storing-geen-aanwijzingen-voor-cyberaanval.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254492</guid>
-    <pubDate>Fri, 13 Nov 2026 09:46:25 +0100</pubDate>
-    <description>Microsoft heeft nog steeds last van een storing. Daardoor zijn verschillende diensten van het bedrijf onbereikbaar. Het gaat onder meer om diverse versies van Microsoft 365, Outlook en Microsoft Teams. Volgens Microsoft is er waarschijnlijk geen sprake van een cyberaanval.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/254492/microsoft-heeft-nog-steeds-last-van-storing-geen-aanwijzingen-voor-cyberaanval.html#reacties</comments>
-  </item>
-  <item>
-    <title>AI laat Poolse Geralt na beroerte stemacteur weer klinken als in Witcher 3</title>
-    <link>https://tweakers.net/nieuws/254490/ai-laat-poolse-geralt-na-beroerte-stemacteur-weer-klinken-als-in-witcher-3.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254490</guid>
-    <pubDate>Fri, 13 Nov 2026 09:31:14 +0100</pubDate>
-    <description>Ontwikkelaar CD Projekt RED past de Poolse stem van Geralt met AI aan in de Songs of the Past-uitbreiding van The Witcher 3, meldt Game File. Dat doet de studio omdat stemacteur Jacek Rozenek in 2019 een beroerte had gehad. Daardoor was zijn stem veranderd.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254490/ai-laat-poolse-geralt-na-beroerte-stemacteur-weer-klinken-als-in-witcher-3.html#reacties</comments>
-  </item>
-  <item>
-    <title>Google brengt Gemini-bril met Samsung-hardware uit vanaf 395 dollar</title>
-    <link>https://tweakers.net/nieuws/254488/google-brengt-gemini-bril-met-samsung-hardware-uit-vanaf-395-dollar.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254488</guid>
-    <pubDate>Fri, 13 Nov 2026 08:31:29 +0100</pubDate>
-    <description>Google heeft zijn nieuwe slimme brillen aangekondigd. De fabrikant gebruikt designs van Warby Parker en Gentle Monster en hardware van Samsung. De brillen zijn nu voor te bestellen en kosten minimaal 395 dollar. De levering begint op 10 december. Het is niet bekend wanneer de apparaten naar Europa komen.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartglasses</category>
-    <comments>https://tweakers.net/nieuws/254488/google-brengt-gemini-bril-met-samsung-hardware-uit-vanaf-395-dollar.html#reacties</comments>
   </item>
 </channel>
 </rss>

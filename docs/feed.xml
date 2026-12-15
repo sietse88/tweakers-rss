@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 14 Dec 2026 10:41:15 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 08:01:57 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,196 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>OpenAI laat Skydive-agent computer van gebruiker met hoge snelheid bedienen</title>
+    <link>https://tweakers.net/nieuws/255636/openai-laat-skydive-agent-computer-van-gebruiker-met-hoge-snelheid-bedienen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255636</guid>
+    <pubDate>Tue, 15 Dec 2026 08:09:29 +0100</pubDate>
+    <description>OpenAI komt met een nieuwe functie waarmee ChatGPT veel sneller computertaken zou kunnen uitvoeren. De Skydive-agent bedient de computer van de gebruiker. Daarbij kan hij onder meer apps gebruiken, boodschappen bestellen en e-mails schrijven.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Websites en community's</category>
+    <comments>https://tweakers.net/nieuws/255636/openai-laat-skydive-agent-computer-van-gebruiker-met-hoge-snelheid-bedienen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Interview - Een achtbaan van 10²²⁷ jaar: Marcel Vos haalt alles uit RollerCoaster Tycoon</title>
+    <link>https://tweakers.net/reviews/15398/een-achtbaan-van-10227-jaar-marcel-vos-haalt-alles-uit-rollercoaster-tycoon.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15398</guid>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+    <description>Marcel Vos is de onbetwiste koning onder de RollerCoaster Tycoon-spelers. Niemand weet zoveel van het spel als hij. Tweakers sprak hem daarover.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Interview / Gaming / Games</category>
+    <comments>https://tweakers.net/reviews/15398/een-achtbaan-van-10227-jaar-marcel-vos-haalt-alles-uit-rollercoaster-tycoon.html#reacties</comments>
+  </item>
+  <item>
+    <title>Apple stelt omstreden luisterfuncties voor Apple Watch uit</title>
+    <link>https://tweakers.net/nieuws/255634/apple-stelt-omstreden-luisterfuncties-voor-apple-watch-uit.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255634</guid>
+    <pubDate>Mon, 14 Dec 2026 20:59:00 +0100</pubDate>
+    <description>Apple heeft de release van de omstreden audiofuncties Siri Recap en Live Rewind voor de nieuwste modellen van zijn Apple Watch uitgesteld. De functies zaten al in de bèta, maar ontbreken in de stabiele versie van watchOS 27.3.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartwatches</category>
+    <comments>https://tweakers.net/nieuws/255634/apple-stelt-omstreden-luisterfuncties-voor-apple-watch-uit.html#reacties</comments>
+  </item>
+  <item>
+    <title>Disney+ krijgt vanaf deze week ingebouwde TikTok-video's</title>
+    <link>https://tweakers.net/nieuws/255632/disney+-krijgt-vanaf-deze-week-ingebouwde-tiktok-videos.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255632</guid>
+    <pubDate>Mon, 14 Dec 2026 20:08:17 +0100</pubDate>
+    <description>Disney+ krijgt vanaf deze week een tabblad met TikTok-video's. De video's, die in de app Verts heten, kort voor verticale video's, komen voort uit een contract met TikTok om ze uit te wisselen.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Beeld en geluid / Audio</category>
+    <comments>https://tweakers.net/nieuws/255632/disney+-krijgt-vanaf-deze-week-ingebouwde-tiktok-videos.html#reacties</comments>
+  </item>
+  <item>
+    <title>Oordoppenmerk Alpine stelt klanten op de hoogte van lekken fysieke adressen</title>
+    <link>https://tweakers.net/nieuws/255630/oordoppenmerk-alpine-stelt-klanten-op-de-hoogte-van-lekken-fysieke-adressen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255630</guid>
+    <pubDate>Mon, 14 Dec 2026 19:49:27 +0100</pubDate>
+    <description>De fysieke adressen van klanten van oordoppenmerk Alpine zijn uitgelekt. Dat gebeurde door een hack bij Triple Whale. Alpine gaf Triple Whale toegang tot het klantenbestand voor analyse van gedrag in de eigen webshop.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / IT Pro / Privacy</category>
+    <comments>https://tweakers.net/nieuws/255630/oordoppenmerk-alpine-stelt-klanten-op-de-hoogte-van-lekken-fysieke-adressen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Nederlandse politie haalt hoster voor ransomwarebendes offline</title>
+    <link>https://tweakers.net/nieuws/255628/nederlandse-politie-haalt-hoster-voor-ransomwarebendes-offline.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255628</guid>
+    <pubDate>Mon, 14 Dec 2026 19:37:38 +0100</pubDate>
+    <description>De Nederlandse politie heeft m00nservice, een bulletproof hostingprovider offline gehaald. De agenten namen twaalf servers in beslag. Het maakte deel uit van een grote internationale politieactie tegen Akira, een van de 's werelds grootste ransomwarebendes.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255628/nederlandse-politie-haalt-hoster-voor-ransomwarebendes-offline.html#reacties</comments>
+  </item>
+  <item>
+    <title>Gerucht: Apple werkt aan nieuwe manieren van multitasken voor iPhones</title>
+    <link>https://tweakers.net/nieuws/255624/gerucht-apple-werkt-aan-nieuwe-manieren-van-multitasken-voor-iphones.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255624</guid>
+    <pubDate>Mon, 14 Dec 2026 19:01:00 +0100</pubDate>
+    <description>Apple zou werken aan nieuwe manieren van multitasken voor iPhones. Dat schrijft financieel persbureau Bloomberg. De vernieuwingen zouden volgend najaar met iOS 28 verschijnen. Wat er gaat veranderen, is onbekend.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255624/gerucht-apple-werkt-aan-nieuwe-manieren-van-multitasken-voor-iphones.html#reacties</comments>
+  </item>
+  <item>
+    <title>Google Gemini Live laat gebruikers typen naast praten</title>
+    <link>https://tweakers.net/nieuws/255610/google-gemini-live-laat-gebruikers-typen-naast-praten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255610</guid>
+    <pubDate>Mon, 14 Dec 2026 18:11:00 +0100</pubDate>
+    <description>Google heeft een nieuwe versie van Gemini Live uitgebracht, de functie om te praten met de AI-assistent. Daarmee kunnen gebruikers ook prompts typen, iets dat tot nu toe niet mogelijk was.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255610/google-gemini-live-laat-gebruikers-typen-naast-praten.html#reacties</comments>
+  </item>
+  <item>
+    <title>WhatsApp krijgt functie om te bellen vanuit Google Calendar en Outlook</title>
+    <link>https://tweakers.net/nieuws/255612/whatsapp-krijgt-functie-om-te-bellen-vanuit-google-calendar-en-outlook.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255612</guid>
+    <pubDate>Mon, 14 Dec 2026 17:36:12 +0100</pubDate>
+    <description>WhatsApp krijgt een functie om te bellen vanuit Google Calendar en Microsoft Outlook. In die apps kunnen gebruikers links aanmaken en gesprekken starten. Ook kunnen gebruikers belletjes inplannen via de agenda-apps.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255612/whatsapp-krijgt-functie-om-te-bellen-vanuit-google-calendar-en-outlook.html#reacties</comments>
+  </item>
+  <item>
+    <title>Online platformen krijgen een Digitale Kijkwijzer die risico's van apps aantoont</title>
+    <link>https://tweakers.net/nieuws/255620/online-platformen-krijgen-een-digitale-kijkwijzer-die-risicos-van-apps-aantoont.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255620</guid>
+    <pubDate>Mon, 14 Dec 2026 17:02:34 +0100</pubDate>
+    <description>Sociale media en onlineplatformen krijgen in Nederland een 'Digitale Kijkwijzer'. Dat is vergelijkbaar met de Kijkwijzer die er nu al is voor televisieprogramma's en films. De Digitale Kijkwijzer gaat niet over de inhoud van platformen, maar over hun ontwerp. Zo gaat de Kijkwijzer aantonen of een platform schadelijke algoritmes gebruikt.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Internettoegang</category>
+    <comments>https://tweakers.net/nieuws/255620/online-platformen-krijgen-een-digitale-kijkwijzer-die-risicos-van-apps-aantoont.html#reacties</comments>
+  </item>
+  <item>
+    <title>Cadeaukaarten van bol, HEMA en Rituals blijven ook deze week onbruikbaar na hack</title>
+    <link>https://tweakers.net/nieuws/255602/cadeaukaarten-van-bol-hema-en-rituals-blijven-ook-deze-week-onbruikbaar-na-hack.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255602</guid>
+    <pubDate>Mon, 14 Dec 2026 16:27:50 +0100</pubDate>
+    <description>Het grote Nederlandse cadeaukaartenplatform Intersolve werkt aan herstel na de recente hack, maar verwacht dat cadeaukaarten deze week nog niet te verkopen of te verzilveren zijn. Cadeaukaarten van bol, HEMA en Rituals lopen via Intersolve, net als de Nationale Bioscoopbon en de VVV-Cadeaukaart.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
+    <comments>https://tweakers.net/nieuws/255602/cadeaukaarten-van-bol-hema-en-rituals-blijven-ook-deze-week-onbruikbaar-na-hack.html#reacties</comments>
+  </item>
+  <item>
+    <title>Microsoft 365 heeft storing waardoor Teams en OneDrive slecht bereikbaar zijn</title>
+    <link>https://tweakers.net/nieuws/255608/microsoft-365-heeft-storing-waardoor-teams-en-onedrive-slecht-bereikbaar-zijn.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255608</guid>
+    <pubDate>Mon, 14 Dec 2026 16:20:01 +0100</pubDate>
+    <description>Microsoft 365 heeft opnieuw last van een storing, vooral in Europa. Gebruikers en beheerders melden dat ze moeite hebben om bepaalde diensten te bereiken, waaronder de beheerdersomgeving, SharePoint, Teams en OneDrive.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Internettoegang</category>
+    <comments>https://tweakers.net/nieuws/255608/microsoft-365-heeft-storing-waardoor-teams-en-onedrive-slecht-bereikbaar-zijn.html#reacties</comments>
+  </item>
+  <item>
+    <title>Rijkswaterstaat is videokaarten kwijt ter waarde van 165.000 euro</title>
+    <link>https://tweakers.net/nieuws/255606/rijkswaterstaat-is-videokaarten-kwijt-ter-waarde-van-165000-euro.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255606</guid>
+    <pubDate>Mon, 14 Dec 2026 16:09:35 +0100</pubDate>
+    <description>Het Nederlandse ministerie van Infrastructuur en Waterstaat doet aangifte omdat er videokaarten ter waarde van 165.000 euro zijn verdwenen. Dat gebeurde bij Rijkswaterstaat. Het is onduidelijk wat er gebeurd is.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255606/rijkswaterstaat-is-videokaarten-kwijt-ter-waarde-van-165000-euro.html#reacties</comments>
+  </item>
+  <item>
+    <title>Seagate verkoopt hele productiecapaciteit van 2027, waarmee prijzen hoog blijven</title>
+    <link>https://tweakers.net/nieuws/255598/seagate-verkoopt-hele-productiecapaciteit-van-2027-waarmee-prijzen-hoog-blijven.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255598</guid>
+    <pubDate>Mon, 14 Dec 2026 16:02:18 +0100</pubDate>
+    <description>Seagate heeft al zijn productiecapaciteit voor harde schijven voor het hele volgende jaar al verkocht, zegt het bedrijf. Het kleine aantal restpartijen dat het bedrijf nog heeft, loopt ook op in prijs. Daarmee lijkt in ieder geval de prijs van opslagcapaciteit voorlopig nog niet te dalen, ondanks eerdere signalen dat de AI-markt afzwakt en hardwareprijzen omlaag zouden kunnen gaan.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Interne harde schijven</category>
+    <comments>https://tweakers.net/nieuws/255598/seagate-verkoopt-hele-productiecapaciteit-van-2027-waarmee-prijzen-hoog-blijven.html#reacties</comments>
+  </item>
+  <item>
+    <title>Bij hack op leverancier van Wizz Air zijn ook gehashte wachtwoorden gestolen</title>
+    <link>https://tweakers.net/nieuws/255596/bij-hack-op-leverancier-van-wizz-air-zijn-ook-gehashte-wachtwoorden-gestolen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255596</guid>
+    <pubDate>Mon, 14 Dec 2026 15:11:41 +0100</pubDate>
+    <description>Bij een hack op budgetluchtvaartmaatschappij Wizz Air zijn toch wachtwoorden gestolen. Het bedrijf werd vorige week gehackt. Eerder zei Wizz Air dat wachtwoorden veilig waren, maar nu meldt de luchtvaartmaatschappij aan klanten dat gehashte wachtwoorden zijn buitgemaakt. Hoe die waren beveiligd, is niet bekend.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255596/bij-hack-op-leverancier-van-wizz-air-zijn-ook-gehashte-wachtwoorden-gestolen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Britse premier: Rusland zat ‘bijna zeker’ achter hack op energiesector</title>
+    <link>https://tweakers.net/nieuws/255582/britse-premier-rusland-zat-bijna-zeker-achter-hack-op-energiesector.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255582</guid>
+    <pubDate>Mon, 14 Dec 2026 14:52:18 +0100</pubDate>
+    <description>De Britse premier Andy Burnham stelt dat het 'bijna zeker' is dat Rusland achter de cyberaanval zit die afgelopen zomer de energiesector in zijn land raakte. Eenheid 16 van de Russische Federale Veiligheidsdienst (FSB) zou de dader zijn. Eind 2025 zou deze Russische hackgroep het stroomnet in Polen hebben aangevallen.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Marktontwikkelingen</category>
+    <comments>https://tweakers.net/nieuws/255582/britse-premier-rusland-zat-bijna-zeker-achter-hack-op-energiesector.html#reacties</comments>
+  </item>
+  <item>
+    <title>Amsterdam wil verder met Nextcloud-proef, maar ziet nog potentiële obstakels</title>
+    <link>https://tweakers.net/nieuws/255594/amsterdam-wil-verder-met-nextcloud-proef-maar-ziet-nog-potentiele-obstakels.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255594</guid>
+    <pubDate>Mon, 14 Dec 2026 13:06:34 +0100</pubDate>
+    <description>De gemeente Amsterdam breidt een proef met Nextcloud uit. Het afgelopen jaar deden zo'n dertig ambtenaren mee aan een proef om te kijken of Nextcloud Microsoft 365 kon vervangen. Die proef breidt de gemeente nu uit naar 250 ambtenaren. Een voorlopige conclusie is dat Nextcloud alleen een geschikt alternatief is als gebruikers geen geavanceerde functies nodig hebben.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Officesoftware en suites</category>
+    <comments>https://tweakers.net/nieuws/255594/amsterdam-wil-verder-met-nextcloud-proef-maar-ziet-nog-potentiele-obstakels.html#reacties</comments>
+  </item>
+  <item>
+    <title>Hackers stelen toch medische gegevens bij epilepsie- en slaapcentrum SEIN</title>
+    <link>https://tweakers.net/nieuws/255590/hackers-stelen-toch-medische-gegevens-bij-epilepsie-en-slaapcentrum-sein.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255590</guid>
+    <pubDate>Mon, 14 Dec 2026 13:01:33 +0100</pubDate>
+    <description>Bij de hackaanval op epilepsie- en slaapcentrum SEIN zijn toch medische gegevens van patiënten en bewoners gekopieerd. Dit laat het expertisecentrum weten in een update over het forensische onderzoek naar de datadiefstal die begin december plaatsvond.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
+    <comments>https://tweakers.net/nieuws/255590/hackers-stelen-toch-medische-gegevens-bij-epilepsie-en-slaapcentrum-sein.html#reacties</comments>
+  </item>
+  <item>
+    <title>Microsoft draait XBOX-bans terug die het oplegde voor GTA VI-achievement</title>
+    <link>https://tweakers.net/nieuws/255586/microsoft-draait-xbox-bans-terug-die-het-oplegde-voor-gta-vi-achievement.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255586</guid>
+    <pubDate>Mon, 14 Dec 2026 11:59:37 +0100</pubDate>
+    <description>Microsoft maakt zijn automatisch opgelegde schorsingen voor XBOX-gamers die een achievement in GTA VI met in de naam 'vulgair taalgebruik' behaalden ongedaan. De naam van die achievement werd automatisch gedeeld in de activiteitenfeed van gamers, waar Microsofts contentmoderatie op aansloeg.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255586/microsoft-draait-xbox-bans-terug-die-het-oplegde-voor-gta-vi-achievement.html#reacties</comments>
+  </item>
   <item>
     <title>Alfaversie van Linux-nieuwkomer Gravity draait op M4-Macs en MacBook Neo</title>
     <link>https://tweakers.net/nieuws/255578/alfaversie-van-linux-nieuwkomer-gravity-draait-op-m4-macs-en-macbook-neo.html</link>
@@ -26,24 +216,24 @@
     <comments>https://tweakers.net/nieuws/255578/alfaversie-van-linux-nieuwkomer-gravity-draait-op-m4-macs-en-macbook-neo.html#reacties</comments>
   </item>
   <item>
-    <title>DigiD is door storing 'gedeeltelijk niet beschikbaar'</title>
+    <title>DigiD is door storing 'gedeeltelijk niet beschikbaar' - update</title>
     <link>https://tweakers.net/nieuws/255588/digid-is-door-storing-gedeeltelijk-niet-beschikbaar.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255588</guid>
     <pubDate>Mon, 14 Dec 2026 09:43:22 +0100</pubDate>
-    <description>DigiD-gebruikers hebben last van een storing waardoor de dienst 'gedeeltelijk niet beschikbaar' is. Dit meldt DigiD-beheerder Logius. De storing begon maandagochtend om 8.20 uur en volgt op de release van een nieuwe versie in de nacht van zondag op maandag.</description>
+    <description>DigiD-gebruikers hadden maandagochtend 14 december last van een storing waardoor de dienst 'gedeeltelijk niet beschikbaar' was. Dit meldde DigiD-beheerder Logius. De storing volgde op de release van een nieuwe versie in de nacht van zondag op maandag.</description>
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
     <comments>https://tweakers.net/nieuws/255588/digid-is-door-storing-gedeeltelijk-niet-beschikbaar.html#reacties</comments>
   </item>
   <item>
-    <title>NPO schrapt live-tv doorspoelen uit NPO Start-app voor Android - update</title>
-    <link>https://tweakers.net/nieuws/255584/npo-schrapt-live-tv-doorspoelen-uit-npo-start-app-voor-android.html</link>
+    <title>NPO Start-app verloor door bug doorspoelen van live-tv op Android - update</title>
+    <link>https://tweakers.net/nieuws/255584/npo-start-app-verloor-door-bug-doorspoelen-van-live-tv-op-android.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255584</guid>
     <pubDate>Mon, 14 Dec 2026 09:06:46 +0100</pubDate>
-    <description>De NPO laat gebruikers van NPO Start niet langer vooruit- en achteruitspoelen als ze live naar tv kijken via die app voor Android. Bij content die niet live is, kan dit nog wel. Dit melden tweakers op het forum en de redactie van Tweakers ziet dit zelf ook.</description>
+    <description>De NPO Start-app liet gebruikers niet langer vooruit- en achteruitspoelen als ze live naar tv kijken via die app voor Android. Bij content die niet live is, kon dit nog wel. Dit melden tweakers op het forum en de redactie van Tweakers ziet dit zelf ook. De NPO meldt aan Tweakers dat het nu is hersteld.</description>
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / IT Pro / Marktontwikkelingen</category>
-    <comments>https://tweakers.net/nieuws/255584/npo-schrapt-live-tv-doorspoelen-uit-npo-start-app-voor-android.html#reacties</comments>
+    <comments>https://tweakers.net/nieuws/255584/npo-start-app-verloor-door-bug-doorspoelen-van-live-tv-op-android.html#reacties</comments>
   </item>
   <item>
     <title>Wereldwijde storing trof WhatsApp, Instagram en Facebook - update</title>
@@ -4785,46 +4975,6 @@
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / IT Pro / E-commerce</category>
     <comments>https://tweakers.net/nieuws/254546/bright-punt-nl-vi-punt-nl-en-andere-websites-verspreidden-iphone-malware-via-advertenties.html#reacties</comments>
-  </item>
-  <item>
-    <title>Achtergrond - 25 jaar XBOX: van geliefde underdog naar wankelend zorgenkind</title>
-    <link>https://tweakers.net/reviews/15566/25-jaar-xbox-van-geliefde-underdog-naar-wankelend-zorgenkind.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15566</guid>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 +0100</pubDate>
-    <description>XBOX is 25 jaar oud. Het consolemerk deed het bij vlagen goed, maar kon nooit écht Sony naar de kroon steken. De toekomst van XBOX is bovendien onzeker.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Achtergrond / Gaming / Consoles</category>
-    <comments>https://tweakers.net/reviews/15566/25-jaar-xbox-van-geliefde-underdog-naar-wankelend-zorgenkind.html#reacties</comments>
-  </item>
-  <item>
-    <title>Rocket Lab haalt in 9 jaar belangrijke mijlpaal van 100 Electron-lanceringen</title>
-    <link>https://tweakers.net/nieuws/254536/rocket-lab-haalt-in-9-jaar-belangrijke-mijlpaal-van-100-electron-lanceringen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254536</guid>
-    <pubDate>Sat, 14 Nov 2026 12:41:59 +0100</pubDate>
-    <description>Rocket Lab heeft voor de honderdste keer een Electron-raket gelanceerd. Het bedrijf lanceerde op zaterdagochtend een raket vanaf zijn eigen lanceerplatform in Nieuw-Zeeland, waarmee het het record behaalde. De eerste Electron ging in 2017 omhoog.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / IT Pro / Wetenschap</category>
-    <comments>https://tweakers.net/nieuws/254536/rocket-lab-haalt-in-9-jaar-belangrijke-mijlpaal-van-100-electron-lanceringen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Astro Bot is de eerste PlayStation-exclusive die een modder naar de pc brengt</title>
-    <link>https://tweakers.net/nieuws/254542/astro-bot-is-de-eerste-playstation-exclusive-die-een-modder-naar-de-pc-brengt.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254542</guid>
-    <pubDate>Sat, 14 Nov 2026 12:25:58 +0100</pubDate>
-    <description>Een gamemodder heeft Astro Bot weten te porten naar de pc. Het is voor het eerst dat een exclusive voor de PlayStation naar de pc komt. De maker heeft in een repo een tool gemaakt waarmee spelers een .exe-bestand kunnen maken, maar de gamebestanden zitten niet in de repo. De game haalt op de pc stabiel 40fps, maar met frame generation kan de framerate hoger worden.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254542/astro-bot-is-de-eerste-playstation-exclusive-die-een-modder-naar-de-pc-brengt.html#reacties</comments>
-  </item>
-  <item>
-    <title>In 2026 werden al meer dan twee keer zoveel CVE-bugs geregistreerd als in 2025</title>
-    <link>https://tweakers.net/nieuws/254534/in-2026-werden-al-meer-dan-twee-keer-zoveel-cve-bugs-geregistreerd-als-in-2025.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254534</guid>
-    <pubDate>Sat, 14 Nov 2026 11:43:29 +0100</pubDate>
-    <description>Er zijn in 2026 al meer dan 100.000 bugs geregistreerd met een CVE-nummer, stelt securitybedrijf VulnCheck. Dat zijn er meer dan twee keer zoveel als in heel 2025. Dat komt voornamelijk door kunstmatige intelligentie, die in rap tempo nieuwe kwetsbaarheden vindt.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254534/in-2026-werden-al-meer-dan-twee-keer-zoveel-cve-bugs-geregistreerd-als-in-2025.html#reacties</comments>
   </item>
 </channel>
 </rss>

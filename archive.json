@@ -106,39 +106,6 @@
   "pubDate": "Mon, 16 Nov 2026 07:00:00 +0100",
   "title": "Zonnestroomboiler Nymo krijgt app om te sturen op dynamische energieprijzen"
  },
- "https://tweakers.net/nieuws/254534": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / Computers / Beveiliging en antivirus",
-  "comments": "https://tweakers.net/nieuws/254534/in-2026-werden-al-meer-dan-twee-keer-zoveel-cve-bugs-geregistreerd-als-in-2025.html#reacties",
-  "description": "Er zijn in 2026 al meer dan 100.000 bugs geregistreerd met een CVE-nummer, stelt securitybedrijf VulnCheck. Dat zijn er meer dan twee keer zoveel als in heel 2025. Dat komt voornamelijk door kunstmatige intelligentie, die in rap tempo nieuwe kwetsbaarheden vindt.",
-  "first": "Sat, 14 Nov 2026 10:54:54 +0000",
-  "guid": "https://tweakers.net/nieuws/254534",
-  "link": "https://tweakers.net/nieuws/254534/in-2026-werden-al-meer-dan-twee-keer-zoveel-cve-bugs-geregistreerd-als-in-2025.html",
-  "pubDate": "Sat, 14 Nov 2026 11:43:29 +0100",
-  "title": "In 2026 werden al meer dan twee keer zoveel CVE-bugs geregistreerd als in 2025"
- },
- "https://tweakers.net/nieuws/254536": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / IT Pro / Wetenschap",
-  "comments": "https://tweakers.net/nieuws/254536/rocket-lab-haalt-in-9-jaar-belangrijke-mijlpaal-van-100-electron-lanceringen.html#reacties",
-  "description": "Rocket Lab heeft voor de honderdste keer een Electron-raket gelanceerd. Het bedrijf lanceerde op zaterdagochtend een raket vanaf zijn eigen lanceerplatform in Nieuw-Zeeland, waarmee het het record behaalde. De eerste Electron ging in 2017 omhoog.",
-  "first": "Sat, 14 Nov 2026 11:55:09 +0000",
-  "guid": "https://tweakers.net/nieuws/254536",
-  "link": "https://tweakers.net/nieuws/254536/rocket-lab-haalt-in-9-jaar-belangrijke-mijlpaal-van-100-electron-lanceringen.html",
-  "pubDate": "Sat, 14 Nov 2026 12:41:59 +0100",
-  "title": "Rocket Lab haalt in 9 jaar belangrijke mijlpaal van 100 Electron-lanceringen"
- },
- "https://tweakers.net/nieuws/254542": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / Gaming / Games",
-  "comments": "https://tweakers.net/nieuws/254542/astro-bot-is-de-eerste-playstation-exclusive-die-een-modder-naar-de-pc-brengt.html#reacties",
-  "description": "Een gamemodder heeft Astro Bot weten te porten naar de pc. Het is voor het eerst dat een exclusive voor de PlayStation naar de pc komt. De maker heeft in een repo een tool gemaakt waarmee spelers een .exe-bestand kunnen maken, maar de gamebestanden zitten niet in de repo. De game haalt op de pc stabiel 40fps, maar met frame generation kan de framerate hoger worden.",
-  "first": "Sat, 14 Nov 2026 11:40:06 +0000",
-  "guid": "https://tweakers.net/nieuws/254542",
-  "link": "https://tweakers.net/nieuws/254542/astro-bot-is-de-eerste-playstation-exclusive-die-een-modder-naar-de-pc-brengt.html",
-  "pubDate": "Sat, 14 Nov 2026 12:25:58 +0100",
-  "title": "Astro Bot is de eerste PlayStation-exclusive die een modder naar de pc brengt"
- },
  "https://tweakers.net/nieuws/254546": {
   "author": "Jasper Bakker",
   "category": "Nieuws / IT Pro / E-commerce",
@@ -4713,25 +4680,215 @@
   "pubDate": "Mon, 14 Dec 2026 08:13:43 +0100",
   "title": "Wereldwijde storing trof WhatsApp, Instagram en Facebook - update"
  },
+ "https://tweakers.net/nieuws/255582": {
+  "author": "Jasper Bakker",
+  "category": "Nieuws / IT Pro / Marktontwikkelingen",
+  "comments": "https://tweakers.net/nieuws/255582/britse-premier-rusland-zat-bijna-zeker-achter-hack-op-energiesector.html#reacties",
+  "description": "De Britse premier Andy Burnham stelt dat het 'bijna zeker' is dat Rusland achter de cyberaanval zit die afgelopen zomer de energiesector in zijn land raakte. Eenheid 16 van de Russische Federale Veiligheidsdienst (FSB) zou de dader zijn. Eind 2025 zou deze Russische hackgroep het stroomnet in Polen hebben aangevallen.",
+  "guid": "https://tweakers.net/nieuws/255582",
+  "link": "https://tweakers.net/nieuws/255582/britse-premier-rusland-zat-bijna-zeker-achter-hack-op-energiesector.html",
+  "pubDate": "Mon, 14 Dec 2026 14:52:18 +0100",
+  "title": "Britse premier: Rusland zat ‘bijna zeker’ achter hack op energiesector"
+ },
  "https://tweakers.net/nieuws/255584": {
   "author": "Jasper Bakker",
   "category": "Nieuws / IT Pro / Marktontwikkelingen",
-  "comments": "https://tweakers.net/nieuws/255584/npo-schrapt-live-tv-doorspoelen-uit-npo-start-app-voor-android.html#reacties",
-  "description": "De NPO laat gebruikers van NPO Start niet langer vooruit- en achteruitspoelen als ze live naar tv kijken via die app voor Android. Bij content die niet live is, kan dit nog wel. Dit melden tweakers op het forum en de redactie van Tweakers ziet dit zelf ook.",
+  "comments": "https://tweakers.net/nieuws/255584/npo-start-app-verloor-door-bug-doorspoelen-van-live-tv-op-android.html#reacties",
+  "description": "De NPO Start-app liet gebruikers niet langer vooruit- en achteruitspoelen als ze live naar tv kijken via die app voor Android. Bij content die niet live is, kon dit nog wel. Dit melden tweakers op het forum en de redactie van Tweakers ziet dit zelf ook. De NPO meldt aan Tweakers dat het nu is hersteld.",
   "guid": "https://tweakers.net/nieuws/255584",
-  "link": "https://tweakers.net/nieuws/255584/npo-schrapt-live-tv-doorspoelen-uit-npo-start-app-voor-android.html",
+  "link": "https://tweakers.net/nieuws/255584/npo-start-app-verloor-door-bug-doorspoelen-van-live-tv-op-android.html",
   "pubDate": "Mon, 14 Dec 2026 09:06:46 +0100",
-  "title": "NPO schrapt live-tv doorspoelen uit NPO Start-app voor Android - update"
+  "title": "NPO Start-app verloor door bug doorspoelen van live-tv op Android - update"
+ },
+ "https://tweakers.net/nieuws/255586": {
+  "author": "Jasper Bakker",
+  "category": "Nieuws / Gaming / Games",
+  "comments": "https://tweakers.net/nieuws/255586/microsoft-draait-xbox-bans-terug-die-het-oplegde-voor-gta-vi-achievement.html#reacties",
+  "description": "Microsoft maakt zijn automatisch opgelegde schorsingen voor XBOX-gamers die een achievement in GTA VI met in de naam 'vulgair taalgebruik' behaalden ongedaan. De naam van die achievement werd automatisch gedeeld in de activiteitenfeed van gamers, waar Microsofts contentmoderatie op aansloeg.",
+  "guid": "https://tweakers.net/nieuws/255586",
+  "link": "https://tweakers.net/nieuws/255586/microsoft-draait-xbox-bans-terug-die-het-oplegde-voor-gta-vi-achievement.html",
+  "pubDate": "Mon, 14 Dec 2026 11:59:37 +0100",
+  "title": "Microsoft draait XBOX-bans terug die het oplegde voor GTA VI-achievement"
  },
  "https://tweakers.net/nieuws/255588": {
   "author": "Jasper Bakker",
   "category": "Nieuws / IT Pro / Netwerk en systeembeheer",
   "comments": "https://tweakers.net/nieuws/255588/digid-is-door-storing-gedeeltelijk-niet-beschikbaar.html#reacties",
-  "description": "DigiD-gebruikers hebben last van een storing waardoor de dienst 'gedeeltelijk niet beschikbaar' is. Dit meldt DigiD-beheerder Logius. De storing begon maandagochtend om 8.20 uur en volgt op de release van een nieuwe versie in de nacht van zondag op maandag.",
+  "description": "DigiD-gebruikers hadden maandagochtend 14 december last van een storing waardoor de dienst 'gedeeltelijk niet beschikbaar' was. Dit meldde DigiD-beheerder Logius. De storing volgde op de release van een nieuwe versie in de nacht van zondag op maandag.",
   "guid": "https://tweakers.net/nieuws/255588",
   "link": "https://tweakers.net/nieuws/255588/digid-is-door-storing-gedeeltelijk-niet-beschikbaar.html",
   "pubDate": "Mon, 14 Dec 2026 09:43:22 +0100",
-  "title": "DigiD is door storing 'gedeeltelijk niet beschikbaar'"
+  "title": "DigiD is door storing 'gedeeltelijk niet beschikbaar' - update"
+ },
+ "https://tweakers.net/nieuws/255590": {
+  "author": "Jasper Bakker",
+  "category": "Nieuws / IT Pro / Netwerk en systeembeheer",
+  "comments": "https://tweakers.net/nieuws/255590/hackers-stelen-toch-medische-gegevens-bij-epilepsie-en-slaapcentrum-sein.html#reacties",
+  "description": "Bij de hackaanval op epilepsie- en slaapcentrum SEIN zijn toch medische gegevens van patiënten en bewoners gekopieerd. Dit laat het expertisecentrum weten in een update over het forensische onderzoek naar de datadiefstal die begin december plaatsvond.",
+  "guid": "https://tweakers.net/nieuws/255590",
+  "link": "https://tweakers.net/nieuws/255590/hackers-stelen-toch-medische-gegevens-bij-epilepsie-en-slaapcentrum-sein.html",
+  "pubDate": "Mon, 14 Dec 2026 13:01:33 +0100",
+  "title": "Hackers stelen toch medische gegevens bij epilepsie- en slaapcentrum SEIN"
+ },
+ "https://tweakers.net/nieuws/255594": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / Computers / Officesoftware en suites",
+  "comments": "https://tweakers.net/nieuws/255594/amsterdam-wil-verder-met-nextcloud-proef-maar-ziet-nog-potentiele-obstakels.html#reacties",
+  "description": "De gemeente Amsterdam breidt een proef met Nextcloud uit. Het afgelopen jaar deden zo'n dertig ambtenaren mee aan een proef om te kijken of Nextcloud Microsoft 365 kon vervangen. Die proef breidt de gemeente nu uit naar 250 ambtenaren. Een voorlopige conclusie is dat Nextcloud alleen een geschikt alternatief is als gebruikers geen geavanceerde functies nodig hebben.",
+  "guid": "https://tweakers.net/nieuws/255594",
+  "link": "https://tweakers.net/nieuws/255594/amsterdam-wil-verder-met-nextcloud-proef-maar-ziet-nog-potentiele-obstakels.html",
+  "pubDate": "Mon, 14 Dec 2026 13:06:34 +0100",
+  "title": "Amsterdam wil verder met Nextcloud-proef, maar ziet nog potentiële obstakels"
+ },
+ "https://tweakers.net/nieuws/255596": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / Computers / Beveiliging en antivirus",
+  "comments": "https://tweakers.net/nieuws/255596/bij-hack-op-leverancier-van-wizz-air-zijn-ook-gehashte-wachtwoorden-gestolen.html#reacties",
+  "description": "Bij een hack op budgetluchtvaartmaatschappij Wizz Air zijn toch wachtwoorden gestolen. Het bedrijf werd vorige week gehackt. Eerder zei Wizz Air dat wachtwoorden veilig waren, maar nu meldt de luchtvaartmaatschappij aan klanten dat gehashte wachtwoorden zijn buitgemaakt. Hoe die waren beveiligd, is niet bekend.",
+  "guid": "https://tweakers.net/nieuws/255596",
+  "link": "https://tweakers.net/nieuws/255596/bij-hack-op-leverancier-van-wizz-air-zijn-ook-gehashte-wachtwoorden-gestolen.html",
+  "pubDate": "Mon, 14 Dec 2026 15:11:41 +0100",
+  "title": "Bij hack op leverancier van Wizz Air zijn ook gehashte wachtwoorden gestolen"
+ },
+ "https://tweakers.net/nieuws/255598": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / Computers / Interne harde schijven",
+  "comments": "https://tweakers.net/nieuws/255598/seagate-verkoopt-hele-productiecapaciteit-van-2027-waarmee-prijzen-hoog-blijven.html#reacties",
+  "description": "Seagate heeft al zijn productiecapaciteit voor harde schijven voor het hele volgende jaar al verkocht, zegt het bedrijf. Het kleine aantal restpartijen dat het bedrijf nog heeft, loopt ook op in prijs. Daarmee lijkt in ieder geval de prijs van opslagcapaciteit voorlopig nog niet te dalen, ondanks eerdere signalen dat de AI-markt afzwakt en hardwareprijzen omlaag zouden kunnen gaan.",
+  "guid": "https://tweakers.net/nieuws/255598",
+  "link": "https://tweakers.net/nieuws/255598/seagate-verkoopt-hele-productiecapaciteit-van-2027-waarmee-prijzen-hoog-blijven.html",
+  "pubDate": "Mon, 14 Dec 2026 16:02:18 +0100",
+  "title": "Seagate verkoopt hele productiecapaciteit van 2027, waarmee prijzen hoog blijven"
+ },
+ "https://tweakers.net/nieuws/255602": {
+  "author": "Jasper Bakker",
+  "category": "Nieuws / IT Pro / Netwerk en systeembeheer",
+  "comments": "https://tweakers.net/nieuws/255602/cadeaukaarten-van-bol-hema-en-rituals-blijven-ook-deze-week-onbruikbaar-na-hack.html#reacties",
+  "description": "Het grote Nederlandse cadeaukaartenplatform Intersolve werkt aan herstel na de recente hack, maar verwacht dat cadeaukaarten deze week nog niet te verkopen of te verzilveren zijn. Cadeaukaarten van bol, HEMA en Rituals lopen via Intersolve, net als de Nationale Bioscoopbon en de VVV-Cadeaukaart.",
+  "guid": "https://tweakers.net/nieuws/255602",
+  "link": "https://tweakers.net/nieuws/255602/cadeaukaarten-van-bol-hema-en-rituals-blijven-ook-deze-week-onbruikbaar-na-hack.html",
+  "pubDate": "Mon, 14 Dec 2026 16:27:50 +0100",
+  "title": "Cadeaukaarten van bol, HEMA en Rituals blijven ook deze week onbruikbaar na hack"
+ },
+ "https://tweakers.net/nieuws/255606": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / IT Pro / Politiek en recht",
+  "comments": "https://tweakers.net/nieuws/255606/rijkswaterstaat-is-videokaarten-kwijt-ter-waarde-van-165000-euro.html#reacties",
+  "description": "Het Nederlandse ministerie van Infrastructuur en Waterstaat doet aangifte omdat er videokaarten ter waarde van 165.000 euro zijn verdwenen. Dat gebeurde bij Rijkswaterstaat. Het is onduidelijk wat er gebeurd is.",
+  "guid": "https://tweakers.net/nieuws/255606",
+  "link": "https://tweakers.net/nieuws/255606/rijkswaterstaat-is-videokaarten-kwijt-ter-waarde-van-165000-euro.html",
+  "pubDate": "Mon, 14 Dec 2026 16:09:35 +0100",
+  "title": "Rijkswaterstaat is videokaarten kwijt ter waarde van 165.000 euro"
+ },
+ "https://tweakers.net/nieuws/255608": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / IT Pro / Internettoegang",
+  "comments": "https://tweakers.net/nieuws/255608/microsoft-365-heeft-storing-waardoor-teams-en-onedrive-slecht-bereikbaar-zijn.html#reacties",
+  "description": "Microsoft 365 heeft opnieuw last van een storing, vooral in Europa. Gebruikers en beheerders melden dat ze moeite hebben om bepaalde diensten te bereiken, waaronder de beheerdersomgeving, SharePoint, Teams en OneDrive.",
+  "guid": "https://tweakers.net/nieuws/255608",
+  "link": "https://tweakers.net/nieuws/255608/microsoft-365-heeft-storing-waardoor-teams-en-onedrive-slecht-bereikbaar-zijn.html",
+  "pubDate": "Mon, 14 Dec 2026 16:20:01 +0100",
+  "title": "Microsoft 365 heeft storing waardoor Teams en OneDrive slecht bereikbaar zijn"
+ },
+ "https://tweakers.net/nieuws/255610": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Tablets en telefoons / Smartphones",
+  "comments": "https://tweakers.net/nieuws/255610/google-gemini-live-laat-gebruikers-typen-naast-praten.html#reacties",
+  "description": "Google heeft een nieuwe versie van Gemini Live uitgebracht, de functie om te praten met de AI-assistent. Daarmee kunnen gebruikers ook prompts typen, iets dat tot nu toe niet mogelijk was.",
+  "guid": "https://tweakers.net/nieuws/255610",
+  "link": "https://tweakers.net/nieuws/255610/google-gemini-live-laat-gebruikers-typen-naast-praten.html",
+  "pubDate": "Mon, 14 Dec 2026 18:11:00 +0100",
+  "title": "Google Gemini Live laat gebruikers typen naast praten"
+ },
+ "https://tweakers.net/nieuws/255612": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Tablets en telefoons / Smartphones",
+  "comments": "https://tweakers.net/nieuws/255612/whatsapp-krijgt-functie-om-te-bellen-vanuit-google-calendar-en-outlook.html#reacties",
+  "description": "WhatsApp krijgt een functie om te bellen vanuit Google Calendar en Microsoft Outlook. In die apps kunnen gebruikers links aanmaken en gesprekken starten. Ook kunnen gebruikers belletjes inplannen via de agenda-apps.",
+  "guid": "https://tweakers.net/nieuws/255612",
+  "link": "https://tweakers.net/nieuws/255612/whatsapp-krijgt-functie-om-te-bellen-vanuit-google-calendar-en-outlook.html",
+  "pubDate": "Mon, 14 Dec 2026 17:36:12 +0100",
+  "title": "WhatsApp krijgt functie om te bellen vanuit Google Calendar en Outlook"
+ },
+ "https://tweakers.net/nieuws/255620": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / IT Pro / Internettoegang",
+  "comments": "https://tweakers.net/nieuws/255620/online-platformen-krijgen-een-digitale-kijkwijzer-die-risicos-van-apps-aantoont.html#reacties",
+  "description": "Sociale media en onlineplatformen krijgen in Nederland een 'Digitale Kijkwijzer'. Dat is vergelijkbaar met de Kijkwijzer die er nu al is voor televisieprogramma's en films. De Digitale Kijkwijzer gaat niet over de inhoud van platformen, maar over hun ontwerp. Zo gaat de Kijkwijzer aantonen of een platform schadelijke algoritmes gebruikt.",
+  "guid": "https://tweakers.net/nieuws/255620",
+  "link": "https://tweakers.net/nieuws/255620/online-platformen-krijgen-een-digitale-kijkwijzer-die-risicos-van-apps-aantoont.html",
+  "pubDate": "Mon, 14 Dec 2026 17:02:34 +0100",
+  "title": "Online platformen krijgen een Digitale Kijkwijzer die risico's van apps aantoont"
+ },
+ "https://tweakers.net/nieuws/255624": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Tablets en telefoons / Smartphones",
+  "comments": "https://tweakers.net/nieuws/255624/gerucht-apple-werkt-aan-nieuwe-manieren-van-multitasken-voor-iphones.html#reacties",
+  "description": "Apple zou werken aan nieuwe manieren van multitasken voor iPhones. Dat schrijft financieel persbureau Bloomberg. De vernieuwingen zouden volgend najaar met iOS 28 verschijnen. Wat er gaat veranderen, is onbekend.",
+  "guid": "https://tweakers.net/nieuws/255624",
+  "link": "https://tweakers.net/nieuws/255624/gerucht-apple-werkt-aan-nieuwe-manieren-van-multitasken-voor-iphones.html",
+  "pubDate": "Mon, 14 Dec 2026 19:01:00 +0100",
+  "title": "Gerucht: Apple werkt aan nieuwe manieren van multitasken voor iPhones"
+ },
+ "https://tweakers.net/nieuws/255628": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / IT Pro / Politiek en recht",
+  "comments": "https://tweakers.net/nieuws/255628/nederlandse-politie-haalt-hoster-voor-ransomwarebendes-offline.html#reacties",
+  "description": "De Nederlandse politie heeft m00nservice, een bulletproof hostingprovider offline gehaald. De agenten namen twaalf servers in beslag. Het maakte deel uit van een grote internationale politieactie tegen Akira, een van de 's werelds grootste ransomwarebendes.",
+  "guid": "https://tweakers.net/nieuws/255628",
+  "link": "https://tweakers.net/nieuws/255628/nederlandse-politie-haalt-hoster-voor-ransomwarebendes-offline.html",
+  "pubDate": "Mon, 14 Dec 2026 19:37:38 +0100",
+  "title": "Nederlandse politie haalt hoster voor ransomwarebendes offline"
+ },
+ "https://tweakers.net/nieuws/255630": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / IT Pro / Privacy",
+  "comments": "https://tweakers.net/nieuws/255630/oordoppenmerk-alpine-stelt-klanten-op-de-hoogte-van-lekken-fysieke-adressen.html#reacties",
+  "description": "De fysieke adressen van klanten van oordoppenmerk Alpine zijn uitgelekt. Dat gebeurde door een hack bij Triple Whale. Alpine gaf Triple Whale toegang tot het klantenbestand voor analyse van gedrag in de eigen webshop.",
+  "guid": "https://tweakers.net/nieuws/255630",
+  "link": "https://tweakers.net/nieuws/255630/oordoppenmerk-alpine-stelt-klanten-op-de-hoogte-van-lekken-fysieke-adressen.html",
+  "pubDate": "Mon, 14 Dec 2026 19:49:27 +0100",
+  "title": "Oordoppenmerk Alpine stelt klanten op de hoogte van lekken fysieke adressen"
+ },
+ "https://tweakers.net/nieuws/255632": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Beeld en geluid / Audio",
+  "comments": "https://tweakers.net/nieuws/255632/disney+-krijgt-vanaf-deze-week-ingebouwde-tiktok-videos.html#reacties",
+  "description": "Disney+ krijgt vanaf deze week een tabblad met TikTok-video's. De video's, die in de app Verts heten, kort voor verticale video's, komen voort uit een contract met TikTok om ze uit te wisselen.",
+  "guid": "https://tweakers.net/nieuws/255632",
+  "link": "https://tweakers.net/nieuws/255632/disney+-krijgt-vanaf-deze-week-ingebouwde-tiktok-videos.html",
+  "pubDate": "Mon, 14 Dec 2026 20:08:17 +0100",
+  "title": "Disney+ krijgt vanaf deze week ingebouwde TikTok-video's"
+ },
+ "https://tweakers.net/nieuws/255634": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Tablets en telefoons / Smartwatches",
+  "comments": "https://tweakers.net/nieuws/255634/apple-stelt-omstreden-luisterfuncties-voor-apple-watch-uit.html#reacties",
+  "description": "Apple heeft de release van de omstreden audiofuncties Siri Recap en Live Rewind voor de nieuwste modellen van zijn Apple Watch uitgesteld. De functies zaten al in de bèta, maar ontbreken in de stabiele versie van watchOS 27.3.",
+  "guid": "https://tweakers.net/nieuws/255634",
+  "link": "https://tweakers.net/nieuws/255634/apple-stelt-omstreden-luisterfuncties-voor-apple-watch-uit.html",
+  "pubDate": "Mon, 14 Dec 2026 20:59:00 +0100",
+  "title": "Apple stelt omstreden luisterfuncties voor Apple Watch uit"
+ },
+ "https://tweakers.net/nieuws/255636": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / IT Pro / Websites en community's",
+  "comments": "https://tweakers.net/nieuws/255636/openai-laat-skydive-agent-computer-van-gebruiker-met-hoge-snelheid-bedienen.html#reacties",
+  "description": "OpenAI komt met een nieuwe functie waarmee ChatGPT veel sneller computertaken zou kunnen uitvoeren. De Skydive-agent bedient de computer van de gebruiker. Daarbij kan hij onder meer apps gebruiken, boodschappen bestellen en e-mails schrijven.",
+  "guid": "https://tweakers.net/nieuws/255636",
+  "link": "https://tweakers.net/nieuws/255636/openai-laat-skydive-agent-computer-van-gebruiker-met-hoge-snelheid-bedienen.html",
+  "pubDate": "Tue, 15 Dec 2026 08:09:29 +0100",
+  "title": "OpenAI laat Skydive-agent computer van gebruiker met hoge snelheid bedienen"
+ },
+ "https://tweakers.net/reviews/15398": {
+  "author": "Tijs Hofmans",
+  "category": "Interview / Gaming / Games",
+  "comments": "https://tweakers.net/reviews/15398/een-achtbaan-van-10227-jaar-marcel-vos-haalt-alles-uit-rollercoaster-tycoon.html#reacties",
+  "description": "Marcel Vos is de onbetwiste koning onder de RollerCoaster Tycoon-spelers. Niemand weet zoveel van het spel als hij. Tweakers sprak hem daarover.",
+  "guid": "https://tweakers.net/reviews/15398",
+  "link": "https://tweakers.net/reviews/15398/een-achtbaan-van-10227-jaar-marcel-vos-haalt-alles-uit-rollercoaster-tycoon.html",
+  "pubDate": "Tue, 15 Dec 2026 06:00:00 +0100",
+  "title": "Interview - Een achtbaan van 10²²⁷ jaar: Marcel Vos haalt alles uit RollerCoaster Tycoon"
  },
  "https://tweakers.net/reviews/15530": {
   "author": "Willem de Moor",
@@ -4765,17 +4922,6 @@
   "link": "https://tweakers.net/reviews/15556/vijf-32-inch-monitoren-met-nieuwste-qd-oled-luxe-4k-gaming-op-modern-oledpaneel.html",
   "pubDate": "Sun, 22 Nov 2026 06:00:00 +0100",
   "title": "Round-up - Vijf 32\"-monitoren met nieuwste QD-oled - Luxe 4k-gaming op modern oledpaneel"
- },
- "https://tweakers.net/reviews/15566": {
-  "author": "Daan van Monsjou",
-  "category": "Achtergrond / Gaming / Consoles",
-  "comments": "https://tweakers.net/reviews/15566/25-jaar-xbox-van-geliefde-underdog-naar-wankelend-zorgenkind.html#reacties",
-  "description": "XBOX is 25 jaar oud. Het consolemerk deed het bij vlagen goed, maar kon nooit écht Sony naar de kroon steken. De toekomst van XBOX is bovendien onzeker.",
-  "first": "Sun, 15 Nov 2026 05:15:49 +0000",
-  "guid": "https://tweakers.net/reviews/15566",
-  "link": "https://tweakers.net/reviews/15566/25-jaar-xbox-van-geliefde-underdog-naar-wankelend-zorgenkind.html",
-  "pubDate": "Sun, 15 Nov 2026 06:00:00 +0100",
-  "title": "Achtergrond - 25 jaar XBOX: van geliefde underdog naar wankelend zorgenkind"
  },
  "https://tweakers.net/reviews/15580": {
   "author": "Sjef Weller",

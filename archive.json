@@ -106,50 +106,6 @@
   "pubDate": "Mon, 16 Nov 2026 07:00:00 +0100",
   "title": "Zonnestroomboiler Nymo krijgt app om te sturen op dynamische energieprijzen"
  },
- "https://tweakers.net/nieuws/254546": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / IT Pro / E-commerce",
-  "comments": "https://tweakers.net/nieuws/254546/bright-punt-nl-vi-punt-nl-en-andere-websites-verspreidden-iphone-malware-via-advertenties.html#reacties",
-  "description": "Bright.nl, VI.nl en andere websites waarschuwen dat ze begin november onbewust kwaadaardige code verspreidden via advertenties. De sites melden dat het advertentiesysteem dat ze gebruikten werd gehackt om bezoekersgegevens te vergaren en iPhones met verouderde iOS-versies te hacken.",
-  "first": "Sun, 15 Nov 2026 09:01:13 +0000",
-  "guid": "https://tweakers.net/nieuws/254546",
-  "link": "https://tweakers.net/nieuws/254546/bright-punt-nl-vi-punt-nl-en-andere-websites-verspreidden-iphone-malware-via-advertenties.html",
-  "pubDate": "Sun, 15 Nov 2026 09:54:17 +0100",
-  "title": "Bright.nl, VI.nl en andere websites verspreidden iPhone-malware via advertenties"
- },
- "https://tweakers.net/nieuws/254548": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / IT Pro / Bedrijfsnieuws",
-  "comments": "https://tweakers.net/nieuws/254548/meta-had-toegang-tot-ongedeelde-fotos-en-videos-krijgt-grote-boete-in-italie.html#reacties",
-  "description": "Meta krijgt van Italië een boete van 805 miljoen euro omdat de Facebook-app op Android toegang had tot foto's, video's en metadata op smartphones zonder expliciete toestemming van gebruikers. Dit gebeurde sinds 2023 via een functie die standaard aan staat. Meta moet veranderingen doorvoeren.",
-  "first": "Sun, 15 Nov 2026 10:16:19 +0000",
-  "guid": "https://tweakers.net/nieuws/254548",
-  "link": "https://tweakers.net/nieuws/254548/meta-had-toegang-tot-ongedeelde-fotos-en-videos-krijgt-grote-boete-in-italie.html",
-  "pubDate": "Sun, 15 Nov 2026 10:59:30 +0100",
-  "title": "Meta had toegang tot ongedeelde foto's en video's, krijgt grote boete in Italië"
- },
- "https://tweakers.net/nieuws/254550": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / IT Pro / Netwerk en systeembeheer",
-  "comments": "https://tweakers.net/nieuws/254550/transportminister-vs-wijt-nationale-vliegstoring-aan-routerupgrade-door-aannemer.html#reacties",
-  "description": "Een routerupgrade door een lokale aannemer op een afgelegen locatie zou de oorzaak zijn voor het landelijke lamleggen van Amerikaans vliegverkeer dit weekend. De verstoring zou dus niet door een cyberaanval of een mislukte implementatie van een gepland AI-systeem zijn veroorzaakt.",
-  "first": "Sun, 15 Nov 2026 14:07:47 +0000",
-  "guid": "https://tweakers.net/nieuws/254550",
-  "link": "https://tweakers.net/nieuws/254550/transportminister-vs-wijt-nationale-vliegstoring-aan-routerupgrade-door-aannemer.html",
-  "pubDate": "Sun, 15 Nov 2026 13:49:22 +0100",
-  "title": "Transportminister VS wijt nationale vliegstoring aan routerupgrade door aannemer"
- },
- "https://tweakers.net/nieuws/254552": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / Computers / Videokaarten",
-  "comments": "https://tweakers.net/nieuws/254552/musk-sweeney-en-andere-belanghebbenden-willen-terugkeer-van-nvidia-ceo-huang.html#reacties",
-  "description": "Een reeks techtopmensen en Nvidia-aandeelhouders, waaronder SpaceX-ceo Elon Musk en Epic Games-ceo Tim Sweeney, pleiten via een petitie voor de terugkeer van Nvidia-ceo Jensen Huang. Ze eisen van het Nvidia-bestuur 'overtuigend bewijs' dat zijn vertrek in het belang van het bedrijf is.",
-  "first": "Sun, 15 Nov 2026 12:31:29 +0000",
-  "guid": "https://tweakers.net/nieuws/254552",
-  "link": "https://tweakers.net/nieuws/254552/musk-sweeney-en-andere-belanghebbenden-willen-terugkeer-van-nvidia-ceo-huang.html",
-  "pubDate": "Sun, 15 Nov 2026 13:25:49 +0100",
-  "title": "Musk, Sweeney en andere belanghebbenden willen terugkeer van Nvidia-ceo Huang"
- },
  "https://tweakers.net/nieuws/254556": {
   "author": "Jasper Bakker",
   "category": "Nieuws / Computers / Geheugen intern",
@@ -4834,7 +4790,7 @@
   "author": "Arnoud Wokke",
   "category": "Nieuws / IT Pro / Politiek en recht",
   "comments": "https://tweakers.net/nieuws/255628/nederlandse-politie-haalt-hoster-voor-ransomwarebendes-offline.html#reacties",
-  "description": "De Nederlandse politie heeft m00nservice, een bulletproof hostingprovider offline gehaald. De agenten namen twaalf servers in beslag. Het maakte deel uit van een grote internationale politieactie tegen Akira, een van de 's werelds grootste ransomwarebendes.",
+  "description": "De Nederlandse politie heeft m00nservice, een bulletproof hostingprovider offline gehaald. De agenten namen twaalf servers in beslag. Het maakte deel uit van een grote internationale politieactie tegen Akira, een van 's werelds grootste ransomwarebendes.",
   "guid": "https://tweakers.net/nieuws/255628",
   "link": "https://tweakers.net/nieuws/255628/nederlandse-politie-haalt-hoster-voor-ransomwarebendes-offline.html",
   "pubDate": "Mon, 14 Dec 2026 19:37:38 +0100",
@@ -4879,6 +4835,226 @@
   "link": "https://tweakers.net/nieuws/255636/openai-laat-skydive-agent-computer-van-gebruiker-met-hoge-snelheid-bedienen.html",
   "pubDate": "Tue, 15 Dec 2026 08:09:29 +0100",
   "title": "OpenAI laat Skydive-agent computer van gebruiker met hoge snelheid bedienen"
+ },
+ "https://tweakers.net/nieuws/255638": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / Computers / Browsers",
+  "comments": "https://tweakers.net/nieuws/255638/apple-safari-optie-vraagt-sites-om-data-van-gebruikers-niet-te-verkopen.html#reacties",
+  "description": "Apple heeft iOS, iPadOS, macOS en visionOS 27.3 uitgebracht. De update komt onder meer met een nieuwe privacyfunctie voor de Safari-browser. Ook komen er meer functies voor de iPhone Duo en voor Siri AI.",
+  "guid": "https://tweakers.net/nieuws/255638",
+  "link": "https://tweakers.net/nieuws/255638/apple-safari-optie-vraagt-sites-om-data-van-gebruikers-niet-te-verkopen.html",
+  "pubDate": "Tue, 15 Dec 2026 09:15:19 +0100",
+  "title": "Apple Safari-optie vraagt sites om data van gebruikers niet te verkopen"
+ },
+ "https://tweakers.net/nieuws/255640": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / IT Pro / E-commerce",
+  "comments": "https://tweakers.net/nieuws/255640/coolblue-wehkamp-en-mediamarkt-verbeteren-toegankelijkheid-van-sites-na-eis-acm.html#reacties",
+  "description": "Veel websites voldoen nog niet aan de Europese toegankelijkheidsregels, meldt de Autoriteit Consument en Markt. De toezichthouder selecteerde tien grote webwinkels, die hun site toegankelijker moesten maken voor mensen met een beperking.",
+  "guid": "https://tweakers.net/nieuws/255640",
+  "link": "https://tweakers.net/nieuws/255640/coolblue-wehkamp-en-mediamarkt-verbeteren-toegankelijkheid-van-sites-na-eis-acm.html",
+  "pubDate": "Tue, 15 Dec 2026 10:12:09 +0100",
+  "title": "Coolblue, Wehkamp en MediaMarkt verbeteren toegankelijkheid van sites na eis ACM"
+ },
+ "https://tweakers.net/nieuws/255642": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / Computers / Besturingssystemen",
+  "comments": "https://tweakers.net/nieuws/255642/volgende-windows-11-en-windows-server-versies-ondersteunen-geen-legacybios.html#reacties",
+  "description": "De volgende versies van Windows 11 en Windows Server zullen geen legacybios meer ondersteunen. Ze vereisen UEFI-firmware, die de beveiligingsfunctie Secure Boot ondersteunt. De bestaande Windows 11- en Windows Server-versies blijven wel op legacybios werken.",
+  "guid": "https://tweakers.net/nieuws/255642",
+  "link": "https://tweakers.net/nieuws/255642/volgende-windows-11-en-windows-server-versies-ondersteunen-geen-legacybios.html",
+  "pubDate": "Tue, 15 Dec 2026 11:04:18 +0100",
+  "title": "Volgende Windows 11- en Windows Server-versies ondersteunen geen legacybios"
+ },
+ "https://tweakers.net/nieuws/255644": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / Beeld en geluid / Decoders",
+  "comments": "https://tweakers.net/nieuws/255644/telenet-schakelt-coaxdecoders-vanaf-maart-uit-maar-behoudt-internetloze-tv-abos.html#reacties",
+  "description": "De Belgische provider Telenet gaat definitief stoppen met zijn coaxdecoders. Deze worden vanaf maart volgend jaar uitgefaseerd en vervangen door een IPTV-box. Die vereist wel een internetabonnement. Klanten kunnen nog wel tv kijken zonder internetabonnement, maar in lagere kwaliteit.",
+  "guid": "https://tweakers.net/nieuws/255644",
+  "link": "https://tweakers.net/nieuws/255644/telenet-schakelt-coaxdecoders-vanaf-maart-uit-maar-behoudt-internetloze-tv-abos.html",
+  "pubDate": "Tue, 15 Dec 2026 11:41:04 +0100",
+  "title": "Telenet schakelt coaxdecoders vanaf maart uit maar behoudt internetloze tv-abo's"
+ },
+ "https://tweakers.net/nieuws/255648": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / IT Pro / Politiek en recht",
+  "comments": "https://tweakers.net/nieuws/255648/tesla-assisted-driving-krijgt-goedkeuring-voor-alle-eu-lidstaten.html#reacties",
+  "description": "Tesla Assisted Driving (TAD) is na een stemming goedgekeurd in de gehele Europese Unie. Tesla zegt zijn rijassistentiesysteem zo snel mogelijk uit te gaan rollen in de lidstaten waar het niet al beschikbaar is.",
+  "guid": "https://tweakers.net/nieuws/255648",
+  "link": "https://tweakers.net/nieuws/255648/tesla-assisted-driving-krijgt-goedkeuring-voor-alle-eu-lidstaten.html",
+  "pubDate": "Tue, 15 Dec 2026 12:09:43 +0100",
+  "title": "Tesla Assisted Driving krijgt goedkeuring voor alle EU-lidstaten"
+ },
+ "https://tweakers.net/nieuws/255650": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / Computers / Videokaarten",
+  "comments": "https://tweakers.net/nieuws/255650/nvidia-levert-zwakkere-chips-niet-meer-aan-china-ook-al-zijn-ze-niet-verboden.html#reacties",
+  "description": "Nvidia lijkt gestopt te zijn met het leveren van minstens vier minder geavanceerde AI-chips aan China, hoewel deze niet onder de exportrestricties vallen. Eerder bleek al dat het bedrijf de H200-chips niet meer levert aan het land.",
+  "guid": "https://tweakers.net/nieuws/255650",
+  "link": "https://tweakers.net/nieuws/255650/nvidia-levert-zwakkere-chips-niet-meer-aan-china-ook-al-zijn-ze-niet-verboden.html",
+  "pubDate": "Tue, 15 Dec 2026 13:31:42 +0100",
+  "title": "'Nvidia levert zwakkere chips niet meer aan China, ook al zijn ze niet verboden'"
+ },
+ "https://tweakers.net/nieuws/255652": {
+  "author": "Daan van Monsjou",
+  "category": "Nieuws / Gaming / Consoles",
+  "comments": "https://tweakers.net/nieuws/255652/nintendo-gaat-shovelware-en-misleidende-games-in-eshop-harder-aanpakken.html#reacties",
+  "description": "Nintendo wil af van de vele misleidende en slechte games in de eShop. Het bedrijf gaat vanaf volgend jaar strenger optreden tegen dat soort shovelware, blijkt uit richtlijnen die het gamebedrijf deelt met ontwikkelaars.",
+  "guid": "https://tweakers.net/nieuws/255652",
+  "link": "https://tweakers.net/nieuws/255652/nintendo-gaat-shovelware-en-misleidende-games-in-eshop-harder-aanpakken.html",
+  "pubDate": "Tue, 15 Dec 2026 14:19:10 +0100",
+  "title": "Nintendo gaat shovelware en misleidende games in eShop harder aanpakken"
+ },
+ "https://tweakers.net/nieuws/255654": {
+  "author": "Daan van Monsjou",
+  "category": "Nieuws / Computers / Software",
+  "comments": "https://tweakers.net/nieuws/255654/microsoft-herschrijft-xbox-app-in-rust-gebruikt-tot-70-procent-minder-ram.html#reacties",
+  "description": "Microsoft brengt een vernieuwde XBOX-app voor Windows uit als bèta. Het techbedrijf herschreef de app in de programmeertaal Rust, zoals bij steeds meer diensten gebeurt. De nieuwe app start volgens Microsoft in minder dan 2 seconden op en gebruikt tot 70 procent minder geheugen.",
+  "guid": "https://tweakers.net/nieuws/255654",
+  "link": "https://tweakers.net/nieuws/255654/microsoft-herschrijft-xbox-app-in-rust-gebruikt-tot-70-procent-minder-ram.html",
+  "pubDate": "Tue, 15 Dec 2026 13:11:18 +0100",
+  "title": "Microsoft herschrijft XBOX-app in Rust: gebruikt tot 70 procent minder ram"
+ },
+ "https://tweakers.net/nieuws/255656": {
+  "author": "Daan van Monsjou",
+  "category": "Nieuws / Beeld en geluid / Mediaspelers",
+  "comments": "https://tweakers.net/nieuws/255656/verwijzing-langverwachte-nvidia-shield-tv-opvolger-verschijnt-in-youtube-code.html#reacties",
+  "description": "Nvidia lijkt te werken aan een nieuwe Shield TV-mediabox. Verwijzingen naar een 'Shield 2' verschenen in een GitHub-repository van YouTube. Het zou de eerste Shield-mediabox zijn sinds de huidige modellen uit 2019, die nog altijd populair zijn onder gebruikers.",
+  "guid": "https://tweakers.net/nieuws/255656",
+  "link": "https://tweakers.net/nieuws/255656/verwijzing-langverwachte-nvidia-shield-tv-opvolger-verschijnt-in-youtube-code.html",
+  "pubDate": "Tue, 15 Dec 2026 15:35:40 +0100",
+  "title": "Verwijzing langverwachte Nvidia Shield TV-opvolger verschijnt in YouTube-code"
+ },
+ "https://tweakers.net/nieuws/255658": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / Beeld en geluid / Smarthome",
+  "comments": "https://tweakers.net/nieuws/255658/homey-laat-gebruikers-automatiseringen-eenvoudiger-op-bepaalde-tijden-inplannen.html#reacties",
+  "description": "Het Nederlandse smarthomeplatform Homey heeft de functie Schedules toegevoegd aan zijn app. Hiermee kunnen gebruikers eenvoudiger routines instellen die dagelijks of wekelijks terugkomen.",
+  "guid": "https://tweakers.net/nieuws/255658",
+  "link": "https://tweakers.net/nieuws/255658/homey-laat-gebruikers-automatiseringen-eenvoudiger-op-bepaalde-tijden-inplannen.html",
+  "pubDate": "Tue, 15 Dec 2026 14:30:38 +0100",
+  "title": "Homey laat gebruikers automatiseringen eenvoudiger op bepaalde tijden inplannen"
+ },
+ "https://tweakers.net/nieuws/255660": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / Computers / Beveiliging en antivirus",
+  "comments": "https://tweakers.net/nieuws/255660/museumkaart-en-spaarprogrammas-zijn-weer-live-na-hack-bij-intersolve.html#reacties",
+  "description": "De eerste consumentendiensten die zijn aangesloten bij het Nederlandse cadeaukaartenplatform Intersolve kunnen de dienstverlening weer hervatten. Het gaat om de Museumkaart en loyaliteitsdiensten. Cadeaukaarten blijven voorlopig niet inwisselbaar.",
+  "guid": "https://tweakers.net/nieuws/255660",
+  "link": "https://tweakers.net/nieuws/255660/museumkaart-en-spaarprogrammas-zijn-weer-live-na-hack-bij-intersolve.html",
+  "pubDate": "Tue, 15 Dec 2026 15:01:12 +0100",
+  "title": "Museumkaart en spaarprogramma's zijn weer live na hack bij Intersolve"
+ },
+ "https://tweakers.net/nieuws/255662": {
+  "author": "Daan van Monsjou",
+  "category": "Nieuws / Gaming / Games",
+  "comments": "https://tweakers.net/nieuws/255662/halo-studios-brengt-grote-firefight-update-uit-voor-halo-campaign-evolved.html#reacties",
+  "description": "Halo: Campaign Evolved kreeg op dinsdag een grote update. De gratis update voegt onder andere de bekende co-opmodus Firefight toe aan het spel. Spelers kunnen de update vanaf nu downloaden op de pc, XBOX Series X/S en PlayStation 5.",
+  "guid": "https://tweakers.net/nieuws/255662",
+  "link": "https://tweakers.net/nieuws/255662/halo-studios-brengt-grote-firefight-update-uit-voor-halo-campaign-evolved.html",
+  "pubDate": "Tue, 15 Dec 2026 14:51:10 +0100",
+  "title": "Halo Studios brengt grote Firefight-update uit voor Halo: Campaign Evolved"
+ },
+ "https://tweakers.net/nieuws/255664": {
+  "author": "Daan van Monsjou",
+  "category": "Nieuws / Computers / Videokaarten",
+  "comments": "https://tweakers.net/nieuws/255664/gerucht-gigabyte-msi-en-palit-werken-aan-rtx-3070-ti-herintroductie-in-china.html#reacties",
+  "description": "Minstens drie boardpartners zijn betrokken bij de vermeende herintroductie van Nvidia's RTX 3070 Ti-videokaart. Dat claimt leaker BenchLife. Het zou gaan om Gigabyte, MSI en Palit-eigenaar Tongde. Volgens eerdere geruchten brengt Nvidia die kaart terug naar China, al is nog niets bekend over een wereldwijde release.",
+  "guid": "https://tweakers.net/nieuws/255664",
+  "link": "https://tweakers.net/nieuws/255664/gerucht-gigabyte-msi-en-palit-werken-aan-rtx-3070-ti-herintroductie-in-china.html",
+  "pubDate": "Tue, 15 Dec 2026 16:18:53 +0100",
+  "title": "Gerucht: Gigabyte, MSI en Palit werken aan RTX 3070 Ti-herintroductie in China"
+ },
+ "https://tweakers.net/nieuws/255666": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / IT Pro / Internet",
+  "comments": "https://tweakers.net/nieuws/255666/nederlandse-glasvezelprovider-gaat-van-start-met-1gbit-s-abonnement-voor-40-euro.html#reacties",
+  "description": "De Nederlandse glasvezelprovider Byp is van start gegaan. De provider heeft twee abonnementen en geen extra diensten. Ongeveer twee miljoen huishoudens kunnen een abonnement afsluiten, zo zegt het bedrijf.",
+  "guid": "https://tweakers.net/nieuws/255666",
+  "link": "https://tweakers.net/nieuws/255666/nederlandse-glasvezelprovider-gaat-van-start-met-1gbit-s-abonnement-voor-40-euro.html",
+  "pubDate": "Tue, 15 Dec 2026 17:10:28 +0100",
+  "title": "Nederlandse glasvezelprovider gaat van start met 1Gbit/s-abonnement voor 40 euro"
+ },
+ "https://tweakers.net/nieuws/255668": {
+  "author": "Daan van Monsjou",
+  "category": "Nieuws / Beeld en geluid / Televisies",
+  "comments": "https://tweakers.net/nieuws/255668/rtings-vindt-verwijzingen-naar-eigen-benchmarks-in-firmware-van-vier-tv-merken.html#reacties",
+  "description": "Televisies van vier grote tv-fabrikanten bevatten verwijzingen naar de testmethodes van reviewwebsite Rtings. Dat meldt dat platform in een YouTube-video. Een LG-tv lijkt daarbij een testpatroon van Rtings te herkennen en zijn prestaties daarop aan te passen voor een betere score, al ontkent het bedrijf dat.",
+  "guid": "https://tweakers.net/nieuws/255668",
+  "link": "https://tweakers.net/nieuws/255668/rtings-vindt-verwijzingen-naar-eigen-benchmarks-in-firmware-van-vier-tv-merken.html",
+  "pubDate": "Tue, 15 Dec 2026 17:23:58 +0100",
+  "title": "Rtings vindt verwijzingen naar eigen benchmarks in firmware van vier tv-merken"
+ },
+ "https://tweakers.net/nieuws/255670": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Tablets en telefoons / Smartphones",
+  "comments": "https://tweakers.net/nieuws/255670/roblox-toont-vanaf-dinsdag-reclames-bij-starten-van-gratis-games-op-mobiel.html#reacties",
+  "description": "Roblox begint dinsdag met het tonen van reclames bij het starten van gratis games op smartphones. Dat gebeurt in eerste instantie bij een klein aantal gebruikers, zo zegt het bedrijf. Het is onbekend wanneer meer mensen dat gaan zien.",
+  "guid": "https://tweakers.net/nieuws/255670",
+  "link": "https://tweakers.net/nieuws/255670/roblox-toont-vanaf-dinsdag-reclames-bij-starten-van-gratis-games-op-mobiel.html",
+  "pubDate": "Tue, 15 Dec 2026 19:12:00 +0100",
+  "title": "Roblox toont vanaf dinsdag reclames bij starten van gratis games op mobiel"
+ },
+ "https://tweakers.net/nieuws/255672": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Tablets en telefoons / Smartphones",
+  "comments": "https://tweakers.net/nieuws/255672/gebruikers-kunnen-reden-voor-whatsapp-telefoontje-zien-voor-ze-opnemen.html#reacties",
+  "description": "Gebruikers van WhatsApp kunnen bij onbekende nummers een reden voor het telefoontje in beeld zien voor ze opnemen. De beller kan dat inspreken, waarna de telefoon van de ontvanger daarvan een transcriptie maakt. Dat lijkt nog niet in het Nederlands te werken.",
+  "guid": "https://tweakers.net/nieuws/255672",
+  "link": "https://tweakers.net/nieuws/255672/gebruikers-kunnen-reden-voor-whatsapp-telefoontje-zien-voor-ze-opnemen.html",
+  "pubDate": "Tue, 15 Dec 2026 19:54:00 +0100",
+  "title": "Gebruikers kunnen reden voor WhatsApp-telefoontje zien voor ze opnemen"
+ },
+ "https://tweakers.net/nieuws/255674": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Computers / Software",
+  "comments": "https://tweakers.net/nieuws/255674/alle-gebruikers-proton-mail-kunnen-over-naar-post-quantumencryptie.html#reacties",
+  "description": "Alle gebruikers van Proton Mail kunnen overschakelen op post-quantumencryptie. Dat heeft het bedrijf laten weten. De uitrol was al even bezig, maar de nieuwe encryptiemethode was nog niet voor iedereen beschikbaar.",
+  "guid": "https://tweakers.net/nieuws/255674",
+  "link": "https://tweakers.net/nieuws/255674/alle-gebruikers-proton-mail-kunnen-over-naar-post-quantumencryptie.html",
+  "pubDate": "Tue, 15 Dec 2026 18:34:00 +0100",
+  "title": "Alle gebruikers Proton Mail kunnen over naar post-quantumencryptie"
+ },
+ "https://tweakers.net/nieuws/255678": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / IT Pro / Politiek en recht",
+  "comments": "https://tweakers.net/nieuws/255678/aivd-en-mivd-hacken-met-andere-europese-landen-rusland-onder-naam-legoland.html#reacties",
+  "description": "De Nederlandse inlichtingendiensten Algemene Inlichtingen- en Veiligheidsdienst (AIVD) en Militaire Inlichtingen- en Veiligheidsdienst (MIVD) hacken met andere Europese landen Russische 'infrastructurele systemen' op verzoek van Oekraïne. Deze tot nu toe geheime operatie heet het Legoland-netwerk.",
+  "guid": "https://tweakers.net/nieuws/255678",
+  "link": "https://tweakers.net/nieuws/255678/aivd-en-mivd-hacken-met-andere-europese-landen-rusland-onder-naam-legoland.html",
+  "pubDate": "Tue, 15 Dec 2026 17:34:38 +0100",
+  "title": "AIVD en MIVD hacken met andere Europese landen Rusland onder naam Legoland"
+ },
+ "https://tweakers.net/nieuws/255682": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Tablets en telefoons / Software en netwerken",
+  "comments": "https://tweakers.net/nieuws/255682/thread-kondigt-standaard-aan-voor-iot-apparatuur-vermoedelijk-op-868mhz-band.html#reacties",
+  "description": "The Thread Group heeft een nieuwe standaard aangekondigd, Tweed. Thread werkt op de 2,4GHz-band, Tweed op een frequentie onder 1GHz. Vermoedelijk gaat het in Europa om 868MHz, bekend van onder meer Z-Wave, LoRaWAN en Suzi van Zigbee.",
+  "guid": "https://tweakers.net/nieuws/255682",
+  "link": "https://tweakers.net/nieuws/255682/thread-kondigt-standaard-aan-voor-iot-apparatuur-vermoedelijk-op-868mhz-band.html",
+  "pubDate": "Tue, 15 Dec 2026 20:05:00 +0100",
+  "title": "Thread kondigt standaard aan voor iot-apparatuur, vermoedelijk op 868MHz-band"
+ },
+ "https://tweakers.net/nieuws/255684": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Tablets en telefoons / Smartphones",
+  "comments": "https://tweakers.net/nieuws/255684/motorola-kondigt-brede-vouwbare-smartphone-over-drie-weken-aan.html#reacties",
+  "description": "Motorola kondigt zijn brede vouwbare smartphone razr flex over drie weken aan. Dat heeft de fabrikant gezegd. Vermoedelijk komt de aankondiging op de elektronicabeurs CES, die rond die datum plaatsvindt in de Amerikaanse stad Las Vegas.",
+  "guid": "https://tweakers.net/nieuws/255684",
+  "link": "https://tweakers.net/nieuws/255684/motorola-kondigt-brede-vouwbare-smartphone-over-drie-weken-aan.html",
+  "pubDate": "Tue, 15 Dec 2026 20:52:00 +0100",
+  "title": "Motorola kondigt brede vouwbare smartphone over drie weken aan"
+ },
+ "https://tweakers.net/nieuws/255686": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Tablets en telefoons / Smartphones",
+  "comments": "https://tweakers.net/nieuws/255686/samsung-legt-merknaam-z-flex-vast-vermoedelijk-voor-telefoon-met-schuifscherm.html#reacties",
+  "description": "Samsung heeft de merknaam Z Flex vastgelegd in zijn thuisland Zuid-Korea. Het is onbekend om wat voor telefoon het gaat, maar mogelijk is het een model met een schuifbaar vouwbaar scherm.",
+  "guid": "https://tweakers.net/nieuws/255686",
+  "link": "https://tweakers.net/nieuws/255686/samsung-legt-merknaam-z-flex-vast-vermoedelijk-voor-telefoon-met-schuifscherm.html",
+  "pubDate": "Tue, 15 Dec 2026 21:12:00 +0100",
+  "title": "Samsung legt merknaam Z Flex vast, vermoedelijk voor telefoon met schuifscherm"
  },
  "https://tweakers.net/reviews/15398": {
   "author": "Tijs Hofmans",

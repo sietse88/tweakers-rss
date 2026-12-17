@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 17 Dec 2026 09:38:17 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 16:07:05 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,126 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Anker sluit schikking met Philips en mag draadloze laders weer verkopen</title>
+    <link>https://tweakers.net/nieuws/255770/anker-sluit-schikking-met-philips-en-mag-draadloze-laders-weer-verkopen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255770</guid>
+    <pubDate>Thu, 17 Dec 2026 16:23:56 +0100</pubDate>
+    <description>Anker hervat dankzij een schikking met Philips de verkoop van zijn draadloze laders in acht Europese landen, waaronder Nederland en België. De laderfabrikant kreeg begin december een verkoopverbod opgelegd in een rechtszaak over patenten op draadlozelaadtechnologie.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255770/anker-sluit-schikking-met-philips-en-mag-draadloze-laders-weer-verkopen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Adobe laat Photoshop- en Lightroom-gebruikers generatieve AI uitschakelen</title>
+    <link>https://tweakers.net/nieuws/255768/adobe-laat-photoshop-en-lightroom-gebruikers-generatieve-ai-uitschakelen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255768</guid>
+    <pubDate>Thu, 17 Dec 2026 16:13:24 +0100</pubDate>
+    <description>Photoshop- en Lightroom-gebruikers kunnen voortaan alle generatieve-AI-functies in die software uitschakelen. Beide apps krijgen daarvoor een nieuwe knop. Generatieve AI staat standaard wel ingeschakeld in de software.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Computers / Design en multimedia</category>
+    <comments>https://tweakers.net/nieuws/255768/adobe-laat-photoshop-en-lightroom-gebruikers-generatieve-ai-uitschakelen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Microsoft verlengt Outlook Classic-ondersteuning tot minstens 2035</title>
+    <link>https://tweakers.net/nieuws/255766/microsoft-verlengt-outlook-classic-ondersteuning-tot-minstens-2035.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255766</guid>
+    <pubDate>Thu, 17 Dec 2026 16:03:16 +0100</pubDate>
+    <description>Microsoft verlengt de ondersteuning van Outlook Classic met zeker zes jaar, tot minstens 2035. Het bedrijf schrapt ook plannen om de nieuwe Outlook-versie vanaf maart aan gebruikers op te dringen.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Computers / Software</category>
+    <comments>https://tweakers.net/nieuws/255766/microsoft-verlengt-outlook-classic-ondersteuning-tot-minstens-2035.html#reacties</comments>
+  </item>
+  <item>
+    <title>Googles Gemini Titanium-model vindt meer dan 100 zerodays in 48 uur</title>
+    <link>https://tweakers.net/nieuws/255744/googles-gemini-titanium-model-vindt-meer-dan-100-zerodays-in-48-uur.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255744</guid>
+    <pubDate>Thu, 17 Dec 2026 15:48:43 +0100</pubDate>
+    <description>Google heeft zijn nieuwe Gemini Titanium-cybersecuritymodel onthuld. Volgens het bedrijf vond het model in 48 uur meer dan honderd zerodaykwetsbaarheden. Titanium is voorlopig alleen beschikbaar voor goedgekeurde partners.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Internet</category>
+    <comments>https://tweakers.net/nieuws/255744/googles-gemini-titanium-model-vindt-meer-dan-100-zerodays-in-48-uur.html#reacties</comments>
+  </item>
+  <item>
+    <title>Bungie-game Marathon krijgt in maart gratis Starter Edition voor nieuwe spelers</title>
+    <link>https://tweakers.net/nieuws/255764/bungie-game-marathon-krijgt-in-maart-gratis-starter-edition-voor-nieuwe-spelers.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255764</guid>
+    <pubDate>Thu, 17 Dec 2026 15:00:55 +0100</pubDate>
+    <description>Marathon, de recentste game van Destiny-maker Bungie, krijgt in maart 2027 een gratis versie. Die moet het makkelijker maken voor nieuwe spelers om de game uit te proberen. Bungie zegt niet welke beperkingen deze Starter Edition krijgt ten opzichte van de betaalde versie.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255764/bungie-game-marathon-krijgt-in-maart-gratis-starter-edition-voor-nieuwe-spelers.html#reacties</comments>
+  </item>
+  <item>
+    <title>Google zet zoekresultaten na drie pagina's achter inlogmuur</title>
+    <link>https://tweakers.net/nieuws/255762/google-zet-zoekresultaten-na-drie-paginas-achter-inlogmuur.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255762</guid>
+    <pubDate>Thu, 17 Dec 2026 14:58:39 +0100</pubDate>
+    <description>Google beperkt de toegang tot Google Zoeken voor desktopgebruikers die niet zijn ingelogd. Zij krijgen nu alleen nog de eerste drie pagina's met resultaten te zien. Daarna moeten ze inloggen om meer resultaten te bekijken.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Websites en community's</category>
+    <comments>https://tweakers.net/nieuws/255762/google-zet-zoekresultaten-na-drie-paginas-achter-inlogmuur.html#reacties</comments>
+  </item>
+  <item>
+    <title>TSMC gaat voor 22,6 miljard dollar 2nm-chipfabriek bouwen in Texas</title>
+    <link>https://tweakers.net/nieuws/255760/tsmc-gaat-voor-22-komma-6-miljard-dollar-2nm-chipfabriek-bouwen-in-texas.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255760</guid>
+    <pubDate>Thu, 17 Dec 2026 14:53:37 +0100</pubDate>
+    <description>TSMC gaat een eerste chipfabriek bouwen in de Amerikaanse staat Texas. Volgens de Taiwanese chipmaker, die onder meer produceert voor AMD, Nvidia en Apple, kan die fabriek straks '2nm'-chips produceren. Het bedrijf schat de kosten op 22,6 miljard dollar.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255760/tsmc-gaat-voor-22-komma-6-miljard-dollar-2nm-chipfabriek-bouwen-in-texas.html#reacties</comments>
+  </item>
+  <item>
+    <title>LG verhoogt helderheid naar 1700cd/m² voor 5k2k-oledmonitor van 45"</title>
+    <link>https://tweakers.net/nieuws/255758/lg-verhoogt-helderheid-naar-1700cd-m2-voor-5k2k-oledmonitor-van-45-inch.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255758</guid>
+    <pubDate>Thu, 17 Dec 2026 14:47:18 +0100</pubDate>
+    <description>Op de CES toont LG binnenkort een nieuwe 45"-gamingmonitor: de UltraGear evo 45GX950C. Hij heeft dezelfde 5120x2160-resolutie als de 45GX950A van twee jaar geleden, maar met een hogere piekhelderheid. De AIbyME-assistent kan vragen beantwoorden op basis van wat er op het scherm staat.</description>
+    <dc:creator>Friso Weijers</dc:creator>
+    <category>Nieuws / Computers / Monitors</category>
+    <comments>https://tweakers.net/nieuws/255758/lg-verhoogt-helderheid-naar-1700cd-m2-voor-5k2k-oledmonitor-van-45-inch.html#reacties</comments>
+  </item>
+  <item>
+    <title>Gmail blijft versturen vanaf andere e-mailadressen toch mogelijk maken</title>
+    <link>https://tweakers.net/nieuws/255754/gmail-blijft-versturen-vanaf-andere-e-mailadressen-toch-mogelijk-maken.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255754</guid>
+    <pubDate>Thu, 17 Dec 2026 14:21:27 +0100</pubDate>
+    <description>Google verwijdert de Send as-functie toch niet uit de webversie van Gmail. Die laat gebruikers e-mails versturen vanaf e-mailadressen bij andere aanbieders. Google had eerst aangekondigd de functie te schrappen, maar daar ziet het bedrijf 'na feedback van klanten' vanaf.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Websites en community's</category>
+    <comments>https://tweakers.net/nieuws/255754/gmail-blijft-versturen-vanaf-andere-e-mailadressen-toch-mogelijk-maken.html#reacties</comments>
+  </item>
+  <item>
+    <title>Europa geeft TikTok recordboete van 1,91 miljard euro voor verslavende app</title>
+    <link>https://tweakers.net/nieuws/255756/europa-geeft-tiktok-recordboete-van-1-komma-91-miljard-euro-voor-verslavende-app.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255756</guid>
+    <pubDate>Thu, 17 Dec 2026 13:01:14 +0100</pubDate>
+    <description>De Europese Commissie (EC) geeft TikTok een boete van 1,91 miljard euro vanwege het verslavende ontwerp van zijn app. Met dat ontwerp schendt het bedrijf de Digital Services Act (DSA). Het is de hoogste DSA-boete die een bedrijf tot nu toe kreeg.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Internet</category>
+    <comments>https://tweakers.net/nieuws/255756/europa-geeft-tiktok-recordboete-van-1-komma-91-miljard-euro-voor-verslavende-app.html#reacties</comments>
+  </item>
+  <item>
+    <title>Kabinet brengt ict-diensten BelastingTelefoon onder bij clouddienst VS</title>
+    <link>https://tweakers.net/nieuws/255752/kabinet-brengt-ict-diensten-belastingtelefoon-onder-bij-clouddienst-vs.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255752</guid>
+    <pubDate>Thu, 17 Dec 2026 12:30:27 +0100</pubDate>
+    <description>De Contact Center as a Service-dienst van de Belastingdienst, Douane en Toeslagen komt vanaf 2028 bij een niet nader genoemde Amerikaanse clouddienst. Dat maakt staatssecretaris van Financiën Eelco Eerenberg bekend. Het gaat onder meer om ict-diensten achter de BelastingTelefoon.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255752/kabinet-brengt-ict-diensten-belastingtelefoon-onder-bij-clouddienst-vs.html#reacties</comments>
+  </item>
+  <item>
+    <title>PHP brengt donderdag om 15.00 uur patches uit voor kritieke kwetsbaarheden</title>
+    <link>https://tweakers.net/nieuws/255748/php-brengt-donderdag-om-1500-uur-patches-uit-voor-kritieke-kwetsbaarheden.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255748</guid>
+    <pubDate>Thu, 17 Dec 2026 10:46:33 +0100</pubDate>
+    <description>PHP brengt donderdag om 15.00 uur updates uit die kritieke beveiligingsproblemen in de programmeertaal oplossen. Het is nog niet bekend wat die kwetsbaarheden precies zijn en of hackers ze al misbruiken. Bij de release van de patches volgt meer informatie.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/255748/php-brengt-donderdag-om-1500-uur-patches-uit-voor-kritieke-kwetsbaarheden.html#reacties</comments>
+  </item>
   <item>
     <title>'Lenovo Legion 7n wordt eerste gaminglaptop met RTX Spark'</title>
     <link>https://tweakers.net/nieuws/255746/lenovo-legion-7n-wordt-eerste-gaminglaptop-met-rtx-spark.html</link>
@@ -4975,136 +5095,6 @@
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / Computers / 3D-printers</category>
     <comments>https://tweakers.net/nieuws/254640/prusa-maakt-cloudverbinding-3d-printers-overbodig-software-voor-lokaal-gebruik.html#reacties</comments>
-  </item>
-  <item>
-    <title>Disney+-app krijgt tv-diensten door samenvoeging met Hulu-app</title>
-    <link>https://tweakers.net/nieuws/254638/disney+-app-krijgt-tv-diensten-door-samenvoeging-met-hulu-app.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254638</guid>
-    <pubDate>Tue, 17 Nov 2026 17:06:27 +0100</pubDate>
-    <description>Disney gaat de functionaliteit van de Hulu-app in december volledig in de Disney+-app integreren. Bepaalde 'premium'-tv-diensten van Hulu zijn daarna via Disney+ verkrijgbaar. Disney heeft sinds 2019 een meerderheidsbelang in de streamingdienst en is sinds 2025 volledige eigenaar. Sindsdien versmelten de twee streamingdiensten. Die fusie moet in december zijn afgerond.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Websites en community's</category>
-    <comments>https://tweakers.net/nieuws/254638/disney+-app-krijgt-tv-diensten-door-samenvoeging-met-hulu-app.html#reacties</comments>
-  </item>
-  <item>
-    <title>Xiaomi 18 Pro en Pro Max komen uit in Nederland en België voor 1399 en 1599 euro</title>
-    <link>https://tweakers.net/nieuws/254634/xiaomi-18-pro-en-pro-max-komen-uit-in-nederland-en-belgie-voor-1399-en-1599-euro.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254634</guid>
-    <pubDate>Tue, 17 Nov 2026 15:57:18 +0100</pubDate>
-    <description>Xiaomi heeft de 18 Pro en 18 Pro Max uitgebracht in Nederland en België. De telefoons komen uit voor 1399 en 1599 euro. De toestellen hebben de nieuwste Qualcomm Snapdragon-socs en net als hun voorgangers een scherm aan de achterkant.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254634/xiaomi-18-pro-en-pro-max-komen-uit-in-nederland-en-belgie-voor-1399-en-1599-euro.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nvidia-bestuur stelt toezichtcommissie voor exportregels in na vertrek ceo Huang</title>
-    <link>https://tweakers.net/nieuws/254622/nvidia-bestuur-stelt-toezichtcommissie-voor-exportregels-in-na-vertrek-ceo-huang.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254622</guid>
-    <pubDate>Tue, 17 Nov 2026 15:13:36 +0100</pubDate>
-    <description>Het bestuur van Nvidia richt een commissie op die toezicht houdt op de naleving van exportregels en het bedrijfsbeleid op het gebied van nationale veiligheid. Dit kondigt de gpu-maker aan nog geen week nadat ceo Jensen Huang aftrad. De Amerikaanse overheid doet onderzoek naar smokkel van AI-chips.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / Computers / Videokaarten</category>
-    <comments>https://tweakers.net/nieuws/254622/nvidia-bestuur-stelt-toezichtcommissie-voor-exportregels-in-na-vertrek-ceo-huang.html#reacties</comments>
-  </item>
-  <item>
-    <title>Sony wint Britse massaclaim: commissie in PlayStation Store is niet oneerlijk</title>
-    <link>https://tweakers.net/nieuws/254624/sony-wint-britse-massaclaim-commissie-in-playstation-store-is-niet-oneerlijk.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254624</guid>
-    <pubDate>Tue, 17 Nov 2026 15:07:24 +0100</pubDate>
-    <description>Sony heeft een Britse rechtszaak gewonnen over de commissie van 30 procent die het bedrijf vraagt in de PlayStation Store. Een Britse claimde in een massaclaimzaak dat consumenten daardoor te veel betalen voor hun aankopen. Een rechtbank noemt die claim niet gegrond.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Gaming / Consoles</category>
-    <comments>https://tweakers.net/nieuws/254624/sony-wint-britse-massaclaim-commissie-in-playstation-store-is-niet-oneerlijk.html#reacties</comments>
-  </item>
-  <item>
-    <title>Japanse fabrikant toont telefoon met 240Hz-scherm die lichter is dan iPhone Air</title>
-    <link>https://tweakers.net/nieuws/254632/japanse-fabrikant-toont-telefoon-met-240hz-scherm-die-lichter-is-dan-iphone-air.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254632</guid>
-    <pubDate>Tue, 17 Nov 2026 15:03:07 +0100</pubDate>
-    <description>De Japanse fabrikant Sharp heeft voor zijn thuisland de Aquos Sense 11 aangekondigd. Het is een relatief compacte smartphone met een 240Hz-oledscherm en een 5000mAh-accu. Hij is lichter dan bijvoorbeeld een iPhone Air.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254632/japanse-fabrikant-toont-telefoon-met-240hz-scherm-die-lichter-is-dan-iphone-air.html#reacties</comments>
-  </item>
-  <item>
-    <title>Klanten Apple MacBook Pro met touchscreen klagen over vermoeidheid en hoofdpijn</title>
-    <link>https://tweakers.net/nieuws/254630/klanten-apple-macbook-pro-met-touchscreen-klagen-over-vermoeidheid-en-hoofdpijn.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254630</guid>
-    <pubDate>Tue, 17 Nov 2026 14:46:02 +0100</pubDate>
-    <description>De Apple MacBook Pro met Proled-scherm lijkt bij sommige gebruikers vermoeidheid en hoofdpijn te veroorzaken. Dat kan komen door de manier waarop het scherm de helderheid verlaagt.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Laptops</category>
-    <comments>https://tweakers.net/nieuws/254630/klanten-apple-macbook-pro-met-touchscreen-klagen-over-vermoeidheid-en-hoofdpijn.html#reacties</comments>
-  </item>
-  <item>
-    <title>Proton brengt AI-desktopapp voor Windows, macOS en Linux uit</title>
-    <link>https://tweakers.net/nieuws/254618/proton-brengt-ai-desktopapp-voor-windows-macos-en-linux-uit.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254618</guid>
-    <pubDate>Tue, 17 Nov 2026 14:22:53 +0100</pubDate>
-    <description>Proton heeft een desktopapp uitgebracht voor zijn AI-dienst Lumo. De app voor Windows, macOS en Linux-gebaseerde besturingssystemen kan onder meer mails en lokale bestanden als context meenemen.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Besturingssystemen</category>
-    <comments>https://tweakers.net/nieuws/254618/proton-brengt-ai-desktopapp-voor-windows-macos-en-linux-uit.html#reacties</comments>
-  </item>
-  <item>
-    <title>Gestrafte Temu-verkopers openen makkelijk nieuwe winkel volgens EU</title>
-    <link>https://tweakers.net/nieuws/254616/gestrafte-temu-verkopers-openen-makkelijk-nieuwe-winkel-volgens-eu.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254616</guid>
-    <pubDate>Tue, 17 Nov 2026 13:35:37 +0100</pubDate>
-    <description>Webwinkel Temu doet niet genoeg om de verkoop van illegale producten op het platform te stoppen. Dat zegt de Europese Commissie opnieuw in een voorlopig onderzoek. Eerder dit jaar kreeg Temu nog een boete omdat het hiermee de Digital Services Act overtrad. De Chinese winkel riskeert nogmaals een boete, al gaat het nu om een ander deel van de DSA.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / IT Pro / E-commerce</category>
-    <comments>https://tweakers.net/nieuws/254616/gestrafte-temu-verkopers-openen-makkelijk-nieuwe-winkel-volgens-eu.html#reacties</comments>
-  </item>
-  <item>
-    <title>Renders tonen eerste Samsung-hoofdtelefoon in tien jaar</title>
-    <link>https://tweakers.net/nieuws/254620/renders-tonen-eerste-samsung-hoofdtelefoon-in-tien-jaar.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254620</guid>
-    <pubDate>Tue, 17 Nov 2026 13:27:38 +0100</pubDate>
-    <description>Er zijn renders verschenen van de Samsung Galaxy Studio. Dat zou de eerste Samsung-hoofdtelefoon worden in tien jaar. Samsung-dochtermerk AKG bracht nog wel koptelefoons uit en Samsung zelf bracht veel modellen draadloze oordopjes uit.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Beeld en geluid / Hoofdtelefoons</category>
-    <comments>https://tweakers.net/nieuws/254620/renders-tonen-eerste-samsung-hoofdtelefoon-in-tien-jaar.html#reacties</comments>
-  </item>
-  <item>
-    <title>Achtergrond - In negen minuten bijna vol: laden met 1,22 megawatt</title>
-    <link>https://tweakers.net/reviews/15546/in-negen-minuten-bijna-vol-laden-met-1-komma-22-megawatt.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15546</guid>
-    <pubDate>Tue, 17 Nov 2026 13:15:00 +0100</pubDate>
-    <description>BYD opende zijn eerste laadstation met een vermogen van 1,22 megawatt en Tweakers was erbij.</description>
-    <dc:creator>Jelle Stuip</dc:creator>
-    <category>Achtergrond / Tablets en telefoons / Opladers</category>
-    <comments>https://tweakers.net/reviews/15546/in-negen-minuten-bijna-vol-laden-met-1-komma-22-megawatt.html#reacties</comments>
-  </item>
-  <item>
-    <title>Apple laat iPhone Duo ontgrendelen met gezichtsscan</title>
-    <link>https://tweakers.net/nieuws/254612/apple-laat-iphone-duo-ontgrendelen-met-gezichtsscan.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254612</guid>
-    <pubDate>Tue, 17 Nov 2026 12:59:20 +0100</pubDate>
-    <description>Apple werkt aan een gezichtsherkenningsfunctie voor de iPhone Duo om de telefoon te ontgrendelen. De functie is slechts gedeeltelijk een alternatief voor de vingerafdrukscanner en zit in de tweede bèta van iOS 27.3.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254612/apple-laat-iphone-duo-ontgrendelen-met-gezichtsscan.html#reacties</comments>
-  </item>
-  <item>
-    <title>‘Politie vindt lege racks bij Megaspeed in onderzoek naar Nvidia-chipsmokkel’</title>
-    <link>https://tweakers.net/nieuws/254606/politie-vindt-lege-racks-bij-megaspeed-in-onderzoek-naar-nvidia-chipsmokkel.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254606</guid>
-    <pubDate>Tue, 17 Nov 2026 12:14:50 +0100</pubDate>
-    <description>De Indonesische politie trof eerder dit jaar bij een inval in de lokale vestiging van Nvidia-partner Megaspeed lege serverracks aan. Sommige racks zaten nog in het verpakkingsmateriaal. Dat meldt The Straits Times. De inval hield verband met een Amerikaans onderzoek naar mogelijke smokkel van AI-chips naar China.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254606/politie-vindt-lege-racks-bij-megaspeed-in-onderzoek-naar-nvidia-chipsmokkel.html#reacties</comments>
-  </item>
-  <item>
-    <title>Tesla Cybercab-robotaxi rolt vanaf 2029 van de Berlijnse band</title>
-    <link>https://tweakers.net/nieuws/254610/tesla-cybercab-robotaxi-rolt-vanaf-2029-van-de-berlijnse-band.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254610</guid>
-    <pubDate>Tue, 17 Nov 2026 11:16:26 +0100</pubDate>
-    <description>Tesla wil zijn Gigafactory bij Berlijn uitbreiden om hier vanaf 2029 Cybercabs te produceren. Dat zijn zelfrijdende auto's zonder stuur of pedalen, met ruimte voor twee inzittenden. Vermoedelijk zijn die voor Europa bedoeld, al bevestigt Tesla dat niet. Op termijn wil het bedrijf een miljoen Cybercabs per jaar kunnen produceren in de Berlijnse fabriek.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Beeld en geluid / Cartech</category>
-    <comments>https://tweakers.net/nieuws/254610/tesla-cybercab-robotaxi-rolt-vanaf-2029-van-de-berlijnse-band.html#reacties</comments>
   </item>
 </channel>
 </rss>

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 17 Dec 2026 16:07:05 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 20:38:31 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,56 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Sony heeft geen haast met PlayStation 6 omdat PS5 het nog 'erg goed' doet</title>
+    <link>https://tweakers.net/nieuws/255780/sony-heeft-geen-haast-met-playstation-6-omdat-ps5-het-nog-erg-goed-doet.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255780</guid>
+    <pubDate>Thu, 17 Dec 2026 20:56:37 +0100</pubDate>
+    <description>Sony heeft geen haast om een nieuwe PlayStation-generatie op de markt te brengen. Dat meldt ceo Hiroki Totoki in een interview. Hij geeft de PlayStation 5 als reden: die console doet het nog altijd 'erg goed'. Totoki zei eerder al dat de PlayStation 6 nog geen interne releasedatum heeft.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Gaming / Consoles</category>
+    <comments>https://tweakers.net/nieuws/255780/sony-heeft-geen-haast-met-playstation-6-omdat-ps5-het-nog-erg-goed-doet.html#reacties</comments>
+  </item>
+  <item>
+    <title>Vier Nvidia-bestuursleden moeten in januari openbaar getuigen over chipsmokkel</title>
+    <link>https://tweakers.net/nieuws/255778/vier-nvidia-bestuursleden-moeten-in-januari-openbaar-getuigen-over-chipsmokkel.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255778</guid>
+    <pubDate>Thu, 17 Dec 2026 20:19:36 +0100</pubDate>
+    <description>Nvidia-bestuursvoorzitter Harvey Jones en drie andere bestuursleden moeten getuigen voor het Amerikaanse congres. Twee Amerikaanse senatoren hebben hen verzocht om in januari hoorzittingen bij te wonen. Als ze weigeren, wordt hun aanwezigheid juridisch afgedwongen.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255778/vier-nvidia-bestuursleden-moeten-in-januari-openbaar-getuigen-over-chipsmokkel.html#reacties</comments>
+  </item>
+  <item>
+    <title>Booking.com waarschuwt voor datalek met identiteitsbewijzen bij leverancier</title>
+    <link>https://tweakers.net/nieuws/255772/booking-punt-com-waarschuwt-voor-datalek-met-identiteitsbewijzen-bij-leverancier.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255772</guid>
+    <pubDate>Thu, 17 Dec 2026 19:17:37 +0100</pubDate>
+    <description>Booking.com waarschuwt sommige gebruikers voor een datalek bij een externe leverancier. Daarbij heeft een onbevoegde partij 'mogelijk' toegang gekregen tot kopieën van identiteitsbewijzen.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255772/booking-punt-com-waarschuwt-voor-datalek-met-identiteitsbewijzen-bij-leverancier.html#reacties</comments>
+  </item>
+  <item>
+    <title>'OpenAI onthult donutvormige AI-speaker op zijn vroegst in maart'</title>
+    <link>https://tweakers.net/nieuws/255776/openai-onthult-donutvormige-ai-speaker-op-zijn-vroegst-in-maart.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255776</guid>
+    <pubDate>Thu, 17 Dec 2026 18:42:34 +0100</pubDate>
+    <description>OpenAI onthult zijn AI-speaker op zijn vroegst in maart 2027. Dat zeggen bronnen tegen The Information. Het apparaat, dat OpenAI maakt met oud-Apple-ontwerper Jony Ive, gaat volgens dat medium meer dan 300 dollar kosten.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Beeld en geluid / Speakers</category>
+    <comments>https://tweakers.net/nieuws/255776/openai-onthult-donutvormige-ai-speaker-op-zijn-vroegst-in-maart.html#reacties</comments>
+  </item>
+  <item>
+    <title>Spotify laat gebruikers eigen audio overal streamen en delen met vrienden</title>
+    <link>https://tweakers.net/nieuws/255774/spotify-laat-gebruikers-eigen-audio-overal-streamen-en-delen-met-vrienden.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255774</guid>
+    <pubDate>Thu, 17 Dec 2026 17:40:08 +0100</pubDate>
+    <description>Spotify laat gebruikers eigen audio uploaden naar de streamingdienst. Ze kunnen die audio vervolgens zelf streamen op al hun apparaten en delen met maximaal tien andere gebruikers. De functie komt vanaf nu beschikbaar in 'selecte markten', maar Spotify zegt niets over beschikbaarheid in de Benelux.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Beeld en geluid / Audio</category>
+    <comments>https://tweakers.net/nieuws/255774/spotify-laat-gebruikers-eigen-audio-overal-streamen-en-delen-met-vrienden.html#reacties</comments>
+  </item>
   <item>
     <title>Anker sluit schikking met Philips en mag draadloze laders weer verkopen</title>
     <link>https://tweakers.net/nieuws/255770/anker-sluit-schikking-met-philips-en-mag-draadloze-laders-weer-verkopen.html</link>
@@ -5045,56 +5095,6 @@
     <dc:creator>Kevin Krikhaar</dc:creator>
     <category>Nieuws / Computers / Beveiliging en antivirus</category>
     <comments>https://tweakers.net/nieuws/254650/oracle-dicht-java-lek-waarmee-aanvallers-op-afstand-code-kunnen-uitvoeren.html#reacties</comments>
-  </item>
-  <item>
-    <title>Jensen Huang wil wel terugkeren als ceo van Nvidia, mits bestuur dat goedkeurt</title>
-    <link>https://tweakers.net/nieuws/254648/jensen-huang-wil-wel-terugkeren-als-ceo-van-nvidia-mits-bestuur-dat-goedkeurt.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254648</guid>
-    <pubDate>Tue, 17 Nov 2026 21:23:14 +0100</pubDate>
-    <description>Jensen Huang wil wel terugkeren als ceo van Nvidia, mits het bestuur besluit dat dit het 'beste voor de aandeelhouders, werknemers, het bedrijf en Amerika' is. Huang moest onlangs bij het bedrijf vertrekken nadat bekend werd dat hij meerdere affaires had met werknemers en een vermeende Chinese spion.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254648/jensen-huang-wil-wel-terugkeren-als-ceo-van-nvidia-mits-bestuur-dat-goedkeurt.html#reacties</comments>
-  </item>
-  <item>
-    <title>Civilization- en XCOM-maker Firaxis Games ontslaat een derde van het personeel</title>
-    <link>https://tweakers.net/nieuws/254644/civilization-en-xcom-maker-firaxis-games-ontslaat-een-derde-van-het-personeel.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254644</guid>
-    <pubDate>Tue, 17 Nov 2026 20:27:57 +0100</pubDate>
-    <description>Firaxis Games ontslaat grofweg een derde van zijn personeel, oftewel 60 werknemers. Ook studiohoofd Heather Hazen vertrekt bij het bedrijf. Het is de tweede ontslagronde in iets meer dan een jaar tijd. De studio valt onder 2K Games, een dochteronderneming van GTA-uitgever Take-Two.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254644/civilization-en-xcom-maker-firaxis-games-ontslaat-een-derde-van-het-personeel.html#reacties</comments>
-  </item>
-  <item>
-    <title>Apple App Store en Music zijn mogelijk moeilijk bereikbaar vanwege een storing</title>
-    <link>https://tweakers.net/nieuws/254646/apple-app-store-en-music-zijn-mogelijk-moeilijk-bereikbaar-vanwege-een-storing.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254646</guid>
-    <pubDate>Tue, 17 Nov 2026 19:55:28 +0100</pubDate>
-    <description>Verschillende Apple-diensten, waaronder de App Store en Music, zijn mogelijk niet of slecht bereikbaar vanwege een storing. Ook inloggen met een iCloud-account werkt mogelijk niet zoals normaal. Het is niet duidelijk wat de oorzaak van de storing is en hoelang deze naar verwachting nog zal duren.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Websites en community's</category>
-    <comments>https://tweakers.net/nieuws/254646/apple-app-store-en-music-zijn-mogelijk-moeilijk-bereikbaar-vanwege-een-storing.html#reacties</comments>
-  </item>
-  <item>
-    <title>Amerika neemt Megaspeed onder de loep na ophef over affaire Nvidia-ceo</title>
-    <link>https://tweakers.net/nieuws/254642/amerika-neemt-megaspeed-onder-de-loep-na-ophef-over-affaire-nvidia-ceo.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254642</guid>
-    <pubDate>Tue, 17 Nov 2026 19:11:24 +0100</pubDate>
-    <description>Het Amerikaanse ministerie van Justitie (DOJ) onderzoekt samen met het ministerie van Handel het Singaporese bedrijf Megaspeed voor het schenden van exportbeperkingen. Dat onderzoek loopt voor zover bekend al langer, maar daar doet het DOJ normaliter geen uitspraken over.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254642/amerika-neemt-megaspeed-onder-de-loep-na-ophef-over-affaire-nvidia-ceo.html#reacties</comments>
-  </item>
-  <item>
-    <title>Prusa maakt cloudverbinding 3d-printers overbodig: software voor lokaal gebruik</title>
-    <link>https://tweakers.net/nieuws/254640/prusa-maakt-cloudverbinding-3d-printers-overbodig-software-voor-lokaal-gebruik.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254640</guid>
-    <pubDate>Tue, 17 Nov 2026 17:29:42 +0100</pubDate>
-    <description>Prusa introduceert Prusa Connect Local om cloudaansturing van 3d-printers van het merk zelf te hosten. Het op afstand aansturen van de printers gebeurde tot dusver via de servers van het bedrijf, maar gebruikers kunnen met de software zelf een server hosten. Prusa Connect Local is vooralsnog in bèta en voor iedereen beschikbaar. Er is nog geen definitieve releasedatum bekend.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Computers / 3D-printers</category>
-    <comments>https://tweakers.net/nieuws/254640/prusa-maakt-cloudverbinding-3d-printers-overbodig-software-voor-lokaal-gebruik.html#reacties</comments>
   </item>
 </channel>
 </rss>

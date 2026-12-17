@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 16 Dec 2026 22:35:50 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 09:38:17 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,56 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>'Lenovo Legion 7n wordt eerste gaminglaptop met RTX Spark'</title>
+    <link>https://tweakers.net/nieuws/255746/lenovo-legion-7n-wordt-eerste-gaminglaptop-met-rtx-spark.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255746</guid>
+    <pubDate>Thu, 17 Dec 2026 10:01:03 +0100</pubDate>
+    <description>Lenovo kondigt binnenkort de eerste gaminglaptop met een RTX Spark-chip aan, meldt Windows Latest. Het is nog niet bekend wanneer de Lenovo Legion 7n precies beschikbaar komt of wat hij gaat kosten. De introductie vindt volgens het medium waarschijnlijk 'over een paar weken' plaats.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Computers / Laptops</category>
+    <comments>https://tweakers.net/nieuws/255746/lenovo-legion-7n-wordt-eerste-gaminglaptop-met-rtx-spark.html#reacties</comments>
+  </item>
+  <item>
+    <title>Google betaalt 1 miljard dollar ‘boete’ en laat scholen AI-diensten uitzetten</title>
+    <link>https://tweakers.net/nieuws/255742/google-betaalt-1-miljard-dollar-boete-en-laat-scholen-ai-diensten-uitzetten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255742</guid>
+    <pubDate>Thu, 17 Dec 2026 09:22:25 +0100</pubDate>
+    <description>Google gaat scholen toch niet dwingen om AI-tools af te nemen als zij Google-diensten willen gebruiken. De zoekgigant gaat een versie van Google Zoeken aanbieden die geen AI-overzichten, AI-modus of Google Lens bevat. Ook betaalt Google 1 miljard dollar aan de Amerikaanse toezichthouder FTC.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Websites en community's</category>
+    <comments>https://tweakers.net/nieuws/255742/google-betaalt-1-miljard-dollar-boete-en-laat-scholen-ai-diensten-uitzetten.html#reacties</comments>
+  </item>
+  <item>
+    <title>Squadron 42 komt op 30 juni 2027 uit na dertien jaar uitstel</title>
+    <link>https://tweakers.net/nieuws/255740/squadron-42-komt-op-30-juni-2027-uit-na-dertien-jaar-uitstel.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255740</guid>
+    <pubDate>Thu, 17 Dec 2026 08:08:56 +0100</pubDate>
+    <description>Squadron 42 komt op 30 juni 2027 uit, heeft Cloud Imperium Games bekendgemaakt. De game zou eerst in 2014 uitkomen, maar de ontwikkelaar stelde de release keer op keer uit. Squadron 42 is een spin-off van de multiplayergame Star Citizen. Het is nog niet bekend wat het spel gaat kosten.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255740/squadron-42-komt-op-30-juni-2027-uit-na-dertien-jaar-uitstel.html#reacties</comments>
+  </item>
+  <item>
+    <title>VodafoneZiggo test als eerste NL-provider upper 6GHz-band in live mobiel netwerk</title>
+    <link>https://tweakers.net/nieuws/255728/vodafoneziggo-test-als-eerste-nl-provider-upper-6ghz-band-in-live-mobiel-netwerk.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255728</guid>
+    <pubDate>Thu, 17 Dec 2026 07:00:00 +0100</pubDate>
+    <description>VodafoneZiggo heeft de upper 6GHz-band getest in een live mobiel netwerk. De provider bouwde samen met Ericsson een end-to-endtestnetwerk met een prototyperadio die een signaal uitzond vanaf een bestaande mast. Het signaal haalde volgens VodafoneZiggo hetzelfde bereik als de 3,5GHz-band vanaf hetzelfde punt.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Internettoegang</category>
+    <comments>https://tweakers.net/nieuws/255728/vodafoneziggo-test-als-eerste-nl-provider-upper-6ghz-band-in-live-mobiel-netwerk.html#reacties</comments>
+  </item>
+  <item>
+    <title>Review - Xteink X4 Classic - Een e-reader die in elke broekzak past</title>
+    <link>https://tweakers.net/reviews/15716/xteink-x4-classic-een-e-reader-die-in-elke-broekzak-past.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15716</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+    <description>Het merk Xteink is pas twee jaar oud en maakt mini-e-readers. Hoe bevalt de X4 Classic?</description>
+    <dc:creator>Jelle Stuip</dc:creator>
+    <category>Review / Tablets en telefoons / E-readers</category>
+    <comments>https://tweakers.net/reviews/15716/xteink-x4-classic-een-e-reader-die-in-elke-broekzak-past.html#reacties</comments>
+  </item>
   <item>
     <title>Einde schaduwbibliotheek Anna's Archive lijkt nabij</title>
     <link>https://tweakers.net/nieuws/255736/einde-schaduwbibliotheek-annas-archive-lijkt-nabij.html</link>
@@ -5055,86 +5105,6 @@
     <dc:creator>Hayte Hugo</dc:creator>
     <category>Nieuws / Beeld en geluid / Cartech</category>
     <comments>https://tweakers.net/nieuws/254610/tesla-cybercab-robotaxi-rolt-vanaf-2029-van-de-berlijnse-band.html#reacties</comments>
-  </item>
-  <item>
-    <title>EcoFlow Stream AC 5000-thuisbatterij kan voortaan zonder cloud</title>
-    <link>https://tweakers.net/nieuws/254604/ecoflow-stream-ac-5000-thuisbatterij-kan-voortaan-zonder-cloud.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254604</guid>
-    <pubDate>Tue, 17 Nov 2026 10:20:00 +0100</pubDate>
-    <description>EcoFlow geeft de Stream AC 5000-thuisbatterij op dinsdag een lokale modus en officiële ondersteuning voor Home Assistant. Met Local Mode kunnen gebruikers de thuisbatterij via de EcoFlow-app beheren zonder tussenkomst van clouddiensten.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Beeld en geluid / Thuisbatterijen</category>
-    <comments>https://tweakers.net/nieuws/254604/ecoflow-stream-ac-5000-thuisbatterij-kan-voortaan-zonder-cloud.html#reacties</comments>
-  </item>
-  <item>
-    <title>Instagram test losse berichtenapp Direct om zonder Instagram-account te chatten</title>
-    <link>https://tweakers.net/nieuws/254598/instagram-test-losse-berichtenapp-direct-om-zonder-instagram-account-te-chatten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254598</guid>
-    <pubDate>Tue, 17 Nov 2026 09:14:38 +0100</pubDate>
-    <description>Instagram heeft Direct aangekondigd, een losse versie van de berichtenfunctie van het sociale medium. Direct biedt extra functies naast het DM'en binnen Instagram en laat gebruikers zonder Instagram-account ook chatten met Instagram-gebruikers. De dienst is vooralsnog alleen beschikbaar in Thailand en Turkije.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Computers / Software</category>
-    <comments>https://tweakers.net/nieuws/254598/instagram-test-losse-berichtenapp-direct-om-zonder-instagram-account-te-chatten.html#reacties</comments>
-  </item>
-  <item>
-    <title>'Grote sites als BBC, CNN, IKEA en KLM verspreidden malware' - correctie</title>
-    <link>https://tweakers.net/nieuws/254602/grote-sites-als-bbc-cnn-ikea-en-klm-verspreidden-malware-correctie.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254602</guid>
-    <pubDate>Tue, 17 Nov 2026 08:25:23 +0100</pubDate>
-    <description>Bijna 180 grote websites serveerden op maandag malware via JavaScript, zegt beveiligingsonderzoeker Scott Helme. De malware werd verspreid via websiteoptimaliseertool Optimizely. Dit platform bevestigt het beveiligingsincident, maar bevestigt de schaal niet. Volgens Helme is er tot dusver zo'n 7000 dollar aan crypto gestolen.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254602/grote-sites-als-bbc-cnn-ikea-en-klm-verspreidden-malware-correctie.html#reacties</comments>
-  </item>
-  <item>
-    <title>Californië klaagt OpenAI aan om Hugging Face-hack: 'gevaar voor maatschappij'</title>
-    <link>https://tweakers.net/nieuws/254600/californie-klaagt-openai-aan-om-hugging-face-hack-gevaar-voor-maatschappij.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254600</guid>
-    <pubDate>Tue, 17 Nov 2026 07:37:56 +0100</pubDate>
-    <description>De Amerikaanse staat Californië heeft OpenAI aangeklaagd vanwege de Hugging Face-hack van afgelopen juli. Volgens de staat was de hack te voorspellen en had het AI-bedrijf onvoldoende beschermingsmaatregelen getroffen. De staat eist dat OpenAI stopt met zulk gedrag.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254600/californie-klaagt-openai-aan-om-hugging-face-hack-gevaar-voor-maatschappij.html#reacties</comments>
-  </item>
-  <item>
-    <title>Best Buy Guide - Beste allround monitoren</title>
-    <link>https://tweakers.net/best-buy-guide/monitors/beste-allround-monitor</link>
-    <guid isPermaLink="false">https://tweakers.net/best-buy-guide/monitors/beste-allround-monitor</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0100</pubDate>
-    <description>In deze BBG helpen we je bij het vinden van de beste allround monitor. We letten op de functieset, de beeldkwaliteit en de prijs-kwaliteitverhouding.</description>
-    <dc:creator>Friso Weijers</dc:creator>
-    <category>Best Buy Guide / Computers / Monitors</category>
-    <comments>https://tweakers.net/best-buy-guide/monitors/beste-allround-monitor#reacties</comments>
-  </item>
-  <item>
-    <title>Best Buy Guide - Beste oledmonitoren</title>
-    <link>https://tweakers.net/best-buy-guide/monitors/beste-oled-monitor</link>
-    <guid isPermaLink="false">https://tweakers.net/best-buy-guide/monitors/beste-oled-monitor</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0100</pubDate>
-    <description>Luxe monitor kopen? Een oledscherm biedt voor- en nadelen ten opzichte van lcd's. In deze BBG helpen we je direct de beste oledmonitor te vinden.</description>
-    <dc:creator>Friso Weijers</dc:creator>
-    <category>Best Buy Guide / Computers / Monitors</category>
-    <comments>https://tweakers.net/best-buy-guide/monitors/beste-oled-monitor#reacties</comments>
-  </item>
-  <item>
-    <title>Best Buy Guide - Beste ultrawidemonitoren</title>
-    <link>https://tweakers.net/best-buy-guide/monitors/beste-ultrawide-monitor</link>
-    <guid isPermaLink="false">https://tweakers.net/best-buy-guide/monitors/beste-ultrawide-monitor</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0100</pubDate>
-    <description>Vind jij het ook tijd voor een ultrawide? In deze Best Buy Guide zoeken we de beste ultrabrede schermen voor werk en gaming.</description>
-    <dc:creator>Friso Weijers</dc:creator>
-    <category>Best Buy Guide / Computers / Monitors</category>
-    <comments>https://tweakers.net/best-buy-guide/monitors/beste-ultrawide-monitor#reacties</comments>
-  </item>
-  <item>
-    <title>Soverin introduceert in Nederland gehoste Suite op basis van Nextcloud</title>
-    <link>https://tweakers.net/nieuws/254596/soverin-introduceert-in-nederland-gehoste-suite-op-basis-van-nextcloud.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254596</guid>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 +0100</pubDate>
-    <description>Soverin introduceert de Soverin Suite, een werkplatform dat een alternatief op Microsoft 365 en Google Workspace moet zijn. De software is gebaseerd op Nextcloud en opensourceplatform Euro-Office. De softwaresuite wordt volledig in Nederland gehost. De dienst kost 10 euro per maand per gebruiker.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Computers / Business software</category>
-    <comments>https://tweakers.net/nieuws/254596/soverin-introduceert-in-nederland-gehoste-suite-op-basis-van-nextcloud.html#reacties</comments>
   </item>
 </channel>
 </rss>

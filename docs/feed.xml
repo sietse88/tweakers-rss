@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 17 Dec 2026 20:38:31 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 05:06:39 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Preview - MSI MPG OLED 322URDX36 - Nu al getest: de QD-oled van 2027</title>
+    <link>https://tweakers.net/reviews/15740/msi-mpg-oled-322urdx36-nu-al-getest-de-qd-oled-van-2027.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15740</guid>
+    <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+    <description>De MSI MPG 322URDX36 is sneller, feller en scherper dan bestaande 32" 4k-oledmonitoren. In deze preview bekijken we het 2027-topmodel alvast in de praktijk.</description>
+    <dc:creator>Friso Weijers</dc:creator>
+    <category>Preview / Computers / Monitors</category>
+    <comments>https://tweakers.net/reviews/15740/msi-mpg-oled-322urdx36-nu-al-getest-de-qd-oled-van-2027.html#reacties</comments>
+  </item>
   <item>
     <title>Sony heeft geen haast met PlayStation 6 omdat PS5 het nog 'erg goed' doet</title>
     <link>https://tweakers.net/nieuws/255780/sony-heeft-geen-haast-met-playstation-6-omdat-ps5-het-nog-erg-goed-doet.html</link>

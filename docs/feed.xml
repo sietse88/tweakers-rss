@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 18 Dec 2026 05:06:39 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 11:27:50 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,56 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Odido en Tampnet maken roamen op Noordzee veel goedkoper</title>
+    <link>https://tweakers.net/nieuws/255790/odido-en-tampnet-maken-roamen-op-noordzee-veel-goedkoper.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255790</guid>
+    <pubDate>Fri, 18 Dec 2026 12:06:01 +0100</pubDate>
+    <description>Odido en offshoretelecomaanbieder Tampnet hebben hun offshoretelecomnetwerk genaamd 'Odido@sea' voor iedereen beschikbaar gemaakt. Dat is een mobiel netwerk voor zeevaarders op de Noordzee, die daarmee geen hoge roamingkosten meer hoeven te betalen.</description>
+    <dc:creator>Lumen Heijdendael</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/255790/odido-en-tampnet-maken-roamen-op-noordzee-veel-goedkoper.html#reacties</comments>
+  </item>
+  <item>
+    <title>Rijksregisternummers lekken uit bij hack op Belgisch zorgfonds Solidaris</title>
+    <link>https://tweakers.net/nieuws/255794/rijksregisternummers-lekken-uit-bij-hack-op-belgisch-zorgfonds-solidaris.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255794</guid>
+    <pubDate>Fri, 18 Dec 2026 11:44:36 +0100</pubDate>
+    <description>Bij een datalek bij het Belgische ziekenfonds Solidaris zijn onder andere bankrekeninggegevens en rijksregisternummers uitgelekt. Dat geldt mogelijk ook voor wachtwoorden van de patiëntenomgevingen. Medische gegevens lijken niet te zijn uitgelekt.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255794/rijksregisternummers-lekken-uit-bij-hack-op-belgisch-zorgfonds-solidaris.html#reacties</comments>
+  </item>
+  <item>
+    <title>Meta waarschuwt tieners na 15 minuten scrollen, maar tipt meteen andere video’s</title>
+    <link>https://tweakers.net/nieuws/255786/meta-waarschuwt-tieners-na-15-minuten-scrollen-maar-tipt-meteen-andere-videos.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255786</guid>
+    <pubDate>Fri, 18 Dec 2026 10:32:56 +0100</pubDate>
+    <description>Meta heeft in de VS voor het eerst strengere regels voor tieners ingevoerd op Facebook en Instagram. Dat is een gevolg van de spraakmakende zaak waarbij Meta voor miljarden schikte met Amerikaanse aanklagers. De eerste maatregelen, zoals waarschuwingen om te stoppen met scrollen en ouderlijk toezicht, worden nu doorgevoerd. In februari volgen verdere maatregelen.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Websites en community's</category>
+    <comments>https://tweakers.net/nieuws/255786/meta-waarschuwt-tieners-na-15-minuten-scrollen-maar-tipt-meteen-andere-videos.html#reacties</comments>
+  </item>
+  <item>
+    <title>Storing bij wedstrijdplatform Sportlink zorgt voor afgelaste amateurwedstrijden</title>
+    <link>https://tweakers.net/nieuws/255788/storing-bij-wedstrijdplatform-sportlink-zorgt-voor-afgelaste-amateurwedstrijden.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255788</guid>
+    <pubDate>Fri, 18 Dec 2026 09:40:14 +0100</pubDate>
+    <description>Veel amateursportwedstrijden in Nederland kunnen dit weekend mogelijk niet doorgaan door een storing bij Sportlink. Dat is een platform voor het bijhouden van wedstrijduitslagen en andere -gegevens. Omdat het platform niet werkt, zijn sommige wedstrijden eerder al afgelast. Bij andere wedstrijden kunnen clubs geen uitslagen invullen of bepaald voorbereidend werk doen. Het is niet duidelijk wat er aan de hand is.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Internettoegang</category>
+    <comments>https://tweakers.net/nieuws/255788/storing-bij-wedstrijdplatform-sportlink-zorgt-voor-afgelaste-amateurwedstrijden.html#reacties</comments>
+  </item>
+  <item>
+    <title>Keychron waarschuwt dat zijn software mogelijk malware bevatte</title>
+    <link>https://tweakers.net/nieuws/255784/keychron-waarschuwt-dat-zijn-software-mogelijk-malware-bevatte.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255784</guid>
+    <pubDate>Fri, 18 Dec 2026 08:05:27 +0100</pubDate>
+    <description>Keychron waarschuwt downloads van de softwarepakketten Keychron Assist en QMK Toolbox op zijn website mogelijk een tijd niet veilig waren. Het kan daarom zijn dat sommige gebruikers malware hebben gedownload, maar fabrikant van invoerapparatuur zegt dat niet expliciet.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255784/keychron-waarschuwt-dat-zijn-software-mogelijk-malware-bevatte.html#reacties</comments>
+  </item>
   <item>
     <title>Preview - MSI MPG OLED 322URDX36 - Nu al getest: de QD-oled van 2027</title>
     <link>https://tweakers.net/reviews/15740/msi-mpg-oled-322urdx36-nu-al-getest-de-qd-oled-van-2027.html</link>
@@ -110,7 +160,7 @@
     <link>https://tweakers.net/nieuws/255744/googles-gemini-titanium-model-vindt-meer-dan-100-zerodays-in-48-uur.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255744</guid>
     <pubDate>Thu, 17 Dec 2026 15:48:43 +0100</pubDate>
-    <description>Google heeft zijn nieuwe Gemini Titanium-cybersecuritymodel onthuld. Volgens het bedrijf vond het model in 48 uur meer dan honderd zerodaykwetsbaarheden. Titanium is voorlopig alleen beschikbaar voor goedgekeurde partners.</description>
+    <description>Google heeft zijn nieuwe Gemini Titanium-cybersecuritymodel onthuld. Volgens het bedrijf vond het model in 48 uur meer dan honderd zerodays. Titanium is voorlopig alleen beschikbaar voor goedgekeurde partners.</description>
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / IT Pro / Internet</category>
     <comments>https://tweakers.net/nieuws/255744/googles-gemini-titanium-model-vindt-meer-dan-100-zerodays-in-48-uur.html#reacties</comments>
@@ -156,14 +206,14 @@
     <comments>https://tweakers.net/nieuws/255758/lg-verhoogt-helderheid-naar-1700cd-m2-voor-5k2k-oledmonitor-van-45-inch.html#reacties</comments>
   </item>
   <item>
-    <title>Gmail blijft versturen vanaf andere e-mailadressen toch mogelijk maken</title>
-    <link>https://tweakers.net/nieuws/255754/gmail-blijft-versturen-vanaf-andere-e-mailadressen-toch-mogelijk-maken.html</link>
+    <title>Gmail blijft versturen vanaf andere e-mailadressen toch ondersteunen</title>
+    <link>https://tweakers.net/nieuws/255754/gmail-blijft-versturen-vanaf-andere-e-mailadressen-toch-ondersteunen.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255754</guid>
     <pubDate>Thu, 17 Dec 2026 14:21:27 +0100</pubDate>
     <description>Google verwijdert de Send as-functie toch niet uit de webversie van Gmail. Die laat gebruikers e-mails versturen vanaf e-mailadressen bij andere aanbieders. Google had eerst aangekondigd de functie te schrappen, maar daar ziet het bedrijf 'na feedback van klanten' vanaf.</description>
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / IT Pro / Websites en community's</category>
-    <comments>https://tweakers.net/nieuws/255754/gmail-blijft-versturen-vanaf-andere-e-mailadressen-toch-mogelijk-maken.html#reacties</comments>
+    <comments>https://tweakers.net/nieuws/255754/gmail-blijft-versturen-vanaf-andere-e-mailadressen-toch-ondersteunen.html#reacties</comments>
   </item>
   <item>
     <title>Europa geeft TikTok recordboete van 1,91 miljard euro voor verslavende app</title>
@@ -5045,66 +5095,6 @@
     <dc:creator>Daan van Monsjou</dc:creator>
     <category>Nieuws / Gaming / Games</category>
     <comments>https://tweakers.net/nieuws/254668/grand-theft-auto-vi-is-best-gereviewde-game-ooit-op-metacritic.html#reacties</comments>
-  </item>
-  <item>
-    <title>Waymo laat robotaxi's tijdelijk niet meer op snelwegen rijden na incidenten</title>
-    <link>https://tweakers.net/nieuws/254666/waymo-laat-robotaxis-tijdelijk-niet-meer-op-snelwegen-rijden-na-incidenten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254666</guid>
-    <pubDate>Wed, 18 Nov 2026 11:53:27 +0100</pubDate>
-    <description>Googles robotaxibedrijf Waymo haalt zijn robotaxi's tijdelijk van de Amerikaanse snelweg. Dat doet het bedrijf nadat Californië zijn zelfrijdende taxi's op snelwegen verbood. De staat noemde de robotaxi's van Waymo een 'onmiddellijk gevaar' voor de openbare veiligheid.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Beeld en geluid / Cartech</category>
-    <comments>https://tweakers.net/nieuws/254666/waymo-laat-robotaxis-tijdelijk-niet-meer-op-snelwegen-rijden-na-incidenten.html#reacties</comments>
-  </item>
-  <item>
-    <title>GTA VI sleept nog voor release acht Game Awards-nominaties binnen</title>
-    <link>https://tweakers.net/nieuws/254660/gta-vi-sleept-nog-voor-release-acht-game-awards-nominaties-binnen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254660</guid>
-    <pubDate>Wed, 18 Nov 2026 11:34:56 +0100</pubDate>
-    <description>Grand Theft Auto VI is nog niet eens uit, maar heeft al acht nominaties te pakken voor The Game Awards 2026. Het langverwachte spel maakt onder meer kans op Game of the Year. Andere kanshebbers zijn Resident Evil Requiem en Control Resonant.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254660/gta-vi-sleept-nog-voor-release-acht-game-awards-nominaties-binnen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Datacenters verbruikten 5 procent van alle elektriciteit in Nederland in 2025</title>
-    <link>https://tweakers.net/nieuws/254656/datacenters-verbruikten-5-procent-van-alle-elektriciteit-in-nederland-in-2025.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254656</guid>
-    <pubDate>Wed, 18 Nov 2026 10:47:54 +0100</pubDate>
-    <description>In 2025 verbruikten Nederlandse datacenters 5,7 miljard kilowattuur aan elektriciteit. Dat is een slordige 5 procent van het landelijke verbruik. Op Ierland na gaat in geen enkel land in de EU zo'n groot deel van het totale elektriciteitsverbruik naar datacenters.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Economie en maatschappij</category>
-    <comments>https://tweakers.net/nieuws/254656/datacenters-verbruikten-5-procent-van-alle-elektriciteit-in-nederland-in-2025.html#reacties</comments>
-  </item>
-  <item>
-    <title>Crowdfunding voor digitale multitool Flipper One haalt 3600 procent van doel</title>
-    <link>https://tweakers.net/nieuws/254654/crowdfunding-voor-digitale-multitool-flipper-one-haalt-3600-procent-van-doel.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254654</guid>
-    <pubDate>Wed, 18 Nov 2026 10:30:32 +0100</pubDate>
-    <description>Flipper heeft al meer dan 10 miljoen dollar opgehaald bij de crowdfunding voor de Flipper One. Het bedrijf mikte op 300.000 dollar om de digitale multitool te kunnen maken. De Flipper One kost na de crowdfunding 550 dollar, meer dan Flipper eerder zei. Flippers zijn apparaten waarmee gebruikers NFC, rfid en andere draadloze protocollen kunnen emuleren. Het apparaat is geliefd onder ethische hackers.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / IT Pro / Elektronica &amp; tweaking</category>
-    <comments>https://tweakers.net/nieuws/254654/crowdfunding-voor-digitale-multitool-flipper-one-haalt-3600-procent-van-doel.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nvidia verkoopt geen AI-chips meer aan China ondanks toestemming VS</title>
-    <link>https://tweakers.net/nieuws/254652/nvidia-verkoopt-geen-ai-chips-meer-aan-china-ondanks-toestemming-vs.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254652</guid>
-    <pubDate>Wed, 18 Nov 2026 09:41:18 +0100</pubDate>
-    <description>Nvidia gaat niet langer datacenterchips aan China leveren. Het bedrijf kreeg begin dit jaar toestemming om zijn H200-AI-chips onder voorwaarden aan Chinese bedrijven te leveren, maar stapt daar nu vanaf.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254652/nvidia-verkoopt-geen-ai-chips-meer-aan-china-ondanks-toestemming-vs.html#reacties</comments>
-  </item>
-  <item>
-    <title>Oracle dicht Java-lek waarmee aanvallers op afstand code kunnen uitvoeren</title>
-    <link>https://tweakers.net/nieuws/254650/oracle-dicht-java-lek-waarmee-aanvallers-op-afstand-code-kunnen-uitvoeren.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254650</guid>
-    <pubDate>Wed, 18 Nov 2026 08:37:09 +0100</pubDate>
-    <description>Onderzoekers hebben een kwetsbaarheid in de programmeertaal Java gevonden waardoor aanvallers anoniem code op afstand kunnen uitvoeren. Oracle heeft patches uitgebracht die het lek moeten dichten.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254650/oracle-dicht-java-lek-waarmee-aanvallers-op-afstand-code-kunnen-uitvoeren.html#reacties</comments>
   </item>
 </channel>
 </rss>

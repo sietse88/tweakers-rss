@@ -73,72 +73,6 @@
   "pubDate": "Tue, 08 Dec 2026 17:13:00 +0100",
   "title": "Play Store-versie Rabobank-app is weer beschikbaar op alternatieve Android-roms"
  },
- "https://tweakers.net/nieuws/254650": {
-  "author": "Kevin Krikhaar",
-  "category": "Nieuws / Computers / Beveiliging en antivirus",
-  "comments": "https://tweakers.net/nieuws/254650/oracle-dicht-java-lek-waarmee-aanvallers-op-afstand-code-kunnen-uitvoeren.html#reacties",
-  "description": "Onderzoekers hebben een kwetsbaarheid in de programmeertaal Java gevonden waardoor aanvallers anoniem code op afstand kunnen uitvoeren. Oracle heeft patches uitgebracht die het lek moeten dichten.",
-  "first": "Wed, 18 Nov 2026 07:45:37 +0000",
-  "guid": "https://tweakers.net/nieuws/254650",
-  "link": "https://tweakers.net/nieuws/254650/oracle-dicht-java-lek-waarmee-aanvallers-op-afstand-code-kunnen-uitvoeren.html",
-  "pubDate": "Wed, 18 Nov 2026 08:37:09 +0100",
-  "title": "Oracle dicht Java-lek waarmee aanvallers op afstand code kunnen uitvoeren"
- },
- "https://tweakers.net/nieuws/254652": {
-  "author": "Kevin Krikhaar",
-  "category": "Nieuws / IT Pro / Bedrijfsnieuws",
-  "comments": "https://tweakers.net/nieuws/254652/nvidia-verkoopt-geen-ai-chips-meer-aan-china-ondanks-toestemming-vs.html#reacties",
-  "description": "Nvidia gaat niet langer datacenterchips aan China leveren. Het bedrijf kreeg begin dit jaar toestemming om zijn H200-AI-chips onder voorwaarden aan Chinese bedrijven te leveren, maar stapt daar nu vanaf.",
-  "first": "Wed, 18 Nov 2026 09:00:44 +0000",
-  "guid": "https://tweakers.net/nieuws/254652",
-  "link": "https://tweakers.net/nieuws/254652/nvidia-verkoopt-geen-ai-chips-meer-aan-china-ondanks-toestemming-vs.html",
-  "pubDate": "Wed, 18 Nov 2026 09:41:18 +0100",
-  "title": "Nvidia verkoopt geen AI-chips meer aan China ondanks toestemming VS"
- },
- "https://tweakers.net/nieuws/254654": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / IT Pro / Elektronica & tweaking",
-  "comments": "https://tweakers.net/nieuws/254654/crowdfunding-voor-digitale-multitool-flipper-one-haalt-3600-procent-van-doel.html#reacties",
-  "description": "Flipper heeft al meer dan 10 miljoen dollar opgehaald bij de crowdfunding voor de Flipper One. Het bedrijf mikte op 300.000 dollar om de digitale multitool te kunnen maken. De Flipper One kost na de crowdfunding 550 dollar, meer dan Flipper eerder zei. Flippers zijn apparaten waarmee gebruikers NFC, rfid en andere draadloze protocollen kunnen emuleren. Het apparaat is geliefd onder ethische hackers.",
-  "first": "Wed, 18 Nov 2026 09:45:48 +0000",
-  "guid": "https://tweakers.net/nieuws/254654",
-  "link": "https://tweakers.net/nieuws/254654/crowdfunding-voor-digitale-multitool-flipper-one-haalt-3600-procent-van-doel.html",
-  "pubDate": "Wed, 18 Nov 2026 10:30:32 +0100",
-  "title": "Crowdfunding voor digitale multitool Flipper One haalt 3600 procent van doel"
- },
- "https://tweakers.net/nieuws/254656": {
-  "author": "Kevin Krikhaar",
-  "category": "Nieuws / IT Pro / Economie en maatschappij",
-  "comments": "https://tweakers.net/nieuws/254656/datacenters-verbruikten-5-procent-van-alle-elektriciteit-in-nederland-in-2025.html#reacties",
-  "description": "In 2025 verbruikten Nederlandse datacenters 5,7 miljard kilowattuur aan elektriciteit. Dat is een slordige 5 procent van het landelijke verbruik. Op Ierland na gaat in geen enkel land in de EU zo'n groot deel van het totale elektriciteitsverbruik naar datacenters.",
-  "first": "Wed, 18 Nov 2026 10:00:50 +0000",
-  "guid": "https://tweakers.net/nieuws/254656",
-  "link": "https://tweakers.net/nieuws/254656/datacenters-verbruikten-5-procent-van-alle-elektriciteit-in-nederland-in-2025.html",
-  "pubDate": "Wed, 18 Nov 2026 10:47:54 +0100",
-  "title": "Datacenters verbruikten 5 procent van alle elektriciteit in Nederland in 2025"
- },
- "https://tweakers.net/nieuws/254660": {
-  "author": "Kevin Krikhaar",
-  "category": "Nieuws / Gaming / Games",
-  "comments": "https://tweakers.net/nieuws/254660/gta-vi-sleept-nog-voor-release-acht-game-awards-nominaties-binnen.html#reacties",
-  "description": "Grand Theft Auto VI is nog niet eens uit, maar heeft al acht nominaties te pakken voor The Game Awards 2026. Het langverwachte spel maakt onder meer kans op Game of the Year. Andere kanshebbers zijn Resident Evil Requiem en Control Resonant.",
-  "first": "Wed, 18 Nov 2026 10:45:55 +0000",
-  "guid": "https://tweakers.net/nieuws/254660",
-  "link": "https://tweakers.net/nieuws/254660/gta-vi-sleept-nog-voor-release-acht-game-awards-nominaties-binnen.html",
-  "pubDate": "Wed, 18 Nov 2026 11:34:56 +0100",
-  "title": "GTA VI sleept nog voor release acht Game Awards-nominaties binnen"
- },
- "https://tweakers.net/nieuws/254666": {
-  "author": "Kevin Krikhaar",
-  "category": "Nieuws / Beeld en geluid / Cartech",
-  "comments": "https://tweakers.net/nieuws/254666/waymo-laat-robotaxis-tijdelijk-niet-meer-op-snelwegen-rijden-na-incidenten.html#reacties",
-  "description": "Googles robotaxibedrijf Waymo haalt zijn robotaxi's tijdelijk van de Amerikaanse snelweg. Dat doet het bedrijf nadat Californië zijn zelfrijdende taxi's op snelwegen verbood. De staat noemde de robotaxi's van Waymo een 'onmiddellijk gevaar' voor de openbare veiligheid.",
-  "first": "Wed, 18 Nov 2026 11:00:57 +0000",
-  "guid": "https://tweakers.net/nieuws/254666",
-  "link": "https://tweakers.net/nieuws/254666/waymo-laat-robotaxis-tijdelijk-niet-meer-op-snelwegen-rijden-na-incidenten.html",
-  "pubDate": "Wed, 18 Nov 2026 11:53:27 +0100",
-  "title": "Waymo laat robotaxi's tijdelijk niet meer op snelwegen rijden na incidenten"
- },
  "https://tweakers.net/nieuws/254668": {
   "author": "Daan van Monsjou",
   "category": "Nieuws / Gaming / Games",
@@ -4785,7 +4719,7 @@
   "author": "Imre Himmelbauer",
   "category": "Nieuws / IT Pro / Internet",
   "comments": "https://tweakers.net/nieuws/255744/googles-gemini-titanium-model-vindt-meer-dan-100-zerodays-in-48-uur.html#reacties",
-  "description": "Google heeft zijn nieuwe Gemini Titanium-cybersecuritymodel onthuld. Volgens het bedrijf vond het model in 48 uur meer dan honderd zerodaykwetsbaarheden. Titanium is voorlopig alleen beschikbaar voor goedgekeurde partners.",
+  "description": "Google heeft zijn nieuwe Gemini Titanium-cybersecuritymodel onthuld. Volgens het bedrijf vond het model in 48 uur meer dan honderd zerodays. Titanium is voorlopig alleen beschikbaar voor goedgekeurde partners.",
   "guid": "https://tweakers.net/nieuws/255744",
   "link": "https://tweakers.net/nieuws/255744/googles-gemini-titanium-model-vindt-meer-dan-100-zerodays-in-48-uur.html",
   "pubDate": "Thu, 17 Dec 2026 15:48:43 +0100",
@@ -4824,12 +4758,12 @@
  "https://tweakers.net/nieuws/255754": {
   "author": "Imre Himmelbauer",
   "category": "Nieuws / IT Pro / Websites en community's",
-  "comments": "https://tweakers.net/nieuws/255754/gmail-blijft-versturen-vanaf-andere-e-mailadressen-toch-mogelijk-maken.html#reacties",
+  "comments": "https://tweakers.net/nieuws/255754/gmail-blijft-versturen-vanaf-andere-e-mailadressen-toch-ondersteunen.html#reacties",
   "description": "Google verwijdert de Send as-functie toch niet uit de webversie van Gmail. Die laat gebruikers e-mails versturen vanaf e-mailadressen bij andere aanbieders. Google had eerst aangekondigd de functie te schrappen, maar daar ziet het bedrijf 'na feedback van klanten' vanaf.",
   "guid": "https://tweakers.net/nieuws/255754",
-  "link": "https://tweakers.net/nieuws/255754/gmail-blijft-versturen-vanaf-andere-e-mailadressen-toch-mogelijk-maken.html",
+  "link": "https://tweakers.net/nieuws/255754/gmail-blijft-versturen-vanaf-andere-e-mailadressen-toch-ondersteunen.html",
   "pubDate": "Thu, 17 Dec 2026 14:21:27 +0100",
-  "title": "Gmail blijft versturen vanaf andere e-mailadressen toch mogelijk maken"
+  "title": "Gmail blijft versturen vanaf andere e-mailadressen toch ondersteunen"
  },
  "https://tweakers.net/nieuws/255756": {
   "author": "Imre Himmelbauer",
@@ -4960,6 +4894,56 @@
   "link": "https://tweakers.net/nieuws/255780/sony-heeft-geen-haast-met-playstation-6-omdat-ps5-het-nog-erg-goed-doet.html",
   "pubDate": "Thu, 17 Dec 2026 20:56:37 +0100",
   "title": "Sony heeft geen haast met PlayStation 6 omdat PS5 het nog 'erg goed' doet"
+ },
+ "https://tweakers.net/nieuws/255784": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / Computers / Beveiliging en antivirus",
+  "comments": "https://tweakers.net/nieuws/255784/keychron-waarschuwt-dat-zijn-software-mogelijk-malware-bevatte.html#reacties",
+  "description": "Keychron waarschuwt downloads van de softwarepakketten Keychron Assist en QMK Toolbox op zijn website mogelijk een tijd niet veilig waren. Het kan daarom zijn dat sommige gebruikers malware hebben gedownload, maar fabrikant van invoerapparatuur zegt dat niet expliciet.",
+  "guid": "https://tweakers.net/nieuws/255784",
+  "link": "https://tweakers.net/nieuws/255784/keychron-waarschuwt-dat-zijn-software-mogelijk-malware-bevatte.html",
+  "pubDate": "Fri, 18 Dec 2026 08:05:27 +0100",
+  "title": "Keychron waarschuwt dat zijn software mogelijk malware bevatte"
+ },
+ "https://tweakers.net/nieuws/255786": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / IT Pro / Websites en community's",
+  "comments": "https://tweakers.net/nieuws/255786/meta-waarschuwt-tieners-na-15-minuten-scrollen-maar-tipt-meteen-andere-videos.html#reacties",
+  "description": "Meta heeft in de VS voor het eerst strengere regels voor tieners ingevoerd op Facebook en Instagram. Dat is een gevolg van de spraakmakende zaak waarbij Meta voor miljarden schikte met Amerikaanse aanklagers. De eerste maatregelen, zoals waarschuwingen om te stoppen met scrollen en ouderlijk toezicht, worden nu doorgevoerd. In februari volgen verdere maatregelen.",
+  "guid": "https://tweakers.net/nieuws/255786",
+  "link": "https://tweakers.net/nieuws/255786/meta-waarschuwt-tieners-na-15-minuten-scrollen-maar-tipt-meteen-andere-videos.html",
+  "pubDate": "Fri, 18 Dec 2026 10:32:56 +0100",
+  "title": "Meta waarschuwt tieners na 15 minuten scrollen, maar tipt meteen andere video’s"
+ },
+ "https://tweakers.net/nieuws/255788": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / IT Pro / Internettoegang",
+  "comments": "https://tweakers.net/nieuws/255788/storing-bij-wedstrijdplatform-sportlink-zorgt-voor-afgelaste-amateurwedstrijden.html#reacties",
+  "description": "Veel amateursportwedstrijden in Nederland kunnen dit weekend mogelijk niet doorgaan door een storing bij Sportlink. Dat is een platform voor het bijhouden van wedstrijduitslagen en andere -gegevens. Omdat het platform niet werkt, zijn sommige wedstrijden eerder al afgelast. Bij andere wedstrijden kunnen clubs geen uitslagen invullen of bepaald voorbereidend werk doen. Het is niet duidelijk wat er aan de hand is.",
+  "guid": "https://tweakers.net/nieuws/255788",
+  "link": "https://tweakers.net/nieuws/255788/storing-bij-wedstrijdplatform-sportlink-zorgt-voor-afgelaste-amateurwedstrijden.html",
+  "pubDate": "Fri, 18 Dec 2026 09:40:14 +0100",
+  "title": "Storing bij wedstrijdplatform Sportlink zorgt voor afgelaste amateurwedstrijden"
+ },
+ "https://tweakers.net/nieuws/255790": {
+  "author": "Lumen Heijdendael",
+  "category": "Nieuws / IT Pro / Economie en maatschappij",
+  "comments": "https://tweakers.net/nieuws/255790/odido-en-tampnet-maken-roamen-op-noordzee-veel-goedkoper.html#reacties",
+  "description": "Odido en offshoretelecomaanbieder Tampnet hebben hun offshoretelecomnetwerk genaamd 'Odido@sea' voor iedereen beschikbaar gemaakt. Dat is een mobiel netwerk voor zeevaarders op de Noordzee, die daarmee geen hoge roamingkosten meer hoeven te betalen.",
+  "guid": "https://tweakers.net/nieuws/255790",
+  "link": "https://tweakers.net/nieuws/255790/odido-en-tampnet-maken-roamen-op-noordzee-veel-goedkoper.html",
+  "pubDate": "Fri, 18 Dec 2026 12:06:01 +0100",
+  "title": "Odido en Tampnet maken roamen op Noordzee veel goedkoper"
+ },
+ "https://tweakers.net/nieuws/255794": {
+  "author": "Tijs Hofmans",
+  "category": "Nieuws / Computers / Beveiliging en antivirus",
+  "comments": "https://tweakers.net/nieuws/255794/rijksregisternummers-lekken-uit-bij-hack-op-belgisch-zorgfonds-solidaris.html#reacties",
+  "description": "Bij een datalek bij het Belgische ziekenfonds Solidaris zijn onder andere bankrekeninggegevens en rijksregisternummers uitgelekt. Dat geldt mogelijk ook voor wachtwoorden van de patiëntenomgevingen. Medische gegevens lijken niet te zijn uitgelekt.",
+  "guid": "https://tweakers.net/nieuws/255794",
+  "link": "https://tweakers.net/nieuws/255794/rijksregisternummers-lekken-uit-bij-hack-op-belgisch-zorgfonds-solidaris.html",
+  "pubDate": "Fri, 18 Dec 2026 11:44:36 +0100",
+  "title": "Rijksregisternummers lekken uit bij hack op Belgisch zorgfonds Solidaris"
  },
  "https://tweakers.net/reviews/15398": {
   "author": "Tijs Hofmans",

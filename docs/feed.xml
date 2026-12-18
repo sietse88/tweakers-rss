@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 18 Dec 2026 11:27:50 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 16:54:08 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -16,11 +16,111 @@
     <height>192</height>
   </image>
   <item>
+    <title>Hackers stelen persoonsgegevens van 600.000 Belgen via FOD Financiën</title>
+    <link>https://tweakers.net/nieuws/255816/hackers-stelen-persoonsgegevens-van-600000-belgen-via-fod-financien.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255816</guid>
+    <pubDate>Fri, 18 Dec 2026 17:40:10 +0100</pubDate>
+    <description>De Belgische Federale Overheidsdienst Financiën is getroffen door een hack waarbij persoonsgegevens zijn gestolen van ongeveer 600.000 Belgen. Er zijn onder meer bankrekeningnummers buitgemaakt.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255816/hackers-stelen-persoonsgegevens-van-600000-belgen-via-fod-financien.html#reacties</comments>
+  </item>
+  <item>
+    <title>IO Interactive werkt aan vervolg op succesvolle James Bond-game 007 First Light</title>
+    <link>https://tweakers.net/nieuws/255814/io-interactive-werkt-aan-vervolg-op-succesvolle-james-bond-game-007-first-light.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255814</guid>
+    <pubDate>Fri, 18 Dec 2026 16:52:40 +0100</pubDate>
+    <description>Er komt een vervolg op de succesvolle James Bond-game 007 First Light. Hitman-ontwikkelaar IO Interactive maakt ook dit tweede deel. Verder is er nog weinig bekend over de nieuwe game.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255814/io-interactive-werkt-aan-vervolg-op-succesvolle-james-bond-game-007-first-light.html#reacties</comments>
+  </item>
+  <item>
+    <title>Rijkswaterstaat stopt met livestreams van snelwegcamera's na zorgen om spionage</title>
+    <link>https://tweakers.net/nieuws/255810/rijkswaterstaat-stopt-met-livestreams-van-snelwegcameras-na-zorgen-om-spionage.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255810</guid>
+    <pubDate>Fri, 18 Dec 2026 15:46:57 +0100</pubDate>
+    <description>De Nederlandse Rijkswaterstaat stopt met zijn livestreams van verkeerscamera's langs de snelweg. Dat besluit komt na een waarschuwing van de inlichtingen- en veiligheidsdiensten AIVD en MIVD. Zij ontdekten dat Rusland dergelijke beelden gebruikt voor spionagedoeleinden.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255810/rijkswaterstaat-stopt-met-livestreams-van-snelwegcameras-na-zorgen-om-spionage.html#reacties</comments>
+  </item>
+  <item>
+    <title>'Vermoedelijke statelijke actor' steelt onderzoeksgegevens van TU Delft</title>
+    <link>https://tweakers.net/nieuws/255800/vermoedelijke-statelijke-actor-steelt-onderzoeksgegevens-van-tu-delft.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255800</guid>
+    <pubDate>Fri, 18 Dec 2026 15:33:59 +0100</pubDate>
+    <description>De TU Delft is in oktober door een 'vermoedelijke statelijke actor' gehackt, heeft de universiteit donderdagavond bekendgemaakt. De hackers hebben onderzoeksgegevens gestolen. De universiteit verzoekt medewerkers extra waakzaam te zijn voor phishing.</description>
+    <dc:creator>Lumen Heijdendael</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/255800/vermoedelijke-statelijke-actor-steelt-onderzoeksgegevens-van-tu-delft.html#reacties</comments>
+  </item>
+  <item>
+    <title>Ticketmaster moet doorverkoop via andere platforms twee jaar langer toestaan</title>
+    <link>https://tweakers.net/nieuws/255808/ticketmaster-moet-doorverkoop-via-andere-platforms-twee-jaar-langer-toestaan.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255808</guid>
+    <pubDate>Fri, 18 Dec 2026 15:23:23 +0100</pubDate>
+    <description>Ticketmaster moet de gratis doorverkoop van mobiele tickets via andere verkoopplatforms twee jaar langer toestaan. Dat heeft de Nederlandse Autoriteit Consument &amp; Markt (ACM) besloten. De toezichthouder vreest dat Ticketmaster zonder deze verplichting een oneerlijk concurrentievoordeel krijgt.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255808/ticketmaster-moet-doorverkoop-via-andere-platforms-twee-jaar-langer-toestaan.html#reacties</comments>
+  </item>
+  <item>
+    <title>Linux Mint 27 op basis van Ubuntu 26.04 is uit met ondersteuning tot 2031</title>
+    <link>https://tweakers.net/nieuws/255806/linux-mint-27-op-basis-van-ubuntu-2604-is-uit-met-ondersteuning-tot-2031.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255806</guid>
+    <pubDate>Fri, 18 Dec 2026 14:52:18 +0100</pubDate>
+    <description>Linux Mint 27 is uit. 'Adrien' is gebaseerd op Ubuntu 26.04 LTS en krijgt daarmee tot 2031 ondersteuning. Het OS gebruikt Cinnamon 6.8 als desktopomgeving en stapt daarmee definitief over op Wayland als displayprotocol in plaats van X11. Ook heeft Mint 27 onder andere nieuwe tools voor de agenda en de klok.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Besturingssystemen</category>
+    <comments>https://tweakers.net/nieuws/255806/linux-mint-27-op-basis-van-ubuntu-2604-is-uit-met-ondersteuning-tot-2031.html#reacties</comments>
+  </item>
+  <item>
+    <title>Beheerder van .be waarschuwt dat websites kunnen uitvallen na vertrek Cloudflare</title>
+    <link>https://tweakers.net/nieuws/255798/beheerder-van-be-waarschuwt-dat-websites-kunnen-uitvallen-na-vertrek-cloudflare.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255798</guid>
+    <pubDate>Fri, 18 Dec 2026 14:21:59 +0100</pubDate>
+    <description>Zo'n negen procent van de Belgische internetgebruikers kan problemen krijgen als Cloudflare en OpenDNS zich terugtrekken uit België. Daarvoor waarschuwt .be-beheerder DNS Belgium. Het gaat om bedrijven, overheden of diensten die hun DNS-beheer via die partijen laten lopen. Daardoor kunnen websites of applicaties onverwacht niet meer werken.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Internettoegang</category>
+    <comments>https://tweakers.net/nieuws/255798/beheerder-van-be-waarschuwt-dat-websites-kunnen-uitvallen-na-vertrek-cloudflare.html#reacties</comments>
+  </item>
+  <item>
+    <title>AP: AI-uitkleedapps zijn ondanks EU-verbod nog volop beschikbaar</title>
+    <link>https://tweakers.net/nieuws/255804/ap-ai-uitkleedapps-zijn-ondanks-eu-verbod-nog-volop-beschikbaar.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255804</guid>
+    <pubDate>Fri, 18 Dec 2026 14:18:20 +0100</pubDate>
+    <description>De Autoriteit Persoonsgegevens (AP) waarschuwt dat AI-uitkleedapps nog steeds op grote schaal beschikbaar zijn, hoewel ze sinds 2 december verboden zijn in de Europese Unie. De AP werkt met andere Europese toezichthouders aan een 'gezamenlijke aanpak' van dergelijke apps.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255804/ap-ai-uitkleedapps-zijn-ondanks-eu-verbod-nog-volop-beschikbaar.html#reacties</comments>
+  </item>
+  <item>
+    <title>Gainward brengt RTX 3070 Ti in China uit met dezelfde gpu als in RTX 3080 Ti</title>
+    <link>https://tweakers.net/nieuws/255802/gainward-brengt-rtx-3070-ti-in-china-uit-met-dezelfde-gpu-als-in-rtx-3080-ti.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255802</guid>
+    <pubDate>Fri, 18 Dec 2026 13:38:41 +0100</pubDate>
+    <description>Gainward heeft in China de RTX 3070 Ti opnieuw uitgegeven. Het gaat om een videokaarten met drie fans en 8GB geheugen. Ze bevatten overgebleven Ampere-gpu's die ook in de RTX 3080 Ti werden gebruikt.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Videokaarten</category>
+    <comments>https://tweakers.net/nieuws/255802/gainward-brengt-rtx-3070-ti-in-china-uit-met-dezelfde-gpu-als-in-rtx-3080-ti.html#reacties</comments>
+  </item>
+  <item>
+    <title>Hackers konden via nepsollicitatie code naar productie pushen bij 1Password</title>
+    <link>https://tweakers.net/nieuws/255796/hackers-konden-via-nepsollicitatie-code-naar-productie-pushen-bij-1password.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255796</guid>
+    <pubDate>Fri, 18 Dec 2026 12:58:37 +0100</pubDate>
+    <description>De hackers die 1Password vorige maand wisten binnen te dringen, konden dat doen via een in scène gezet sollicitatiegesprek met een werknemer. Die werknemer had met zijn persoonlijke laptop onbeveiligde SSH-toegang tot de GitHub-codebase van 1Password. De aanvallers konden code naar productie pushen door alleen de tags van de release te gebruiken. Daarmee lijkt 1Password een paar cruciale beveiligingsfouten te hebben gemaakt.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255796/hackers-konden-via-nepsollicitatie-code-naar-productie-pushen-bij-1password.html#reacties</comments>
+  </item>
+  <item>
     <title>Odido en Tampnet maken roamen op Noordzee veel goedkoper</title>
     <link>https://tweakers.net/nieuws/255790/odido-en-tampnet-maken-roamen-op-noordzee-veel-goedkoper.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255790</guid>
     <pubDate>Fri, 18 Dec 2026 12:06:01 +0100</pubDate>
-    <description>Odido en offshoretelecomaanbieder Tampnet hebben hun offshoretelecomnetwerk genaamd 'Odido@sea' voor iedereen beschikbaar gemaakt. Dat is een mobiel netwerk voor zeevaarders op de Noordzee, die daarmee geen hoge roamingkosten meer hoeven te betalen.</description>
+    <description>Odido en offshoretelecomaanbieder Tampnet hebben hun offshoretelecomnetwerk genaamd 'Odido@sea' voor iedereen beschikbaar gemaakt. Dat is een mobiel netwerk voor zeevarenden op de Noordzee, die daarmee geen hoge roamingkosten meer hoeven te betalen.</description>
     <dc:creator>Lumen Heijdendael</dc:creator>
     <category>Nieuws / IT Pro / Economie en maatschappij</category>
     <comments>https://tweakers.net/nieuws/255790/odido-en-tampnet-maken-roamen-op-noordzee-veel-goedkoper.html#reacties</comments>
@@ -60,7 +160,7 @@
     <link>https://tweakers.net/nieuws/255784/keychron-waarschuwt-dat-zijn-software-mogelijk-malware-bevatte.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255784</guid>
     <pubDate>Fri, 18 Dec 2026 08:05:27 +0100</pubDate>
-    <description>Keychron waarschuwt downloads van de softwarepakketten Keychron Assist en QMK Toolbox op zijn website mogelijk een tijd niet veilig waren. Het kan daarom zijn dat sommige gebruikers malware hebben gedownload, maar fabrikant van invoerapparatuur zegt dat niet expliciet.</description>
+    <description>Keychron waarschuwt downloads van de softwarepakketten Keychron Assist en QMK Toolbox op zijn website mogelijk een tijd niet veilig waren. Het kan daarom zijn dat sommige gebruikers malware hebben gedownload, maar de fabrikant van invoerapparatuur zegt dat niet expliciet.</description>
     <dc:creator>Tijs Hofmans</dc:creator>
     <category>Nieuws / Computers / Beveiliging en antivirus</category>
     <comments>https://tweakers.net/nieuws/255784/keychron-waarschuwt-dat-zijn-software-mogelijk-malware-bevatte.html#reacties</comments>
@@ -5005,96 +5105,6 @@
     <dc:creator>Daan van Monsjou</dc:creator>
     <category>Nieuws / Computers / Processors</category>
     <comments>https://tweakers.net/nieuws/254688/amd-houdt-op-5-januari-ces-keynote-hint-op-iets-speciaals-maar-zegt-niet-wat.html#reacties</comments>
-  </item>
-  <item>
-    <title>MindsEye-ontwikkelaar wil schuld van 73 miljoen euro aflossen met rechtszaken</title>
-    <link>https://tweakers.net/nieuws/254690/mindseye-ontwikkelaar-wil-schuld-van-73-miljoen-euro-aflossen-met-rechtszaken.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254690</guid>
-    <pubDate>Wed, 18 Nov 2026 17:41:51 +0100</pubDate>
-    <description>Build a Rocket Boy, de studio achter de geflopte game MindsEye, wil zijn schulden afbetalen met rechtszaken. Het bedrijf staat onder curatele en spreekt van een 'gecoördineerde haatcampagne' tegen zijn game. Met rechtszaken tegen 'sommige' betrokken partijen wil het bedrijf investeerders terugbetalen.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254690/mindseye-ontwikkelaar-wil-schuld-van-73-miljoen-euro-aflossen-met-rechtszaken.html#reacties</comments>
-  </item>
-  <item>
-    <title>'SEC onderzoekt Nvidia wegens mogelijke misleiding beleggers'</title>
-    <link>https://tweakers.net/nieuws/254686/sec-onderzoekt-nvidia-wegens-mogelijke-misleiding-beleggers.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254686</guid>
-    <pubDate>Wed, 18 Nov 2026 16:19:28 +0100</pubDate>
-    <description>De Amerikaanse beurstoezichthouder SEC start een civiel onderzoek naar Nvidia. Dat zeggen ingewijden tegen The Wall Street Journal. De toezichthouder gaat uitzoeken of het bedrijf investeerders heeft misleid met informatie die het verstrekte.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254686/sec-onderzoekt-nvidia-wegens-mogelijke-misleiding-beleggers.html#reacties</comments>
-  </item>
-  <item>
-    <title>IFixit: Apple HomeView is 'onnodig lastig' te repareren</title>
-    <link>https://tweakers.net/nieuws/254684/ifixit-apple-homeview-is-onnodig-lastig-te-repareren.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254684</guid>
-    <pubDate>Wed, 18 Nov 2026 15:08:29 +0100</pubDate>
-    <description>De Apple HomeView is 'onnodig lastig' te repareren. Dat concludeert iFixit na een teardown van de smarthomehub. Veel onderdelen zitten vastgelijmd en het apparaat gebruikt meerdere soorten schroeven. Bij de teardown sloopte het reparatieplatform daarom een connector en een speaker.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Beeld en geluid / Smarthome-accessoires</category>
-    <comments>https://tweakers.net/nieuws/254684/ifixit-apple-homeview-is-onnodig-lastig-te-repareren.html#reacties</comments>
-  </item>
-  <item>
-    <title>Review - MSI EdgeMesa N AI+ X met RTX Spark - Spark zonder scherm is 2000 euro duurder</title>
-    <link>https://tweakers.net/reviews/15608/msi-edgemesa-n-ai+-x-met-rtx-spark-spark-zonder-scherm-is-2000-euro-duurder.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15608</guid>
-    <pubDate>Wed, 18 Nov 2026 15:00:00 +0100</pubDate>
-    <description>Je kunt de Nvidia RTX Spark vanaf nu niet meer alleen in laptops, maar ook in desktops kopen. Dan zou je denken dat hij zonder scherm en accu goedkoper wordt …</description>
-    <dc:creator>Tomas Hochstenbach</dc:creator>
-    <category>Review / Computers / Pc's</category>
-    <comments>https://tweakers.net/reviews/15608/msi-edgemesa-n-ai+-x-met-rtx-spark-spark-zonder-scherm-is-2000-euro-duurder.html#reacties</comments>
-  </item>
-  <item>
-    <title>Uber biedt als eerste fabrikant robotaxiritten aan in Duitsland</title>
-    <link>https://tweakers.net/nieuws/254680/uber-biedt-als-eerste-fabrikant-robotaxiritten-aan-in-duitsland.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254680</guid>
-    <pubDate>Wed, 18 Nov 2026 14:55:35 +0100</pubDate>
-    <description>Uber en de Chinese softwareontwikkelaar Momenta bieden als eerste robotaxidiensten aan in Duitsland. Vooralsnog rijden ze enkel in een afgebakend gebied in München. De ritten zijn voorlopig gratis.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Beeld en geluid / Cartech</category>
-    <comments>https://tweakers.net/nieuws/254680/uber-biedt-als-eerste-fabrikant-robotaxiritten-aan-in-duitsland.html#reacties</comments>
-  </item>
-  <item>
-    <title>Krachtigste supercomputer van Japan is offline na hack</title>
-    <link>https://tweakers.net/nieuws/254678/krachtigste-supercomputer-van-japan-is-offline-na-hack.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254678</guid>
-    <pubDate>Wed, 18 Nov 2026 14:18:02 +0100</pubDate>
-    <description>Fugaku, de krachtigste supercomputer van Japan, ligt stil na een hack. Hackers wisten via een statusdashboard een beheersysteem van de supercomputer binnen te dringen. Mogelijk hebben ze daarbij gegevens gestolen.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254678/krachtigste-supercomputer-van-japan-is-offline-na-hack.html#reacties</comments>
-  </item>
-  <item>
-    <title>Microsoft gaat strijd aan met OpenAI en Anthropic met nieuw programmeermodel</title>
-    <link>https://tweakers.net/nieuws/254670/microsoft-gaat-strijd-aan-met-openai-en-anthropic-met-nieuw-programmeermodel.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254670</guid>
-    <pubDate>Wed, 18 Nov 2026 14:02:55 +0100</pubDate>
-    <description>Microsoft heeft zijn tweede programmeermodel aangekondigd. MAI Code 2 zou vergelijkbaar presteren met OpenAI's GPT 6.1 Sol en Anthropics Claude Opus 5.5. De prijs van het model zou lager liggen dan bij de concurrentie.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/254670/microsoft-gaat-strijd-aan-met-openai-en-anthropic-met-nieuw-programmeermodel.html#reacties</comments>
-  </item>
-  <item>
-    <title>Google gaat tijdelijke Gemini-gesprekken 2 maanden bewaren, was eerst 72 uur</title>
-    <link>https://tweakers.net/nieuws/254672/google-gaat-tijdelijke-gemini-gesprekken-2-maanden-bewaren-was-eerst-72-uur.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254672</guid>
-    <pubDate>Wed, 18 Nov 2026 13:16:25 +0100</pubDate>
-    <description>Google slaat tijdelijke Gemini-gesprekken voortaan 'ongeveer' 2 maanden op voordat ze verwijderd worden. Eerst was dat 72 uur. Het is niet duidelijk waarom Google dit heeft aangepast. Gebruikers kunnen er niet voor kiezen om gesprekken sneller te verwijderen.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Websites en community's</category>
-    <comments>https://tweakers.net/nieuws/254672/google-gaat-tijdelijke-gemini-gesprekken-2-maanden-bewaren-was-eerst-72-uur.html#reacties</comments>
-  </item>
-  <item>
-    <title>Grand Theft Auto VI is best gereviewde game ooit op Metacritic</title>
-    <link>https://tweakers.net/nieuws/254668/grand-theft-auto-vi-is-best-gereviewde-game-ooit-op-metacritic.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254668</guid>
-    <pubDate>Wed, 18 Nov 2026 12:47:07 +0100</pubDate>
-    <description>Grand Theft Auto VI komt op donderdag eindelijk uit, maar de eerste reviews staan al online. De game heeft een score van 99 op Metacritic, op basis van meer dan honderd verschillende recensies. Daarmee is het momenteel de best gereviewde game aller tijden.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254668/grand-theft-auto-vi-is-best-gereviewde-game-ooit-op-metacritic.html#reacties</comments>
   </item>
 </channel>
 </rss>

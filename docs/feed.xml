@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 19 Dec 2026 11:04:07 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 15:52:01 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Minister VS wil dat chipmakers gesmokkelde AI-chips op afstand bricken</title>
+    <link>https://tweakers.net/nieuws/255834/minister-vs-wil-dat-chipmakers-gesmokkelde-ai-chips-op-afstand-bricken.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255834</guid>
+    <pubDate>Sat, 19 Dec 2026 12:49:31 +0100</pubDate>
+    <description>De Amerikaanse overheid werkt aan nieuwe regels die chipsmokkel moeten tegengaan. Dat zei handelsminister Howard Lutnick deze week tijdens zijn verhoor voor de senaat. Hij wil dat chipmakers op afstand hun AI-chips bricken als ze worden gesmokkeld naar landen als China.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255834/minister-vs-wil-dat-chipmakers-gesmokkelde-ai-chips-op-afstand-bricken.html#reacties</comments>
+  </item>
   <item>
     <title>Google maakt Linux-apps op Googlebook installeerbaar met één muisklik</title>
     <link>https://tweakers.net/nieuws/255828/google-maakt-linux-apps-op-googlebook-installeerbaar-met-een-muisklik.html</link>
@@ -4975,96 +4985,6 @@
     <dc:creator>Arnoud Wokke</dc:creator>
     <category>Nieuws / Tablets en telefoons / Smartphones</category>
     <comments>https://tweakers.net/nieuws/254732/android-apps-moeten-over-vijf-maanden-vouwbare-smartphones-ondersteunen.html#reacties</comments>
-  </item>
-  <item>
-    <title>TrendForce voorspelt vanaf 2027 prijsdaling van nandflash door overaanbod</title>
-    <link>https://tweakers.net/nieuws/254714/trendforce-voorspelt-vanaf-2027-prijsdaling-van-nandflash-door-overaanbod.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254714</guid>
-    <pubDate>Thu, 19 Nov 2026 16:49:13 +0100</pubDate>
-    <description>TrendForce verwacht dat de prijzen van nandflashgeheugen, dat wordt gebruikt in onder meer ssd's en USB-sticks, vanaf 2027 zullen dalen. De marktonderzoeker verwacht dat het aanbod in 2027 de vraag zal overstijgen.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Computers / Geheugenkaarten</category>
-    <comments>https://tweakers.net/nieuws/254714/trendforce-voorspelt-vanaf-2027-prijsdaling-van-nandflash-door-overaanbod.html#reacties</comments>
-  </item>
-  <item>
-    <title>'Streamingdienst SkyShowtime stopt eind volgend jaar'</title>
-    <link>https://tweakers.net/nieuws/254730/streamingdienst-skyshowtime-stopt-eind-volgend-jaar.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254730</guid>
-    <pubDate>Thu, 19 Nov 2026 16:01:23 +0100</pubDate>
-    <description>Comcast en Skydance stoppen eind volgend jaar met hun gezamenlijke streamingdienst, zo meldt The Hollywood Reporter op basis van een interne memo. Ook in Nederland verdwijnt dan SkyShowtime. Het was al langer duidelijk dat de streamingdienst mogelijk zou stoppen.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Beeld en geluid / Audio</category>
-    <comments>https://tweakers.net/nieuws/254730/streamingdienst-skyshowtime-stopt-eind-volgend-jaar.html#reacties</comments>
-  </item>
-  <item>
-    <title>Canva laat gebruikers alle generatieve-AI-functies met één knop uitzetten</title>
-    <link>https://tweakers.net/nieuws/254728/canva-laat-gebruikers-alle-generatieve-ai-functies-met-een-knop-uitzetten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254728</guid>
-    <pubDate>Thu, 19 Nov 2026 15:53:27 +0100</pubDate>
-    <description>Designtool Canva introduceert een knop om alle functies die gebruikmaken van generatieve AI in één keer uit te schakelen. De functie is per direct beschikbaar. Ook is er een schakelaar om minder door AI gemaakte content te zien bij het zoeken.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Software</category>
-    <comments>https://tweakers.net/nieuws/254728/canva-laat-gebruikers-alle-generatieve-ai-functies-met-een-knop-uitzetten.html#reacties</comments>
-  </item>
-  <item>
-    <title>Achtergrond - Malware via IKEA en VI.nl: zo konden gewone sites iPhones infecteren</title>
-    <link>https://tweakers.net/reviews/15632/malware-via-ikea-en-vi-punt-nl-zo-konden-gewone-sites-iphones-infecteren.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15632</guid>
-    <pubDate>Thu, 19 Nov 2026 15:30:00 +0100</pubDate>
-    <description>De afgelopen paar weken zijn er diverse incidenten geweest waarbij normale sites malware gingen verspreiden via code van derden. Hoe zit dat precies en wat vindt het NCSC ervan?</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Achtergrond / IT Pro / Internet</category>
-    <comments>https://tweakers.net/reviews/15632/malware-via-ikea-en-vi-punt-nl-zo-konden-gewone-sites-iphones-infecteren.html#reacties</comments>
-  </item>
-  <item>
-    <title>Mistral brengt desktopapp van AI-agent Vibe uit voor macOS en Windows</title>
-    <link>https://tweakers.net/nieuws/254720/mistral-brengt-desktopapp-van-ai-agent-vibe-uit-voor-macos-en-windows.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254720</guid>
-    <pubDate>Thu, 19 Nov 2026 15:17:16 +0100</pubDate>
-    <description>Mistral heeft een desktopapp van zijn AI-agent Vibe uitgebracht voor macOS en Windows. Ondersteuning voor Linux-gebaseerde besturingssystemen volgt later, zo zegt het Franse bedrijf. De app ondersteunt werken met lokale bestanden, cloudsessies in een sandbox en parallelle sessies.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Software</category>
-    <comments>https://tweakers.net/nieuws/254720/mistral-brengt-desktopapp-van-ai-agent-vibe-uit-voor-macos-en-windows.html#reacties</comments>
-  </item>
-  <item>
-    <title>Tien jaar na release krijgen Instagram Stories eindelijk bewerkknop</title>
-    <link>https://tweakers.net/nieuws/254718/tien-jaar-na-release-krijgen-instagram-stories-eindelijk-bewerkknop.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254718</guid>
-    <pubDate>Thu, 19 Nov 2026 14:45:41 +0100</pubDate>
-    <description>Instagram laat gebruikers hun Stories bewerken tot een kwartier na het plaatsen. Dat voorkomt dat gebruikers na een typfout een foto of filmpje moeten verwijderen en opnieuw moeten uploaden. Het is onbekend waarom Instagram hier nu pas mee komt.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / IT Pro / Websites en community's</category>
-    <comments>https://tweakers.net/nieuws/254718/tien-jaar-na-release-krijgen-instagram-stories-eindelijk-bewerkknop.html#reacties</comments>
-  </item>
-  <item>
-    <title>Google mag 600 miljoen berichten van failliete Spirit Airlines kopen voor AI</title>
-    <link>https://tweakers.net/nieuws/254716/google-mag-600-miljoen-berichten-van-failliete-spirit-airlines-kopen-voor-ai.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254716</guid>
-    <pubDate>Thu, 19 Nov 2026 14:38:00 +0100</pubDate>
-    <description>Een rechter in New York keurt Googles aankoop van Spirit Airlines-bedrijfsdata goed. De Amerikaanse luchtvaartmaatschappij ging failliet en sloot een datadeal met Google voor 10 miljoen dollar. De vakbond Association of Flight Attendants-CWA vocht dit aan, kreeg concessies en trok het bezwaar in.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Marktontwikkelingen</category>
-    <comments>https://tweakers.net/nieuws/254716/google-mag-600-miljoen-berichten-van-failliete-spirit-airlines-kopen-voor-ai.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nvidia-drivers zouden tot 30GB per uur onnodig naar ssd's schrijven</title>
-    <link>https://tweakers.net/nieuws/254712/nvidia-drivers-zouden-tot-30gb-per-uur-onnodig-naar-ssds-schrijven.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254712</guid>
-    <pubDate>Thu, 19 Nov 2026 14:08:12 +0100</pubDate>
-    <description>De Nvidia GeForce-drivers zouden onnodig veel data naar ssd's schrijven. Gebruikers melden dat de drivers tot 30GB per uur naar hun ssd schrijven. AMD-drivers hadden eerder in november al een soortgelijk probleem.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Computers / Videokaarten</category>
-    <comments>https://tweakers.net/nieuws/254712/nvidia-drivers-zouden-tot-30gb-per-uur-onnodig-naar-ssds-schrijven.html#reacties</comments>
-  </item>
-  <item>
-    <title>Grote cyberaanval treft Europese Commissie, datalek is niet uitgesloten</title>
-    <link>https://tweakers.net/nieuws/254710/grote-cyberaanval-treft-europese-commissie-datalek-is-niet-uitgesloten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254710</guid>
-    <pubDate>Thu, 19 Nov 2026 12:29:21 +0100</pubDate>
-    <description>Hackers hebben een cyberaanval uitgevoerd op de Europese Commissie, meldt Politico. Daardoor waren een aantal systemen van de organisatie dagenlang offline. De Commissie onderzoekt nog of de criminelen ook persoonsgegevens hebben gestolen.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/254710/grote-cyberaanval-treft-europese-commissie-datalek-is-niet-uitgesloten.html#reacties</comments>
   </item>
 </channel>
 </rss>

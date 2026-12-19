@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 18 Dec 2026 21:04:33 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 05:41:01 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>How-to - Zo bouw je zelf een pc</title>
+    <link>https://tweakers.net/reviews/15442/zo-bouw-je-zelf-een-pc.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15442</guid>
+    <pubDate>Sat, 19 Dec 2026 06:00:00 +0100</pubDate>
+    <description>Bouw zelf je eigen pc! In deze handleiding leggen we stap voor stap uit hoe de bouw van een pc in zijn werk gaat.</description>
+    <dc:creator>Tomas Hochstenbach</dc:creator>
+    <category>How-to / Computers / Basiscomponenten</category>
+    <comments>https://tweakers.net/reviews/15442/zo-bouw-je-zelf-een-pc.html#reacties</comments>
+  </item>
   <item>
     <title>Microsoft vervroegt overstap op postquantumcryptografie naar 2027</title>
     <link>https://tweakers.net/nieuws/255824/microsoft-vervroegt-overstap-op-postquantumcryptografie-naar-2027.html</link>

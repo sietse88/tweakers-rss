@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 19 Dec 2026 05:41:01 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 11:04:07 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,26 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Google maakt Linux-apps op Googlebook installeerbaar met één muisklik</title>
+    <link>https://tweakers.net/nieuws/255828/google-maakt-linux-apps-op-googlebook-installeerbaar-met-een-muisklik.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255828</guid>
+    <pubDate>Sat, 19 Dec 2026 11:42:28 +0100</pubDate>
+    <description>Google heeft een preview van een nieuwe Apps Lab-functie uitgebracht voor Googlebook OS. Gebruikers kunnen daarmee gemakkelijker Linux-apps draaien op hun Googlebook. Voorheen moest dat via een omslachtig installatieproces in de terminal.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Computers / Laptops</category>
+    <comments>https://tweakers.net/nieuws/255828/google-maakt-linux-apps-op-googlebook-installeerbaar-met-een-muisklik.html#reacties</comments>
+  </item>
+  <item>
+    <title>Pepper waarschuwt voor datalek waarbij gehashte wachtwoorden zijn gestolen</title>
+    <link>https://tweakers.net/nieuws/255826/pepper-waarschuwt-voor-datalek-waarbij-gehashte-wachtwoorden-zijn-gestolen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255826</guid>
+    <pubDate>Sat, 19 Dec 2026 09:57:08 +0100</pubDate>
+    <description>Aanbiedingenwebsite Pepper waarschuwt gebruikers voor een datalek. Daarbij zijn volgens het platform onder andere gebruikersnamen en gehashte wachtwoorden gestolen. Pepper vraagt gebruikers om uit voorzorg hun wachtwoord te veranderen.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255826/pepper-waarschuwt-voor-datalek-waarbij-gehashte-wachtwoorden-zijn-gestolen.html#reacties</comments>
+  </item>
   <item>
     <title>How-to - Zo bouw je zelf een pc</title>
     <link>https://tweakers.net/reviews/15442/zo-bouw-je-zelf-een-pc.html</link>
@@ -5045,66 +5065,6 @@
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / IT Pro / Politiek en recht</category>
     <comments>https://tweakers.net/nieuws/254710/grote-cyberaanval-treft-europese-commissie-datalek-is-niet-uitgesloten.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nederlandse privacywaakhond raadt AI-camerabrillen af na zorgwekkende tests</title>
-    <link>https://tweakers.net/nieuws/254706/nederlandse-privacywaakhond-raadt-ai-camerabrillen-af-na-zorgwekkende-tests.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254706</guid>
-    <pubDate>Thu, 19 Nov 2026 11:25:52 +0100</pubDate>
-    <description>De Nederlandse Autoriteit Persoonsgegevens raadt consumenten af een AI-camerabril te kopen. Dat doet de toezichthouder na onderzoek naar zes van dit soort brillen. Volgens de AP vormen de brillen ernstige risico's voor de veiligheid van gebruikers en omstanders.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartglasses</category>
-    <comments>https://tweakers.net/nieuws/254706/nederlandse-privacywaakhond-raadt-ai-camerabrillen-af-na-zorgwekkende-tests.html#reacties</comments>
-  </item>
-  <item>
-    <title>Gemini 4 Neon is Googles vierde nieuwe AI-model in korte tijd</title>
-    <link>https://tweakers.net/nieuws/254708/gemini-4-neon-is-googles-vierde-nieuwe-ai-model-in-korte-tijd.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254708</guid>
-    <pubDate>Thu, 19 Nov 2026 11:02:41 +0100</pubDate>
-    <description>Google heeft Gemini 4 Neon uitgebracht. Het bedrijf plaatst het model tussen het lichtere Hydrogen en het krachtigere Carbon. Neon is na Argon, Carbon en Hydrogen het vierde model dat Google sinds oktober heeft uitgebracht.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Software development</category>
-    <comments>https://tweakers.net/nieuws/254708/gemini-4-neon-is-googles-vierde-nieuwe-ai-model-in-korte-tijd.html#reacties</comments>
-  </item>
-  <item>
-    <title>Hackers verstoppen wachtwoordstelende malware in Microsofts Agent Framework</title>
-    <link>https://tweakers.net/nieuws/254702/hackers-verstoppen-wachtwoordstelende-malware-in-microsofts-agent-framework.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254702</guid>
-    <pubDate>Thu, 19 Nov 2026 09:53:44 +0100</pubDate>
-    <description>Hackers hebben op 17 november twee versies van Microsofts Agent Framework-package verspreid met malware die wachtwoorden en andere gevoelige informatie steelt. Dat melden onderzoekers van verschillende bedrijven, waaronder OX Security en Socket.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254702/hackers-verstoppen-wachtwoordstelende-malware-in-microsofts-agent-framework.html#reacties</comments>
-  </item>
-  <item>
-    <title>WhatsApp verhoogt maximale grootte van groepen naar 1500 leden</title>
-    <link>https://tweakers.net/nieuws/254704/whatsapp-verhoogt-maximale-grootte-van-groepen-naar-1500-leden.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254704</guid>
-    <pubDate>Thu, 19 Nov 2026 09:32:49 +0100</pubDate>
-    <description>WhatsApp verhoogt de maximale grootte van chatgroepen naar 1500 gebruikers, meldt WABetaInfo. Voorheen kon een groep maximaal 1024 leden bevatten. WhatsApp rolt de functie uit naar gebruikers op iOS en Android.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/254704/whatsapp-verhoogt-maximale-grootte-van-groepen-naar-1500-leden.html#reacties</comments>
-  </item>
-  <item>
-    <title>'Twee jubileum-iPhones krijgen bijna onzichtbare schermranden'</title>
-    <link>https://tweakers.net/nieuws/254700/twee-jubileum-iphones-krijgen-bijna-onzichtbare-schermranden.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254700</guid>
-    <pubDate>Thu, 19 Nov 2026 08:08:54 +0100</pubDate>
-    <description>Apple ontwikkelt vier iPhone-modellen ter ere van het twintigjarige jubileum van de telefoon, meldt Ice Universe. Twee van de vier apparaten hebben volgens de leaker vlakke glazen schermen en bij de andere twee is het glas om de randen gebogen. Daardoor zouden de schermranden bijna onzichtbaar zijn.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254700/twee-jubileum-iphones-krijgen-bijna-onzichtbare-schermranden.html#reacties</comments>
-  </item>
-  <item>
-    <title>Preview - Rockstar brengt grootste game ooit uit - De eerste indrukken van GTA VI</title>
-    <link>https://tweakers.net/reviews/15642/rockstar-brengt-grootste-game-ooit-uit-de-eerste-indrukken-van-gta-vi.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15642</guid>
-    <pubDate>Thu, 19 Nov 2026 08:00:00 +0100</pubDate>
-    <description>Het grootste entertainmentproduct is donderdag officieel uitgebracht. Tweakers dook een dagje eerder al in de eerste uurtjes van de game.</description>
-    <dc:creator>Jurian Ubachs</dc:creator>
-    <category>Preview / Gaming / Games</category>
-    <comments>https://tweakers.net/reviews/15642/rockstar-brengt-grootste-game-ooit-uit-de-eerste-indrukken-van-gta-vi.html#reacties</comments>
   </item>
 </channel>
 </rss>

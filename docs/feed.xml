@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 19 Dec 2026 15:52:01 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 19:45:23 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4915,76 +4915,6 @@
     <dc:creator>Kevin Krikhaar</dc:creator>
     <category>Nieuws / Gaming / Games</category>
     <comments>https://tweakers.net/nieuws/254748/cyberleek-zet-209gb-aan-vermeende-gta-vi-bestanden-online-executable-ontbreekt.html#reacties</comments>
-  </item>
-  <item>
-    <title>Rond 40.000 mensen bij Europese Commissie hebben op Matrix gebaseerde chatapp</title>
-    <link>https://tweakers.net/nieuws/254744/rond-40000-mensen-bij-europese-commissie-hebben-op-matrix-gebaseerde-chatapp.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254744</guid>
-    <pubDate>Thu, 19 Nov 2026 20:40:00 +0100</pubDate>
-    <description>Ongeveer 40.000 mensen die bij de Europese Commissie werken hebben de afgelopen maanden een op Matrix gebaseerde chatapp gekregen. Een versie voor smartphones volgt in de komende tijd.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Software</category>
-    <comments>https://tweakers.net/nieuws/254744/rond-40000-mensen-bij-europese-commissie-hebben-op-matrix-gebaseerde-chatapp.html#reacties</comments>
-  </item>
-  <item>
-    <title>NS wil storingen verminderen door software naar Microsoft-cloud te verplaatsen</title>
-    <link>https://tweakers.net/nieuws/254742/ns-wil-storingen-verminderen-door-software-naar-microsoft-cloud-te-verplaatsen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254742</guid>
-    <pubDate>Thu, 19 Nov 2026 20:15:00 +0100</pubDate>
-    <description>De Nederlandse Spoorwegen verwachten het aantal storingen vanaf volgend jaar flink te verminderen door ongeveer dertig applicaties te verplaatsen naar Microsoft Azure. Daarmee wordt de NS wel meer afhankelijk van een Amerikaanse aanbieder.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Software</category>
-    <comments>https://tweakers.net/nieuws/254742/ns-wil-storingen-verminderen-door-software-naar-microsoft-cloud-te-verplaatsen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Ontwikkelaars kunnen Lens voor Snapchat bouwen met AI-tools als Codex</title>
-    <link>https://tweakers.net/nieuws/254738/ontwikkelaars-kunnen-lens-voor-snapchat-bouwen-met-ai-tools-als-codex.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254738</guid>
-    <pubDate>Thu, 19 Nov 2026 19:45:00 +0100</pubDate>
-    <description>Ontwikkelaars kunnen via tools als Claude Code, Codex of Cursor een Lens voor Snapchat maken en publiceren, zonder zelf code te schrijven. Dat heeft Snap bekendgemaakt. Daarvoor kunnen ze Easy Lens CLI gebruiken.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Software</category>
-    <comments>https://tweakers.net/nieuws/254738/ontwikkelaars-kunnen-lens-voor-snapchat-bouwen-met-ai-tools-als-codex.html#reacties</comments>
-  </item>
-  <item>
-    <title>Waardering Anthropic is twee biljoen dollar bij grootste beursgang tot nu toe</title>
-    <link>https://tweakers.net/nieuws/254740/waardering-anthropic-is-twee-biljoen-dollar-bij-grootste-beursgang-tot-nu-toe.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254740</guid>
-    <pubDate>Thu, 19 Nov 2026 19:00:42 +0100</pubDate>
-    <description>Anthropic is naar de beurs gegaan. Het aandeel van het AI-bedrijf, bekend van de AI-dienst Claude, opende een derde hoger dan de introductieprijs. Daarmee is dit de grootste beursgang tot nu toe. Het vorige record stond op naam van SpaceX.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254740/waardering-anthropic-is-twee-biljoen-dollar-bij-grootste-beursgang-tot-nu-toe.html#reacties</comments>
-  </item>
-  <item>
-    <title>Politie: datalek Revolut leidde tot pogingen tot geweld in Den Haag en Amsterdam</title>
-    <link>https://tweakers.net/nieuws/254736/politie-datalek-revolut-leidde-tot-pogingen-tot-geweld-in-den-haag-en-amsterdam.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254736</guid>
-    <pubDate>Thu, 19 Nov 2026 18:33:00 +0100</pubDate>
-    <description>Het datalek van een paar maanden geleden bij de online bank Revolut heeft in Amsterdam en Den Haag geleid tot pogingen tot geweld. Dat meldt de politie. Vermoedelijk wilden criminelen slachtoffers overvallen om cryptovaluta in handen te krijgen.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254736/politie-datalek-revolut-leidde-tot-pogingen-tot-geweld-in-den-haag-en-amsterdam.html#reacties</comments>
-  </item>
-  <item>
-    <title>Proton Easy Switch ondersteunt nu ook overstappen vanaf Google Drive</title>
-    <link>https://tweakers.net/nieuws/254734/proton-easy-switch-ondersteunt-nu-ook-overstappen-vanaf-google-drive.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254734</guid>
-    <pubDate>Thu, 19 Nov 2026 17:54:00 +0100</pubDate>
-    <description>Proton voegt ondersteuning voor Google Drive toe aan zijn overstaptool Easy Switch. Daardoor kunnen gebruikers overstappen van Google Drive naar Proton Drive en daarbij gelijk al hun bestanden overzetten.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Opslag</category>
-    <comments>https://tweakers.net/nieuws/254734/proton-easy-switch-ondersteunt-nu-ook-overstappen-vanaf-google-drive.html#reacties</comments>
-  </item>
-  <item>
-    <title>Android-apps moeten over vijf maanden vouwbare smartphones ondersteunen</title>
-    <link>https://tweakers.net/nieuws/254732/android-apps-moeten-over-vijf-maanden-vouwbare-smartphones-ondersteunen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254732</guid>
-    <pubDate>Thu, 19 Nov 2026 17:05:17 +0100</pubDate>
-    <description>Android-apps moeten over vijf maanden vouwbare smartphones ondersteunen, anders komen updates niet langer in de Google Play Store. Ook moeten ontwikkelaars screenshots uploaden die laten zien hoe hun app eruitziet op een vouwbare telefoon.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254732/android-apps-moeten-over-vijf-maanden-vouwbare-smartphones-ondersteunen.html#reacties</comments>
   </item>
 </channel>
 </rss>

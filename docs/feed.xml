@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 19 Dec 2026 19:45:23 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 07:02:34 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Round-up - Round-up: 6 techboeken (en een film) die wij dit jaar lazen (en zagen)</title>
+    <link>https://tweakers.net/reviews/15460/round-up-6-techboeken-en-een-film-die-wij-dit-jaar-lazen-en-zagen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15460</guid>
+    <pubDate>Sun, 20 Dec 2026 06:00:00 +0100</pubDate>
+    <description>In deze round-up zetten we de beste boeken onder elkaar die we in 2026 lazen.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Round-up / Computers / Overige boeken</category>
+    <comments>https://tweakers.net/reviews/15460/round-up-6-techboeken-en-een-film-die-wij-dit-jaar-lazen-en-zagen.html#reacties</comments>
+  </item>
   <item>
     <title>Minister VS wil dat chipmakers gesmokkelde AI-chips op afstand bricken</title>
     <link>https://tweakers.net/nieuws/255834/minister-vs-wil-dat-chipmakers-gesmokkelde-ai-chips-op-afstand-bricken.html</link>

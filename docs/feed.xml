@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 20 Dec 2026 17:50:49 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 21:28:26 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4755,36 +4755,6 @@
     <dc:creator>Willem de Moor</dc:creator>
     <category>Review / Beeld en geluid / Thuisbatterijen</category>
     <comments>https://tweakers.net/reviews/15602/jackery-solarvault-3-pro-max-ac-thuisbatterij-modulair-met-hoog-rendement.html#reacties</comments>
-  </item>
-  <item>
-    <title>Kunstenaars keren Etsy de rug toe nu het platform AI-modellen gaat trainen</title>
-    <link>https://tweakers.net/nieuws/254790/kunstenaars-keren-etsy-de-rug-toe-nu-het-platform-ai-modellen-gaat-trainen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254790</guid>
-    <pubDate>Fri, 20 Nov 2026 21:07:10 +0100</pubDate>
-    <description>Veel contentmakers keren Etsy de rug toe omdat het kunstenaarsplatform hun kunst en content gaat gebruiken om AI-modellen te trainen. Etsy veranderde onlangs de algemene voorwaarden, kort nadat het juist had besloten om AI-content op het platform aan te pakken.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / IT Pro / Websites en community's</category>
-    <comments>https://tweakers.net/nieuws/254790/kunstenaars-keren-etsy-de-rug-toe-nu-het-platform-ai-modellen-gaat-trainen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Google trekt in januari definitief de stekker uit de Nest-app</title>
-    <link>https://tweakers.net/nieuws/254782/google-trekt-in-januari-definitief-de-stekker-uit-de-nest-app.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254782</guid>
-    <pubDate>Fri, 20 Nov 2026 19:32:13 +0100</pubDate>
-    <description>Google stopt definitief met de losstaande Nest-app. Die werkt vanaf 25 januari volgend jaar niet meer. Gebruikers moeten dan migreren naar Google Home. Het bedrijf zette die overstap al jaren geleden in. Zelfgemaakte, opgeslagen videoclips worden niet automatisch overgezet, maar apparaten wel.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Beeld en geluid / Smarthome</category>
-    <comments>https://tweakers.net/nieuws/254782/google-trekt-in-januari-definitief-de-stekker-uit-de-nest-app.html#reacties</comments>
-  </item>
-  <item>
-    <title>Ernstige bugs in nginx maken het mogelijk om op webservers code uit te voeren</title>
-    <link>https://tweakers.net/nieuws/254774/ernstige-bugs-in-nginx-maken-het-mogelijk-om-op-webservers-code-uit-te-voeren.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254774</guid>
-    <pubDate>Fri, 20 Nov 2026 19:11:20 +0100</pubDate>
-    <description>Er zit een reeks ernstige kwetsbaarheden in nginx. Die maken het mogelijk om code uit te voeren op webservers waar de tool op draait. Dat is extra gevaarlijk, omdat nginx vaak gebruikt wordt als een reverse proxy, waardoor servers vanaf internet bereikbaar zijn. De bug heet Nginx2Root en bestaat feitelijk uit vijf verschillende kwetsbaarheden, waarvan er twee extra ernstig zijn.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254774/ernstige-bugs-in-nginx-maken-het-mogelijk-om-op-webservers-code-uit-te-voeren.html#reacties</comments>
   </item>
 </channel>
 </rss>

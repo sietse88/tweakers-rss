@@ -40,39 +40,6 @@
   "pubDate": "Tue, 08 Dec 2026 17:13:00 +0100",
   "title": "Play Store-versie Rabobank-app is weer beschikbaar op alternatieve Android-roms"
  },
- "https://tweakers.net/nieuws/254774": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / Computers / Beveiliging en antivirus",
-  "comments": "https://tweakers.net/nieuws/254774/ernstige-bugs-in-nginx-maken-het-mogelijk-om-op-webservers-code-uit-te-voeren.html#reacties",
-  "description": "Er zit een reeks ernstige kwetsbaarheden in nginx. Die maken het mogelijk om code uit te voeren op webservers waar de tool op draait. Dat is extra gevaarlijk, omdat nginx vaak gebruikt wordt als een reverse proxy, waardoor servers vanaf internet bereikbaar zijn. De bug heet Nginx2Root en bestaat feitelijk uit vijf verschillende kwetsbaarheden, waarvan er twee extra ernstig zijn.",
-  "first": "Fri, 20 Nov 2026 18:52:14 +0000",
-  "guid": "https://tweakers.net/nieuws/254774",
-  "link": "https://tweakers.net/nieuws/254774/ernstige-bugs-in-nginx-maken-het-mogelijk-om-op-webservers-code-uit-te-voeren.html",
-  "pubDate": "Fri, 20 Nov 2026 19:11:20 +0100",
-  "title": "Ernstige bugs in nginx maken het mogelijk om op webservers code uit te voeren"
- },
- "https://tweakers.net/nieuws/254782": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / Beeld en geluid / Smarthome",
-  "comments": "https://tweakers.net/nieuws/254782/google-trekt-in-januari-definitief-de-stekker-uit-de-nest-app.html#reacties",
-  "description": "Google stopt definitief met de losstaande Nest-app. Die werkt vanaf 25 januari volgend jaar niet meer. Gebruikers moeten dan migreren naar Google Home. Het bedrijf zette die overstap al jaren geleden in. Zelfgemaakte, opgeslagen videoclips worden niet automatisch overgezet, maar apparaten wel.",
-  "first": "Fri, 20 Nov 2026 18:52:14 +0000",
-  "guid": "https://tweakers.net/nieuws/254782",
-  "link": "https://tweakers.net/nieuws/254782/google-trekt-in-januari-definitief-de-stekker-uit-de-nest-app.html",
-  "pubDate": "Fri, 20 Nov 2026 19:32:13 +0100",
-  "title": "Google trekt in januari definitief de stekker uit de Nest-app"
- },
- "https://tweakers.net/nieuws/254790": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / IT Pro / Websites en community's",
-  "comments": "https://tweakers.net/nieuws/254790/kunstenaars-keren-etsy-de-rug-toe-nu-het-platform-ai-modellen-gaat-trainen.html#reacties",
-  "description": "Veel contentmakers keren Etsy de rug toe omdat het kunstenaarsplatform hun kunst en content gaat gebruiken om AI-modellen te trainen. Etsy veranderde onlangs de algemene voorwaarden, kort nadat het juist had besloten om AI-content op het platform aan te pakken.",
-  "first": "Fri, 20 Nov 2026 20:22:24 +0000",
-  "guid": "https://tweakers.net/nieuws/254790",
-  "link": "https://tweakers.net/nieuws/254790/kunstenaars-keren-etsy-de-rug-toe-nu-het-platform-ai-modellen-gaat-trainen.html",
-  "pubDate": "Fri, 20 Nov 2026 21:07:10 +0100",
-  "title": "Kunstenaars keren Etsy de rug toe nu het platform AI-modellen gaat trainen"
- },
  "https://tweakers.net/nieuws/254792": {
   "author": "Yannick Spinner",
   "category": "Nieuws / Gaming / Games",

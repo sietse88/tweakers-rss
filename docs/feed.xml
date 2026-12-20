@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 20 Dec 2026 07:02:34 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 13:13:25 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -16,14 +16,54 @@
     <height>192</height>
   </image>
   <item>
-    <title>Round-up - Round-up: 6 techboeken (en een film) die wij dit jaar lazen (en zagen)</title>
-    <link>https://tweakers.net/reviews/15460/round-up-6-techboeken-en-een-film-die-wij-dit-jaar-lazen-en-zagen.html</link>
+    <title>Frans OM: hackers stalen niet 100 miljoen euro, maar 220 miljoen euro bij bank</title>
+    <link>https://tweakers.net/nieuws/255842/frans-om-hackers-stalen-niet-100-miljoen-euro-maar-220-miljoen-euro-bij-bank.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255842</guid>
+    <pubDate>Sun, 20 Dec 2026 13:09:27 +0100</pubDate>
+    <description>Hackers stalen begin november geen 100 miljoen euro, maar 220 miljoen euro bij de Franse bank Crédit Mutuel Arkéa. Dat zegt het Franse OM in een update, waarin het aangeeft dat het nog niet om een definitief bedrag gaat. In het onderzoek naar de hack zijn er inmiddels negen verdachten, van wie er vijf in voorlopige hechtenis zitten.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255842/frans-om-hackers-stalen-niet-100-miljoen-euro-maar-220-miljoen-euro-bij-bank.html#reacties</comments>
+  </item>
+  <item>
+    <title>Nvidia GeForce NOW krijgt betere hdr-kwaliteit met HDR10+ en HDR10+ Adaptive</title>
+    <link>https://tweakers.net/nieuws/255840/nvidia-geforce-now-krijgt-betere-hdr-kwaliteit-met-hdr10+-en-hdr10+-adaptive.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255840</guid>
+    <pubDate>Sun, 20 Dec 2026 11:44:52 +0100</pubDate>
+    <description>Nvidia's cloudgamingdienst GeForce NOW gaat HDR10+ en HDR10+ Adaptive ondersteunen. Dit betekent dat de hdr-kwaliteit van games beter wordt, zolang games en de hardware het ondersteunen. Het is voor het eerst dat games HDR10+ Adaptive ondersteunen.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255840/nvidia-geforce-now-krijgt-betere-hdr-kwaliteit-met-hdr10+-en-hdr10+-adaptive.html#reacties</comments>
+  </item>
+  <item>
+    <title>Nederland wil hostingbedrijven via DSA verplichten hun klanten te kennen</title>
+    <link>https://tweakers.net/nieuws/255838/nederland-wil-hostingbedrijven-via-dsa-verplichten-hun-klanten-te-kennen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255838</guid>
+    <pubDate>Sun, 20 Dec 2026 11:14:49 +0100</pubDate>
+    <description>Het Nederlandse kabinet wil dat hostingdiensten wettelijk verplicht worden te weten wie hun klanten zijn. Dat moet het opsporen van criminelen achter schadelijke websites makkelijker maken. Het kabinet wil deze verplichting opnemen in de Europese Digital Services Act (DSA).</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / IT Pro / Websites en community's</category>
+    <comments>https://tweakers.net/nieuws/255838/nederland-wil-hostingbedrijven-via-dsa-verplichten-hun-klanten-te-kennen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Bpost kan door cyberaanval geen nieuwe verzendlabels voor webwinkels maken</title>
+    <link>https://tweakers.net/nieuws/255836/bpost-kan-door-cyberaanval-geen-nieuwe-verzendlabels-voor-webwinkels-maken.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255836</guid>
+    <pubDate>Sun, 20 Dec 2026 09:52:11 +0100</pubDate>
+    <description>De Belgische postdienst Bpost kan door een cyberaanval geen nieuwe verzendlabels aanmaken voor webwinkels. Daardoor kan de postdienst nieuwe pakketjes niet meer versturen. De Belgische tak van PostNL neemt een deel van de bezorging over. Het is nog niet bekend of er persoonsgegevens zijn gestolen.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255836/bpost-kan-door-cyberaanval-geen-nieuwe-verzendlabels-voor-webwinkels-maken.html#reacties</comments>
+  </item>
+  <item>
+    <title>Round-up - 6 techboeken (en een film) die wij dit jaar lazen (en zagen)</title>
+    <link>https://tweakers.net/reviews/15460/6-techboeken-en-een-film-die-wij-dit-jaar-lazen-en-zagen.html</link>
     <guid isPermaLink="false">https://tweakers.net/reviews/15460</guid>
     <pubDate>Sun, 20 Dec 2026 06:00:00 +0100</pubDate>
     <description>In deze round-up zetten we de beste boeken onder elkaar die we in 2026 lazen.</description>
     <dc:creator>Arnoud Wokke</dc:creator>
     <category>Round-up / Computers / Overige boeken</category>
-    <comments>https://tweakers.net/reviews/15460/round-up-6-techboeken-en-een-film-die-wij-dit-jaar-lazen-en-zagen.html#reacties</comments>
+    <comments>https://tweakers.net/reviews/15460/6-techboeken-en-een-film-die-wij-dit-jaar-lazen-en-zagen.html#reacties</comments>
   </item>
   <item>
     <title>Minister VS wil dat chipmakers gesmokkelde AI-chips op afstand bricken</title>
@@ -4825,106 +4865,6 @@
     <dc:creator>Kevin Krikhaar</dc:creator>
     <category>Nieuws / Computers / Beveiliging en antivirus</category>
     <comments>https://tweakers.net/nieuws/254766/politie-hackt-bedrijfsnetwerk-van-tata-steel-in-onderzoek-naar-milieuvervuiling.html#reacties</comments>
-  </item>
-  <item>
-    <title>Duitsland: investeerders willen TikTok EU voor dubbele prijs VS-tak overnemen</title>
-    <link>https://tweakers.net/nieuws/254762/duitsland-investeerders-willen-tiktok-eu-voor-dubbele-prijs-vs-tak-overnemen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254762</guid>
-    <pubDate>Fri, 20 Nov 2026 13:52:27 +0100</pubDate>
-    <description>De Duitse minister van Cultuur, Wolfram Weimer, zegt tijdens een persconferentie investeerders te hebben gevonden die de Europese tak van TikTok willen overnemen voor ongeveer 25 miljard euro. Daarvoor zouden ze zo'n 75 tot 80 procent van de aandelen krijgen. TikTok zelf verzet zich tegen de poging om het sociale medium, net als in de VS, af te splitsen.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254762/duitsland-investeerders-willen-tiktok-eu-voor-dubbele-prijs-vs-tak-overnemen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Signal blokkeert screenshotmogelijkheid in mobiele apps om AI-agents te weren</title>
-    <link>https://tweakers.net/nieuws/254760/signal-blokkeert-screenshotmogelijkheid-in-mobiele-apps-om-ai-agents-te-weren.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254760</guid>
-    <pubDate>Fri, 20 Nov 2026 13:41:34 +0100</pubDate>
-    <description>Signal blokkeert de screenshotmogelijkheid voor iOS- en Android-gebruikers. Hiermee wil de versleuteldechatdienst voorkomen dat AI-agents met gesprekken kunnen meelezen. Op Windows-pc's blokkeert Signal screenshots al langer standaard.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Privacy</category>
-    <comments>https://tweakers.net/nieuws/254760/signal-blokkeert-screenshotmogelijkheid-in-mobiele-apps-om-ai-agents-te-weren.html#reacties</comments>
-  </item>
-  <item>
-    <title>.Deals - Hardware op Black Friday: hoe minder geheugen, hoe beter de deal</title>
-    <link>https://tweakers.net/reviews/15638/hardware-op-black-friday-hoe-minder-geheugen-hoe-beter-de-deal.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15638</guid>
-    <pubDate>Fri, 20 Nov 2026 13:30:00 +0100</pubDate>
-    <description>Met de gestegen geheugenprijzen hoef je geen deals op ssd's, ram en videokaarten te verwachten. Maar er zijn wel degelijk toffe deals op andere componenten.</description>
-    <dc:creator>Tomas Hochstenbach</dc:creator>
-    <category>.Deals / Computers / Basiscomponenten</category>
-    <comments>https://tweakers.net/reviews/15638/hardware-op-black-friday-hoe-minder-geheugen-hoe-beter-de-deal.html#reacties</comments>
-  </item>
-  <item>
-    <title>Citybuilder Town to City wint Dutch Game Award voor beste Nederlandse game</title>
-    <link>https://tweakers.net/nieuws/254754/citybuilder-town-to-city-wint-dutch-game-award-voor-beste-nederlandse-game.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254754</guid>
-    <pubDate>Fri, 20 Nov 2026 11:08:30 +0100</pubDate>
-    <description>Town to City van het Utrechtse Galaxy Grove is de beste Nederlandse game van 2026 volgens de Dutch Game Awards. De citybuilder wint ook de prijs voor de beste audio. De pc-port van Death Stranding 2 wint de prijs voor beste technologie.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254754/citybuilder-town-to-city-wint-dutch-game-award-voor-beste-nederlandse-game.html#reacties</comments>
-  </item>
-  <item>
-    <title>Apple werkt volgens offline gehaalde vacature aan zelfstandige AI-agent</title>
-    <link>https://tweakers.net/nieuws/254752/apple-werkt-volgens-offline-gehaalde-vacature-aan-zelfstandige-ai-agent.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254752</guid>
-    <pubDate>Fri, 20 Nov 2026 10:10:09 +0100</pubDate>
-    <description>Apple meldt in een vacaturetekst dat het bedrijf werkt aan een eigen AI-agent. Die zou net als de agents van onder meer OpenAI en Anthropic zelfstandig de pc van de gebruiker kunnen bedienen en kunnen programmeren.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/254752/apple-werkt-volgens-offline-gehaalde-vacature-aan-zelfstandige-ai-agent.html#reacties</comments>
-  </item>
-  <item>
-    <title>Best Buy Guide - Beste allround tv's</title>
-    <link>https://tweakers.net/best-buy-guide/televisies/beste-allround-tv</link>
-    <guid isPermaLink="false">https://tweakers.net/best-buy-guide/televisies/beste-allround-tv</guid>
-    <pubDate>Fri, 20 Nov 2026 10:00:00 +0100</pubDate>
-    <description>In deze BBG helpen we je bij het vinden van de beste allround televisie, waarbij we onder meer letten op beeld- en geluidskwaliteit, smart-tv en aansluitingen.</description>
-    <dc:creator>Sjef Weller</dc:creator>
-    <category>Best Buy Guide / Beeld en geluid / Televisies</category>
-    <comments>https://tweakers.net/best-buy-guide/televisies/beste-allround-tv#reacties</comments>
-  </item>
-  <item>
-    <title>Best Buy Guide - Beste miniledtelevisies</title>
-    <link>https://tweakers.net/best-buy-guide/televisies/beste-miniled-tv</link>
-    <guid isPermaLink="false">https://tweakers.net/best-buy-guide/televisies/beste-miniled-tv</guid>
-    <pubDate>Fri, 20 Nov 2026 10:00:00 +0100</pubDate>
-    <description>In deze BBG geven we gerichte adviezen voor de aankoop van een miniled-tv, waarbij we onder meer letten op beeld- en geluidskwaliteit, mogelijkheden en prijs.</description>
-    <dc:creator>Sjef Weller</dc:creator>
-    <category>Best Buy Guide / Beeld en geluid / Televisies</category>
-    <comments>https://tweakers.net/best-buy-guide/televisies/beste-miniled-tv#reacties</comments>
-  </item>
-  <item>
-    <title>Best Buy Guide - Beste oledtelevisies</title>
-    <link>https://tweakers.net/best-buy-guide/televisies/beste-oled-tv</link>
-    <guid isPermaLink="false">https://tweakers.net/best-buy-guide/televisies/beste-oled-tv</guid>
-    <pubDate>Fri, 20 Nov 2026 10:00:00 +0100</pubDate>
-    <description>In deze BBG geven we gerichte adviezen voor de aankoop van een oled-tv, waarbij we onder meer letten op beeld- en geluidskwaliteit en mogelijkheden.</description>
-    <dc:creator>Sjef Weller</dc:creator>
-    <category>Best Buy Guide / Beeld en geluid / Televisies</category>
-    <comments>https://tweakers.net/best-buy-guide/televisies/beste-oled-tv#reacties</comments>
-  </item>
-  <item>
-    <title>Google verplicht Android-appmakers vanaf januari tot identificatie</title>
-    <link>https://tweakers.net/nieuws/254750/google-verplicht-android-appmakers-vanaf-januari-tot-identificatie.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254750</guid>
-    <pubDate>Fri, 20 Nov 2026 09:20:30 +0100</pubDate>
-    <description>Android-ontwikkelaars moeten zich vanaf januari 2027 verplicht bij Google identificeren. Dat geldt ook voor makers van apps die buiten de Play Store om worden aangeboden.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254750/google-verplicht-android-appmakers-vanaf-januari-tot-identificatie.html#reacties</comments>
-  </item>
-  <item>
-    <title>Cyberleek zet 209GB aan vermeende GTA VI-bestanden online, executable ontbreekt</title>
-    <link>https://tweakers.net/nieuws/254748/cyberleek-zet-209gb-aan-vermeende-gta-vi-bestanden-online-executable-ontbreekt.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254748</guid>
-    <pubDate>Fri, 20 Nov 2026 08:06:56 +0100</pubDate>
-    <description>GTA VI-leaker Cyberleek heeft de vermeende XBOX-build van GTA VI online gezet. De leaker claimt dat het gaat om alle bestanden van de XBOX-versie van de game, minus de executable. Cyberleek dreigt die ook te lekken.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254748/cyberleek-zet-209gb-aan-vermeende-gta-vi-bestanden-online-executable-ontbreekt.html#reacties</comments>
   </item>
 </channel>
 </rss>

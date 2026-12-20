@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 20 Dec 2026 13:13:25 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 17:50:49 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4785,86 +4785,6 @@
     <dc:creator>Tijs Hofmans</dc:creator>
     <category>Nieuws / Computers / Beveiliging en antivirus</category>
     <comments>https://tweakers.net/nieuws/254774/ernstige-bugs-in-nginx-maken-het-mogelijk-om-op-webservers-code-uit-te-voeren.html#reacties</comments>
-  </item>
-  <item>
-    <title>Microsoft stopt met To Do, persoonlijke gebruikers raken alle taken kwijt</title>
-    <link>https://tweakers.net/nieuws/254778/microsoft-stopt-met-to-do-persoonlijke-gebruikers-raken-alle-taken-kwijt.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254778</guid>
-    <pubDate>Fri, 20 Nov 2026 18:12:29 +0100</pubDate>
-    <description>Microsoft stopt volgend jaar met de app To Do. De losstaande takenlijst wordt volledig geïntegreerd in Microsoft Planner. Planner is alleen beschikbaar voor zakelijke gebruikers. Persoonlijke gebruikers hebben daarmee pech. Ook zakelijke gebruikers hebben een probleem, want Microsoft migreert bestaande to do's niet bij de overstap.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / IT Pro / Internettoegang</category>
-    <comments>https://tweakers.net/nieuws/254778/microsoft-stopt-met-to-do-persoonlijke-gebruikers-raken-alle-taken-kwijt.html#reacties</comments>
-  </item>
-  <item>
-    <title>Tweede Kamer wil geen ministerie van Digitale Zaken</title>
-    <link>https://tweakers.net/nieuws/254780/tweede-kamer-wil-geen-ministerie-van-digitale-zaken.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254780</guid>
-    <pubDate>Fri, 20 Nov 2026 17:45:19 +0100</pubDate>
-    <description>Nederland krijgt ook in het volgende kabinet waarschijnlijk geen ministerie van Digitale Zaken. Althans, dat is het geval als het aan de huidige Tweede Kamer ligt. Die heeft een motie verworpen die opriep om alvast voorbereidingen te treffen om zo'n ministerie in een volgend kabinet op te zetten.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/254780/tweede-kamer-wil-geen-ministerie-van-digitale-zaken.html#reacties</comments>
-  </item>
-  <item>
-    <title>Analisten: GTA VI leverde na eerste dag al bijna 2,4 miljard dollar op</title>
-    <link>https://tweakers.net/nieuws/254772/analisten-gta-vi-leverde-na-eerste-dag-al-bijna-2-komma-4-miljard-dollar-op.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254772</guid>
-    <pubDate>Fri, 20 Nov 2026 17:18:47 +0100</pubDate>
-    <description>Rockstar Games zou na de release van GTA VI al bijna 24,6 miljoen kopieën van de game hebben verkocht. Dat zou goed zijn voor een omzet van bijna 2,4 miljard dollar. Voor zover bekend is het daarmee verreweg de grootste entertainmentrelease aller tijden. Rockstar en uitgever Take-Two hebben nog geen officiële cijfers bekendgemaakt.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254772/analisten-gta-vi-leverde-na-eerste-dag-al-bijna-2-komma-4-miljard-dollar-op.html#reacties</comments>
-  </item>
-  <item>
-    <title>Bending Spoons doet duurste aankoop: Mailchimp voor 3,35 miljard euro</title>
-    <link>https://tweakers.net/nieuws/254770/bending-spoons-doet-duurste-aankoop-mailchimp-voor-3-komma-35-miljard-euro.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254770</guid>
-    <pubDate>Fri, 20 Nov 2026 16:44:23 +0100</pubDate>
-    <description>De Italiaanse 'serieopkoper' Bending Spoons heeft Mailchimp overgenomen voor een bedrag van bijna 3,35 miljard euro. Marktautoriteiten moeten de deal nog goedkeuren. Naar verwachting wordt de overname begin 2027 afgerond. Het is nog niet duidelijk welke gevolgen de overname heeft voor Mailchimp als dienst.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254770/bending-spoons-doet-duurste-aankoop-mailchimp-voor-3-komma-35-miljard-euro.html#reacties</comments>
-  </item>
-  <item>
-    <title>Weheat-klanten konden kort data van andermans warmtepomp inzien</title>
-    <link>https://tweakers.net/nieuws/254758/weheat-klanten-konden-kort-data-van-andermans-warmtepomp-inzien.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254758</guid>
-    <pubDate>Fri, 20 Nov 2026 16:20:09 +0100</pubDate>
-    <description>Tientallen Weheat-gebruikers konden op 16 november gedurende 15 minuten de gegevens van andermans warmtepomp inzien en eventueel aanpassen. Zij kregen per ongeluk 'te ruime rechten', zo erkent Weheat-ceo Martijn van de Ven. Inmiddels heeft Weheat het probleem verholpen en het datalek gemeld bij getroffenen en de Autoriteit Persoonsgegevens.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254758/weheat-klanten-konden-kort-data-van-andermans-warmtepomp-inzien.html#reacties</comments>
-  </item>
-  <item>
-    <title>Ubisoft start bedrijf voor 'AI-gameplayinnovatie' en ontslaat 166 ontwikkelaars</title>
-    <link>https://tweakers.net/nieuws/254768/ubisoft-start-bedrijf-voor-ai-gameplayinnovatie-en-ontslaat-166-ontwikkelaars.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254768</guid>
-    <pubDate>Fri, 20 Nov 2026 15:49:00 +0100</pubDate>
-    <description>Ubisoft richt dochterbedrijf Motherbrain op, een studio die AI-oplossingen voor gameplay moet ontwikkelen. De producten zouden ook buiten Ubisoft-games kunnen verschijnen en 'alle gamemakers' kunnen ondersteunen. Tegelijkertijd ontslaat het bedrijf 166 werknemers van Canadese studio's.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254768/ubisoft-start-bedrijf-voor-ai-gameplayinnovatie-en-ontslaat-166-ontwikkelaars.html#reacties</comments>
-  </item>
-  <item>
-    <title>Valve sluit wachtlijst voor 2TB-versie Steam Machine en hint op prijsverhoging</title>
-    <link>https://tweakers.net/nieuws/254764/valve-sluit-wachtlijst-voor-2tb-versie-steam-machine-en-hint-op-prijsverhoging.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254764</guid>
-    <pubDate>Fri, 20 Nov 2026 15:04:57 +0100</pubDate>
-    <description>Valve heeft de wachtlijst voor de 2TB-versie van de Steam Machine gesloten. Het bedrijf heeft niet genoeg systemen om aan de vraag te voldoen. Mogelijk komt er later wel meer voorraad, maar tegen een hogere prijs. De 512GB-versie is wél nog te bestellen, zonder wachtlijst.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Computers / Pc's</category>
-    <comments>https://tweakers.net/nieuws/254764/valve-sluit-wachtlijst-voor-2tb-versie-steam-machine-en-hint-op-prijsverhoging.html#reacties</comments>
-  </item>
-  <item>
-    <title>Politie hackt bedrijfsnetwerk van Tata Steel in onderzoek naar milieuvervuiling</title>
-    <link>https://tweakers.net/nieuws/254766/politie-hackt-bedrijfsnetwerk-van-tata-steel-in-onderzoek-naar-milieuvervuiling.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254766</guid>
-    <pubDate>Fri, 20 Nov 2026 14:41:13 +0100</pubDate>
-    <description>De Nederlandse politie heeft haar hackbevoegdheid ingezet in de strafzaak tegen Tata Steel. Ze hackte het bedrijfsnetwerk in haar onderzoek naar mogelijk opzettelijke milieuvervuiling door het staalbedrijf.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254766/politie-hackt-bedrijfsnetwerk-van-tata-steel-in-onderzoek-naar-milieuvervuiling.html#reacties</comments>
   </item>
 </channel>
 </rss>

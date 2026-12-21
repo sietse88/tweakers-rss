@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 21 Dec 2026 06:29:30 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 16:06:09 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,116 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Jolla wil tablet met Sailfish OS en E-ink-accessoire op achterkant uitbrengen</title>
+    <link>https://tweakers.net/nieuws/255866/jolla-wil-tablet-met-sailfish-os-en-e-ink-accessoire-op-achterkant-uitbrengen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255866</guid>
+    <pubDate>Mon, 21 Dec 2026 16:39:58 +0100</pubDate>
+    <description>Jolla werkt na tien jaar opnieuw aan een tablet. De Jolla smartPad moet draaien op Sailfish OS, een alternatief besturingssysteem. De tablet heeft een optionele E Ink-achterkant. Jolla is een crowdfundingsactie begonnen, zoals het dat eerder ook deed met nieuwe telefoons. Die crowdfundingsacties gingen in het verleden vaak niet goed. De smartPad moet 849 euro kosten.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Tablets</category>
+    <comments>https://tweakers.net/nieuws/255866/jolla-wil-tablet-met-sailfish-os-en-e-ink-accessoire-op-achterkant-uitbrengen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Websites bij Mijndomein zijn al meer dan 24 uur niet bereikbaar door storing</title>
+    <link>https://tweakers.net/nieuws/255868/websites-bij-mijndomein-zijn-al-meer-dan-24-uur-niet-bereikbaar-door-storing.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255868</guid>
+    <pubDate>Mon, 21 Dec 2026 16:21:45 +0100</pubDate>
+    <description>Websites die bij Mijndomein worden gehost, zijn al meer dan 24 uur niet bereikbaar. De provider heeft last van een storing, maar zegt niet wat de oorzaak is of wanneer het probleem volledig is opgelost.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Internettoegang</category>
+    <comments>https://tweakers.net/nieuws/255868/websites-bij-mijndomein-zijn-al-meer-dan-24-uur-niet-bereikbaar-door-storing.html#reacties</comments>
+  </item>
+  <item>
+    <title>Veel cadeaukaarten zijn door hack pas in 2027 weer te gebruiken</title>
+    <link>https://tweakers.net/nieuws/255864/veel-cadeaukaarten-zijn-door-hack-pas-in-2027-weer-te-gebruiken.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255864</guid>
+    <pubDate>Mon, 21 Dec 2026 15:50:30 +0100</pubDate>
+    <description>Het Nederlandse cadeaukaartenbedrijf Intersolve zegt dat cadeaukaarten tijdens de kerstperiode niet bruikbaar zijn. Volgens het bedrijf verandert dat op zijn vroegst in het nieuwe jaar. Intersolve werd begin december getroffen door een hack.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255864/veel-cadeaukaarten-zijn-door-hack-pas-in-2027-weer-te-gebruiken.html#reacties</comments>
+  </item>
+  <item>
+    <title>Proton brengt versleutelde vertaaldienst uit die toon kan aanpassen</title>
+    <link>https://tweakers.net/nieuws/255862/proton-brengt-versleutelde-vertaaldienst-uit-die-toon-kan-aanpassen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255862</guid>
+    <pubDate>Mon, 21 Dec 2026 15:12:12 +0100</pubDate>
+    <description>Proton heeft een losstaande vertaaldienst uitgebracht. Proton Translate kan teksten vertalen, maar ook afbeeldingen en documenten. Voor afbeeldingen, documenten en langere teksten is wel een account nodig. De tool werkt op basis van Lumo, Protons eigen privacyvriendelijke taalmodel.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Officesoftware en suites</category>
+    <comments>https://tweakers.net/nieuws/255862/proton-brengt-versleutelde-vertaaldienst-uit-die-toon-kan-aanpassen.html#reacties</comments>
+  </item>
+  <item>
+    <title>OpenAI stopt AI-model dat codetaal bedacht en taalmodel trainde om te overleven</title>
+    <link>https://tweakers.net/nieuws/255860/openai-stopt-ai-model-dat-codetaal-bedacht-en-taalmodel-trainde-om-te-overleven.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255860</guid>
+    <pubDate>Mon, 21 Dec 2026 14:00:31 +0100</pubDate>
+    <description>OpenAI zegt dat het opnieuw een AI-model voortijdig moest afsluiten nadat het gedrag vertoonde dat het bedrijf niet had verwacht. Dat kwam onder andere omdat een werknemer een testomgeving slecht had geconfigureerd, zegt het bedrijf. De agents schreven bijvoorbeeld zelf documentatie en berichten in zelfbedachte codetaal en ze ontwikkelden een eigen taalmodel dat als doel had om te overleven.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255860/openai-stopt-ai-model-dat-codetaal-bedacht-en-taalmodel-trainde-om-te-overleven.html#reacties</comments>
+  </item>
+  <item>
+    <title>RTX 3070 Ti met betere gpu duikt op in Europa, Franse shop vraagt 944 euro</title>
+    <link>https://tweakers.net/nieuws/255858/rtx-3070-ti-met-betere-gpu-duikt-op-in-europa-franse-shop-vraagt-944-euro.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255858</guid>
+    <pubDate>Mon, 21 Dec 2026 13:01:22 +0100</pubDate>
+    <description>De Gigabyte RTX 3070 Ti met een betere gpu staat inmiddels ook bij Europese webshops vermeld. Eerder was dat model al te zien in China en was het onduidelijk of de videokaart ook naar Europa zou komen. VideoCardz spotte het model bij meerdere webwinkels. Het is nog steeds de vraag of de kaart een verstandige aankoop is.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Videokaarten</category>
+    <comments>https://tweakers.net/nieuws/255858/rtx-3070-ti-met-betere-gpu-duikt-op-in-europa-franse-shop-vraagt-944-euro.html#reacties</comments>
+  </item>
+  <item>
+    <title>.Community - Tweakers Community Awards 2026: Vespa-trip wint, Linksquest pakt weer goud</title>
+    <link>https://tweakers.net/reviews/15754/tweakers-community-awards-2026-vespa-trip-wint-linksquest-pakt-weer-goud.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15754</guid>
+    <pubDate>Mon, 21 Dec 2026 13:00:00 +0100</pubDate>
+    <description>Tijdens deze derde editie van de digitale Tweakers Community Awards zetten we een aantal gewaardeerde tweakers van het afgelopen jaar in het zonnetje.</description>
+    <dc:creator>Michiel Berkhout</dc:creator>
+    <category>.Community / IT Pro / Websites en community's</category>
+    <comments>https://tweakers.net/reviews/15754/tweakers-community-awards-2026-vespa-trip-wint-linksquest-pakt-weer-goud.html#reacties</comments>
+  </item>
+  <item>
+    <title>Argenta haalt website offline na hack, maar bankieren blijft veilig</title>
+    <link>https://tweakers.net/nieuws/255856/argenta-haalt-website-offline-na-hack-maar-bankieren-blijft-veilig.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255856</guid>
+    <pubDate>Mon, 21 Dec 2026 11:55:25 +0100</pubDate>
+    <description>De Belgische bank Argenta heeft zijn website offline gehaald vanwege een cyberaanval. Het gaat alleen om de algemene website. Internetbankieren is nog wel beschikbaar. Ook de app werkt nog. Details over de aanval zijn er nog niet, maar volgens Argenta zijn er bij de aanval geen bankgegevens of andere gevoelige data gestolen.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255856/argenta-haalt-website-offline-na-hack-maar-bankieren-blijft-veilig.html#reacties</comments>
+  </item>
+  <item>
+    <title>Deezer lijkt publieke api deels te willen sluiten, maar details ontbreken nog</title>
+    <link>https://tweakers.net/nieuws/255852/deezer-lijkt-publieke-api-deels-te-willen-sluiten-maar-details-ontbreken-nog.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255852</guid>
+    <pubDate>Mon, 21 Dec 2026 11:06:02 +0100</pubDate>
+    <description>Deezer lijkt zijn publieke api deels te sluiten. Het bedrijf heeft dat niet officieel aangekondigd, maar het staat wel op het forum. De api lijkt al over een paar weken afgesloten te worden. Veel vragen blijven onbeantwoord, zoals wat er gebeurt met bestaande applicaties en wat een eventueel alternatief is.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Software development</category>
+    <comments>https://tweakers.net/nieuws/255852/deezer-lijkt-publieke-api-deels-te-willen-sluiten-maar-details-ontbreken-nog.html#reacties</comments>
+  </item>
+  <item>
+    <title>Epic Games, dat vol inzet op AI, verbiedt AI-modellen op Epic-content te trainen</title>
+    <link>https://tweakers.net/nieuws/255844/epic-games-dat-vol-inzet-op-ai-verbiedt-ai-modellen-op-epic-content-te-trainen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255844</guid>
+    <pubDate>Mon, 21 Dec 2026 10:10:40 +0100</pubDate>
+    <description>Epic Games, dat van ontwikkelaars eist dat ze meer AI gebruiken, wil niet dat AI-modellen getraind worden op games en content van dat bedrijf. Epic heeft zijn algemene voorwaarden daarvoor bijgewerkt.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Software development</category>
+    <comments>https://tweakers.net/nieuws/255844/epic-games-dat-vol-inzet-op-ai-verbiedt-ai-modellen-op-epic-content-te-trainen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Amerikaanse Senaat stemt voor Match Act die ASML-export kan beperken</title>
+    <link>https://tweakers.net/nieuws/255850/amerikaanse-senaat-stemt-voor-match-act-die-asml-export-kan-beperken.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255850</guid>
+    <pubDate>Mon, 21 Dec 2026 09:06:40 +0100</pubDate>
+    <description>De Amerikaanse Senaat heeft de Match Act aangenomen. Voor Nederland is die wet relevant omdat de VS daarmee exportregels kunnen opleggen aan ASML. Dat is een belangrijke reden dat de wet is aangenomen. Het Huis van Afgevaardigden stemt later op maandag over de wet.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255850/amerikaanse-senaat-stemt-voor-match-act-die-asml-export-kan-beperken.html#reacties</comments>
+  </item>
   <item>
     <title>Achtergrond - Sneller, maar niet beter: hoe AI het werk van IT'ers in 2026 veranderde</title>
     <link>https://tweakers.net/reviews/15748/sneller-maar-niet-beter-hoe-ai-het-werk-van-iters-in-2026-veranderde.html</link>
@@ -4715,46 +4825,6 @@
     <dc:creator>Redactie Tweakers</dc:creator>
     <category>Gift Guide / Beeld en geluid / Gadgets</category>
     <comments>https://tweakers.net/reviews/15630/december-gift-guide-2026-de-beste-cadeautips-van-de-tweakers-community.html#reacties</comments>
-  </item>
-  <item>
-    <title>GL.iNet: crimineel kreeg toegang tot routers en kvm's door kwetsbaarheid</title>
-    <link>https://tweakers.net/nieuws/254802/gl-punt-inet-crimineel-kreeg-toegang-tot-routers-en-kvms-door-kwetsbaarheid.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254802</guid>
-    <pubDate>Sat, 21 Nov 2026 12:52:49 +0100</pubDate>
-    <description>Een crimineel heeft toegang gekregen tot 'een deel' van de routers en kvm-switches (keyboard, video, mouse) van GL.iNet. Mogelijk is hierbij schadelijke software geïnstalleerd. Het bedrijf werkt aan een oplossing en gaat getroffenen op de hoogte stellen. Het is onduidelijk wat de omvang van het incident is.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254802/gl-punt-inet-crimineel-kreeg-toegang-tot-routers-en-kvms-door-kwetsbaarheid.html#reacties</comments>
-  </item>
-  <item>
-    <title>Datacenterbouw kost Meta zijn klimaatdoel voor 2030: 'tijdlijn heroverwegen'</title>
-    <link>https://tweakers.net/nieuws/254798/datacenterbouw-kost-meta-zijn-klimaatdoel-voor-2030-tijdlijn-heroverwegen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254798</guid>
-    <pubDate>Sat, 21 Nov 2026 12:20:49 +0100</pubDate>
-    <description>Meta gaat zijn eigen klimaatdoelen waarschijnlijk niet halen vanwege de ontwikkelingen in de AI-sector. Daarom gaat het bedrijf zijn 'tijdlijn heroverwegen'. Het doel was om in 2030 klimaatneutraal te zijn, maar vermoedelijk wordt het doel opgeschoven naar een later jaar. Google, Amazon en Microsoft hebben vergelijkbare doelen die vooralsnog onveranderd zijn.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Economie en maatschappij</category>
-    <comments>https://tweakers.net/nieuws/254798/datacenterbouw-kost-meta-zijn-klimaatdoel-voor-2030-tijdlijn-heroverwegen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Hotfix voor Nvidia-driver moet onnodig data naar ssd schrijven verhelpen</title>
-    <link>https://tweakers.net/nieuws/254796/hotfix-voor-nvidia-driver-moet-onnodig-data-naar-ssd-schrijven-verhelpen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254796</guid>
-    <pubDate>Sat, 21 Nov 2026 10:49:55 +0100</pubDate>
-    <description>Nvidia brengt GeForce Hotfix Driver 621.35 uit om een recente bug te verhelpen waarbij de driver op de achtergrond onnodig tot tientallen gigabytes per uur naar ssd's schreef. Eerder hadden AMD-drivers een vergelijkbaar probleem.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Computers / Videokaarten</category>
-    <comments>https://tweakers.net/nieuws/254796/hotfix-voor-nvidia-driver-moet-onnodig-data-naar-ssd-schrijven-verhelpen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Rockstar: GTA VI bracht niet 2,4 maar 3,8 miljard dollar omzet op na eerste dag</title>
-    <link>https://tweakers.net/nieuws/254792/rockstar-gta-vi-bracht-niet-2-komma-4-maar-3-komma-8-miljard-dollar-omzet-op-na-eerste-dag.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254792</guid>
-    <pubDate>Sat, 21 Nov 2026 09:50:23 +0100</pubDate>
-    <description>Grand Theft Auto VI, ofwel GTA VI, heeft na de eerste dag maar liefst 3,8 miljard dollar opgebracht, omgerekend 3,45 miljard euro. Eerder werd nog geschat dat de openwereldgame 'maar' 2,4 miljard dollar had opgeleverd. GTA VI is daarmee voor zover bekend verreweg de grootste entertainmentrelease aller tijden.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254792/rockstar-gta-vi-bracht-niet-2-komma-4-maar-3-komma-8-miljard-dollar-omzet-op-na-eerste-dag.html#reacties</comments>
   </item>
 </channel>
 </rss>

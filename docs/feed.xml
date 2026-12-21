@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 20 Dec 2026 21:28:26 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 06:29:30 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Achtergrond - Sneller, maar niet beter: hoe AI het werk van IT'ers in 2026 veranderde</title>
+    <link>https://tweakers.net/reviews/15748/sneller-maar-niet-beter-hoe-ai-het-werk-van-iters-in-2026-veranderde.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15748</guid>
+    <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
+    <description>Ondanks de zeepbel rond AI en doemdenken over hackende AI-agents zorgt AI voor veel verandering. Tweakers geeft een kijkje in de eigen keuken en laat zien hoe IT'ers AI gebruiken.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Achtergrond / IT Pro / Netwerk en systeembeheer</category>
+    <comments>https://tweakers.net/reviews/15748/sneller-maar-niet-beter-hoe-ai-het-werk-van-iters-in-2026-veranderde.html#reacties</comments>
+  </item>
   <item>
     <title>Frans OM: hackers stalen niet 100 miljoen euro, maar 220 miljoen euro bij bank</title>
     <link>https://tweakers.net/nieuws/255842/frans-om-hackers-stalen-niet-100-miljoen-euro-maar-220-miljoen-euro-bij-bank.html</link>
@@ -4745,16 +4755,6 @@
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / Gaming / Games</category>
     <comments>https://tweakers.net/nieuws/254792/rockstar-gta-vi-bracht-niet-2-komma-4-maar-3-komma-8-miljard-dollar-omzet-op-na-eerste-dag.html#reacties</comments>
-  </item>
-  <item>
-    <title>Review - Jackery SolarVault 3 Pro Max AC-thuisbatterij - Modulair met hoog rendement</title>
-    <link>https://tweakers.net/reviews/15602/jackery-solarvault-3-pro-max-ac-thuisbatterij-modulair-met-hoog-rendement.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15602</guid>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 +0100</pubDate>
-    <description>De door ons geteste SolarVault 3 Pro Max AC-thuisbatterij heeft een capaciteit van 2,5kWh. We hebben ook een uitgebreide versie met 5,04kWh capaciteit getest.</description>
-    <dc:creator>Willem de Moor</dc:creator>
-    <category>Review / Beeld en geluid / Thuisbatterijen</category>
-    <comments>https://tweakers.net/reviews/15602/jackery-solarvault-3-pro-max-ac-thuisbatterij-modulair-met-hoog-rendement.html#reacties</comments>
   </item>
 </channel>
 </rss>

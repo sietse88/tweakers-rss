@@ -4635,17 +4635,6 @@
   "pubDate": "Fri, 11 Dec 2026 06:00:00 +0100",
   "title": "Achtergrond - Europese overheden willen af van Microsoft, maar overstappen blijkt lastig"
  },
- "https://tweakers.net/reviews/15602": {
-  "author": "Willem de Moor",
-  "category": "Review / Beeld en geluid / Thuisbatterijen",
-  "comments": "https://tweakers.net/reviews/15602/jackery-solarvault-3-pro-max-ac-thuisbatterij-modulair-met-hoog-rendement.html#reacties",
-  "description": "De door ons geteste SolarVault 3 Pro Max AC-thuisbatterij heeft een capaciteit van 2,5kWh. We hebben ook een uitgebreide versie met 5,04kWh capaciteit getest.",
-  "first": "Sat, 21 Nov 2026 05:15:35 +0000",
-  "guid": "https://tweakers.net/reviews/15602",
-  "link": "https://tweakers.net/reviews/15602/jackery-solarvault-3-pro-max-ac-thuisbatterij-modulair-met-hoog-rendement.html",
-  "pubDate": "Sat, 21 Nov 2026 06:00:00 +0100",
-  "title": "Review - Jackery SolarVault 3 Pro Max AC-thuisbatterij - Modulair met hoog rendement"
- },
  "https://tweakers.net/reviews/15610": {
   "author": "Kevin Krikhaar",
   "category": "Achtergrond / Gaming / Games",
@@ -5031,5 +5020,15 @@
   "link": "https://tweakers.net/reviews/15744/tp-link-omada-zakelijk-netwerk-zonder-zakelijke-prijs.html",
   "pubDate": "Wed, 16 Dec 2026 06:00:00 +0100",
   "title": "Review - TP-Link Omada - Zakelijk netwerk zonder zakelijke prijs"
+ },
+ "https://tweakers.net/reviews/15748": {
+  "author": "Jasper Bakker",
+  "category": "Achtergrond / IT Pro / Netwerk en systeembeheer",
+  "comments": "https://tweakers.net/reviews/15748/sneller-maar-niet-beter-hoe-ai-het-werk-van-iters-in-2026-veranderde.html#reacties",
+  "description": "Ondanks de zeepbel rond AI en doemdenken over hackende AI-agents zorgt AI voor veel verandering. Tweakers geeft een kijkje in de eigen keuken en laat zien hoe IT'ers AI gebruiken.",
+  "guid": "https://tweakers.net/reviews/15748",
+  "link": "https://tweakers.net/reviews/15748/sneller-maar-niet-beter-hoe-ai-het-werk-van-iters-in-2026-veranderde.html",
+  "pubDate": "Mon, 21 Dec 2026 06:00:00 +0100",
+  "title": "Achtergrond - Sneller, maar niet beter: hoe AI het werk van IT'ers in 2026 veranderde"
  }
 }

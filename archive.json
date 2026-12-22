@@ -40,28 +40,6 @@
   "pubDate": "Tue, 08 Dec 2026 17:13:00 +0100",
   "title": "Play Store-versie Rabobank-app is weer beschikbaar op alternatieve Android-roms"
  },
- "https://tweakers.net/nieuws/254794": {
-  "author": "Hayte Hugo",
-  "category": "Nieuws / IT Pro / Bedrijfsnieuws",
-  "comments": "https://tweakers.net/nieuws/254794/gerucht-cybersecuritybedrijf-crowdstrike-wil-branchegenoot-zscaler-overnemen.html#reacties",
-  "description": "CrowdStrike wil volgens Bloomberg en Reuters Zscaler overnemen. Het zijn beide cybersecuritybedrijven, al zitten ze in andere delen van de markt. Met de overname kan CrowdStrike meerdere producten aanbieden aan klanten, waardoor het bedrijf aantrekkelijker wordt.",
-  "first": "Sun, 22 Nov 2026 12:45:22 +0000",
-  "guid": "https://tweakers.net/nieuws/254794",
-  "link": "https://tweakers.net/nieuws/254794/gerucht-cybersecuritybedrijf-crowdstrike-wil-branchegenoot-zscaler-overnemen.html",
-  "pubDate": "Sun, 22 Nov 2026 13:34:04 +0100",
-  "title": "Gerucht: cybersecuritybedrijf CrowdStrike wil branchegenoot Zscaler overnemen"
- },
- "https://tweakers.net/nieuws/254812": {
-  "author": "Hayte Hugo",
-  "category": "Nieuws / Computers / Beveiliging en antivirus",
-  "comments": "https://tweakers.net/nieuws/254812/hackers-treffen-fbi-mogelijk-voor-tweede-keer-dit-jaar-nu-criminelendatabase.html#reacties",
-  "description": "De FBI onderzoekt of de dienst voor een tweede keer dit jaar gehackt is, zegt CNN. Daarbij zou een nationale criminelendatabase zijn gehackt. De vrees is dat hackers informatie hebben gestolen of aangepast. In september werden verschillende werknemersdatabases van de FBI gehackt.",
-  "first": "Sun, 22 Nov 2026 11:45:14 +0000",
-  "guid": "https://tweakers.net/nieuws/254812",
-  "link": "https://tweakers.net/nieuws/254812/hackers-treffen-fbi-mogelijk-voor-tweede-keer-dit-jaar-nu-criminelendatabase.html",
-  "pubDate": "Sun, 22 Nov 2026 12:35:41 +0100",
-  "title": "'Hackers treffen FBI mogelijk voor tweede keer dit jaar, nu criminelendatabase'"
- },
  "https://tweakers.net/nieuws/254814": {
   "author": "Hayte Hugo",
   "category": "Nieuws / Computers / Videokaarten",
@@ -4616,6 +4594,76 @@
   "pubDate": "Tue, 22 Dec 2026 11:08:00 +0100",
   "title": "Kansspelautoriteit laat Power Unlimited offline halen om illegale gokreclame"
  },
+ "https://tweakers.net/nieuws/255874": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / IT Pro / Bedrijfsnieuws",
+  "comments": "https://tweakers.net/nieuws/255874/openai-vraagt-bedrijven-fortuin-voor-vroege-toegang-tot-nieuwe-ai-modellen.html#reacties",
+  "description": "Met het nieuwe programma Voyager geeft OpenAI geselecteerde bedrijven en onderzoeksorganisaties vroegtijdig toegang tot geavanceerde modellen die nog in ontwikkeling zijn. GPT-Ada is het eerste vlaggenschipmodel dat deelnemers kunnen gebruiken.",
+  "guid": "https://tweakers.net/nieuws/255874",
+  "link": "https://tweakers.net/nieuws/255874/openai-vraagt-bedrijven-fortuin-voor-vroege-toegang-tot-nieuwe-ai-modellen.html",
+  "pubDate": "Tue, 22 Dec 2026 12:32:52 +0100",
+  "title": "OpenAI vraagt bedrijven ‘fortuin’ voor vroege toegang tot nieuwe AI-modellen"
+ },
+ "https://tweakers.net/nieuws/255876": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / IT Pro / Internet",
+  "comments": "https://tweakers.net/nieuws/255876/meer-dan-kwart-van-nederlanders-heeft-internetabonnement-met-1gbit-s-of-hoger.html#reacties",
+  "description": "Meer dan een kwart van de Nederlanders heeft een internetabonnement met een snelheid van 1Gbit/s of meer. Dat is voor het eerst, blijkt uit cijfers van toezichthouder Autoriteit Consument en Markt.",
+  "guid": "https://tweakers.net/nieuws/255876",
+  "link": "https://tweakers.net/nieuws/255876/meer-dan-kwart-van-nederlanders-heeft-internetabonnement-met-1gbit-s-of-hoger.html",
+  "pubDate": "Tue, 22 Dec 2026 13:55:17 +0100",
+  "title": "Meer dan kwart van Nederlanders heeft internetabonnement met 1Gbit/s of hoger"
+ },
+ "https://tweakers.net/nieuws/255878": {
+  "author": "Friso Weijers",
+  "category": "Nieuws / Computers / Monitors",
+  "comments": "https://tweakers.net/nieuws/255878/asus-brengt-twee-32-inch-qd-oledmonitoren-met-rgb-stripe-en-1800cd-m2-naar-ces.html#reacties",
+  "description": "Op de CES in Las Vegas presenteert ASUS over twee weken de ROG Swift OLED PG32UCDN en ROG Strix OLED XG32UCDMG. De 32\"-QD-oledmonitoren hebben een rgb-stripe-subpixelindeling, piekhelderheid tot 1800cd/m² en triplemode. Prijzen zijn nog niet bekend.",
+  "guid": "https://tweakers.net/nieuws/255878",
+  "link": "https://tweakers.net/nieuws/255878/asus-brengt-twee-32-inch-qd-oledmonitoren-met-rgb-stripe-en-1800cd-m2-naar-ces.html",
+  "pubDate": "Tue, 22 Dec 2026 14:17:37 +0100",
+  "title": "ASUS brengt twee 32\"-QD-oledmonitoren met rgb-stripe en 1800cd/m² naar CES"
+ },
+ "https://tweakers.net/nieuws/255880": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / Computers / Software",
+  "comments": "https://tweakers.net/nieuws/255880/anthropic-geeft-claude-opus-en-sonnet-56-omstreden-veiligheidsmaatregelen-mee.html#reacties",
+  "description": "Anthropic heeft twee nieuwe AI-modellen uitgebracht: Claude Sonnet 5.6 en Opus 5.6. De modellen hebben een hoop nieuwe veiligheidsmaatregelen. Die moeten onder meer voorkomen dat ze gebruikt worden voor het maken van andere llm's.",
+  "guid": "https://tweakers.net/nieuws/255880",
+  "link": "https://tweakers.net/nieuws/255880/anthropic-geeft-claude-opus-en-sonnet-56-omstreden-veiligheidsmaatregelen-mee.html",
+  "pubDate": "Tue, 22 Dec 2026 16:56:24 +0100",
+  "title": "Anthropic geeft Claude Opus en Sonnet 5.6 omstreden veiligheidsmaatregelen mee"
+ },
+ "https://tweakers.net/nieuws/255882": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / Gaming / Games",
+  "comments": "https://tweakers.net/nieuws/255882/xbox-storing-zorgt-ervoor-dat-meeste-games-niet-speelbaar-zijn.html#reacties",
+  "description": "XBOX heeft last van een grote storing. Daardoor is het niet mogelijk om in te loggen op het XBOX-account en om 'de meeste games' te spelen.",
+  "guid": "https://tweakers.net/nieuws/255882",
+  "link": "https://tweakers.net/nieuws/255882/xbox-storing-zorgt-ervoor-dat-meeste-games-niet-speelbaar-zijn.html",
+  "pubDate": "Tue, 22 Dec 2026 13:53:17 +0100",
+  "title": "XBOX-storing zorgt ervoor dat meeste games niet speelbaar zijn"
+ },
+ "https://tweakers.net/nieuws/255884": {
+  "author": "Kevin Krikhaar",
+  "category": "Nieuws / IT Pro / Politiek en recht",
+  "comments": "https://tweakers.net/nieuws/255884/c2000-communicatiesysteem-van-politie-is-na-jaren-van-problemen-veilig-genoeg.html#reacties",
+  "description": "De Nederlandse Arbeidsinspectie houdt niet langer intensief toezicht op het gebruik van het C2000-communicatienetwerk. De politie heeft voldoende maatregelen genomen om de veiligheidsproblemen van dit systeem op te lossen.",
+  "guid": "https://tweakers.net/nieuws/255884",
+  "link": "https://tweakers.net/nieuws/255884/c2000-communicatiesysteem-van-politie-is-na-jaren-van-problemen-veilig-genoeg.html",
+  "pubDate": "Tue, 22 Dec 2026 15:01:34 +0100",
+  "title": "C2000-communicatiesysteem van politie is na jaren van problemen veilig genoeg"
+ },
+ "https://tweakers.net/nieuws/255888": {
+  "author": "Friso Weijers",
+  "category": "Nieuws / Computers / Monitors",
+  "comments": "https://tweakers.net/nieuws/255888/asus-schroeft-refreshrate-bij-nieuwste-oledscherm-op-naar-750hz.html#reacties",
+  "description": "ASUS toont op de CES drie nieuwe 27\"-oledgamingmonitoren met elk een ander paneel. Het meest in het oog springt de ROG Strix OLED XG27AQDNG Gen2, met triplemode, een rgb-subpixelindeling en een piekhelderheid van 1800cd/m². ASUS maakt geen prijzen of informatie over de beschikbaarheid bekend.",
+  "guid": "https://tweakers.net/nieuws/255888",
+  "link": "https://tweakers.net/nieuws/255888/asus-schroeft-refreshrate-bij-nieuwste-oledscherm-op-naar-750hz.html",
+  "pubDate": "Tue, 22 Dec 2026 16:40:30 +0100",
+  "title": "ASUS schroeft refreshrate bij nieuwste oledscherm op naar 750Hz"
+ },
  "https://tweakers.net/reviews/15398": {
   "author": "Tijs Hofmans",
   "category": "Interview / Gaming / Games",
@@ -5071,5 +5119,15 @@
   "link": "https://tweakers.net/reviews/15754/tweakers-community-awards-2026-vespa-trip-wint-linksquest-pakt-weer-goud.html",
   "pubDate": "Mon, 21 Dec 2026 13:00:00 +0100",
   "title": ".Community - Tweakers Community Awards 2026: Vespa-trip wint, Linksquest pakt weer goud"
+ },
+ "https://tweakers.net/reviews/15758": {
+  "author": "Jasper Bakker",
+  "category": "Achtergrond / IT Pro / Netwerk en systeembeheer",
+  "comments": "https://tweakers.net/reviews/15758/datalekcember-ai-laat-aanvallers-in-minuten-oude-beveiligingsfouten-vinden.html#reacties",
+  "description": "Datalek na datalek komt naar buiten en ze zijn haast niet bij te houden. AI-tools helpen aanvallers om basale beveiligingsfouten te vinden en uit te buiten.",
+  "guid": "https://tweakers.net/reviews/15758",
+  "link": "https://tweakers.net/reviews/15758/datalekcember-ai-laat-aanvallers-in-minuten-oude-beveiligingsfouten-vinden.html",
+  "pubDate": "Tue, 22 Dec 2026 12:30:00 +0100",
+  "title": "Achtergrond - Datalekcember: AI laat aanvallers in minuten oude beveiligingsfouten vinden"
  }
 }

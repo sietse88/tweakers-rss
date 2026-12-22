@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 22 Dec 2026 11:24:23 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 18:13:30 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,86 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Anthropic geeft Claude Opus en Sonnet 5.6 omstreden veiligheidsmaatregelen mee</title>
+    <link>https://tweakers.net/nieuws/255880/anthropic-geeft-claude-opus-en-sonnet-56-omstreden-veiligheidsmaatregelen-mee.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255880</guid>
+    <pubDate>Tue, 22 Dec 2026 16:56:24 +0100</pubDate>
+    <description>Anthropic heeft twee nieuwe AI-modellen uitgebracht: Claude Sonnet 5.6 en Opus 5.6. De modellen hebben een hoop nieuwe veiligheidsmaatregelen. Die moeten onder meer voorkomen dat ze gebruikt worden voor het maken van andere llm's.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Computers / Software</category>
+    <comments>https://tweakers.net/nieuws/255880/anthropic-geeft-claude-opus-en-sonnet-56-omstreden-veiligheidsmaatregelen-mee.html#reacties</comments>
+  </item>
+  <item>
+    <title>ASUS schroeft refreshrate bij nieuwste oledscherm op naar 750Hz</title>
+    <link>https://tweakers.net/nieuws/255888/asus-schroeft-refreshrate-bij-nieuwste-oledscherm-op-naar-750hz.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255888</guid>
+    <pubDate>Tue, 22 Dec 2026 16:40:30 +0100</pubDate>
+    <description>ASUS toont op de CES drie nieuwe 27"-oledgamingmonitoren met elk een ander paneel. Het meest in het oog springt de ROG Strix OLED XG27AQDNG Gen2, met triplemode, een rgb-subpixelindeling en een piekhelderheid van 1800cd/m². ASUS maakt geen prijzen of informatie over de beschikbaarheid bekend.</description>
+    <dc:creator>Friso Weijers</dc:creator>
+    <category>Nieuws / Computers / Monitors</category>
+    <comments>https://tweakers.net/nieuws/255888/asus-schroeft-refreshrate-bij-nieuwste-oledscherm-op-naar-750hz.html#reacties</comments>
+  </item>
+  <item>
+    <title>C2000-communicatiesysteem van politie is na jaren van problemen veilig genoeg</title>
+    <link>https://tweakers.net/nieuws/255884/c2000-communicatiesysteem-van-politie-is-na-jaren-van-problemen-veilig-genoeg.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255884</guid>
+    <pubDate>Tue, 22 Dec 2026 15:01:34 +0100</pubDate>
+    <description>De Nederlandse Arbeidsinspectie houdt niet langer intensief toezicht op het gebruik van het C2000-communicatienetwerk. De politie heeft voldoende maatregelen genomen om de veiligheidsproblemen van dit systeem op te lossen.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255884/c2000-communicatiesysteem-van-politie-is-na-jaren-van-problemen-veilig-genoeg.html#reacties</comments>
+  </item>
+  <item>
+    <title>ASUS brengt twee 32"-QD-oledmonitoren met rgb-stripe en 1800cd/m² naar CES</title>
+    <link>https://tweakers.net/nieuws/255878/asus-brengt-twee-32-inch-qd-oledmonitoren-met-rgb-stripe-en-1800cd-m2-naar-ces.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255878</guid>
+    <pubDate>Tue, 22 Dec 2026 14:17:37 +0100</pubDate>
+    <description>Op de CES in Las Vegas presenteert ASUS over twee weken de ROG Swift OLED PG32UCDN en ROG Strix OLED XG32UCDMG. De 32"-QD-oledmonitoren hebben een rgb-stripe-subpixelindeling, piekhelderheid tot 1800cd/m² en triplemode. Prijzen zijn nog niet bekend.</description>
+    <dc:creator>Friso Weijers</dc:creator>
+    <category>Nieuws / Computers / Monitors</category>
+    <comments>https://tweakers.net/nieuws/255878/asus-brengt-twee-32-inch-qd-oledmonitoren-met-rgb-stripe-en-1800cd-m2-naar-ces.html#reacties</comments>
+  </item>
+  <item>
+    <title>Meer dan kwart van Nederlanders heeft internetabonnement met 1Gbit/s of hoger</title>
+    <link>https://tweakers.net/nieuws/255876/meer-dan-kwart-van-nederlanders-heeft-internetabonnement-met-1gbit-s-of-hoger.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255876</guid>
+    <pubDate>Tue, 22 Dec 2026 13:55:17 +0100</pubDate>
+    <description>Meer dan een kwart van de Nederlanders heeft een internetabonnement met een snelheid van 1Gbit/s of meer. Dat is voor het eerst, blijkt uit cijfers van toezichthouder Autoriteit Consument en Markt.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Internet</category>
+    <comments>https://tweakers.net/nieuws/255876/meer-dan-kwart-van-nederlanders-heeft-internetabonnement-met-1gbit-s-of-hoger.html#reacties</comments>
+  </item>
+  <item>
+    <title>XBOX-storing zorgt ervoor dat meeste games niet speelbaar zijn</title>
+    <link>https://tweakers.net/nieuws/255882/xbox-storing-zorgt-ervoor-dat-meeste-games-niet-speelbaar-zijn.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255882</guid>
+    <pubDate>Tue, 22 Dec 2026 13:53:17 +0100</pubDate>
+    <description>XBOX heeft last van een grote storing. Daardoor is het niet mogelijk om in te loggen op het XBOX-account en om 'de meeste games' te spelen.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255882/xbox-storing-zorgt-ervoor-dat-meeste-games-niet-speelbaar-zijn.html#reacties</comments>
+  </item>
+  <item>
+    <title>OpenAI vraagt bedrijven ‘fortuin’ voor vroege toegang tot nieuwe AI-modellen</title>
+    <link>https://tweakers.net/nieuws/255874/openai-vraagt-bedrijven-fortuin-voor-vroege-toegang-tot-nieuwe-ai-modellen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255874</guid>
+    <pubDate>Tue, 22 Dec 2026 12:32:52 +0100</pubDate>
+    <description>Met het nieuwe programma Voyager geeft OpenAI geselecteerde bedrijven en onderzoeksorganisaties vroegtijdig toegang tot geavanceerde modellen die nog in ontwikkeling zijn. GPT-Ada is het eerste vlaggenschipmodel dat deelnemers kunnen gebruiken.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255874/openai-vraagt-bedrijven-fortuin-voor-vroege-toegang-tot-nieuwe-ai-modellen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Achtergrond - Datalekcember: AI laat aanvallers in minuten oude beveiligingsfouten vinden</title>
+    <link>https://tweakers.net/reviews/15758/datalekcember-ai-laat-aanvallers-in-minuten-oude-beveiligingsfouten-vinden.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15758</guid>
+    <pubDate>Tue, 22 Dec 2026 12:30:00 +0100</pubDate>
+    <description>Datalek na datalek komt naar buiten en ze zijn haast niet bij te houden. AI-tools helpen aanvallers om basale beveiligingsfouten te vinden en uit te buiten.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Achtergrond / IT Pro / Netwerk en systeembeheer</category>
+    <comments>https://tweakers.net/reviews/15758/datalekcember-ai-laat-aanvallers-in-minuten-oude-beveiligingsfouten-vinden.html#reacties</comments>
+  </item>
   <item>
     <title>Kansspelautoriteit laat Power Unlimited offline halen om illegale gokreclame</title>
     <link>https://tweakers.net/nieuws/255872/kansspelautoriteit-laat-power-unlimited-offline-halen-om-illegale-gokreclame.html</link>
@@ -4785,26 +4865,6 @@
     <dc:creator>Kevin Krikhaar</dc:creator>
     <category>Achtergrond / Gaming / Games</category>
     <comments>https://tweakers.net/reviews/15610/ai-tools-maken-modden-porten-en-klonen-van-games-makkelijker-beangstigend.html#reacties</comments>
-  </item>
-  <item>
-    <title>Gerucht: cybersecuritybedrijf CrowdStrike wil branchegenoot Zscaler overnemen</title>
-    <link>https://tweakers.net/nieuws/254794/gerucht-cybersecuritybedrijf-crowdstrike-wil-branchegenoot-zscaler-overnemen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254794</guid>
-    <pubDate>Sun, 22 Nov 2026 13:34:04 +0100</pubDate>
-    <description>CrowdStrike wil volgens Bloomberg en Reuters Zscaler overnemen. Het zijn beide cybersecuritybedrijven, al zitten ze in andere delen van de markt. Met de overname kan CrowdStrike meerdere producten aanbieden aan klanten, waardoor het bedrijf aantrekkelijker wordt.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254794/gerucht-cybersecuritybedrijf-crowdstrike-wil-branchegenoot-zscaler-overnemen.html#reacties</comments>
-  </item>
-  <item>
-    <title>'Hackers treffen FBI mogelijk voor tweede keer dit jaar, nu criminelendatabase'</title>
-    <link>https://tweakers.net/nieuws/254812/hackers-treffen-fbi-mogelijk-voor-tweede-keer-dit-jaar-nu-criminelendatabase.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254812</guid>
-    <pubDate>Sun, 22 Nov 2026 12:35:41 +0100</pubDate>
-    <description>De FBI onderzoekt of de dienst voor een tweede keer dit jaar gehackt is, zegt CNN. Daarbij zou een nationale criminelendatabase zijn gehackt. De vrees is dat hackers informatie hebben gestolen of aangepast. In september werden verschillende werknemersdatabases van de FBI gehackt.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254812/hackers-treffen-fbi-mogelijk-voor-tweede-keer-dit-jaar-nu-criminelendatabase.html#reacties</comments>
   </item>
 </channel>
 </rss>

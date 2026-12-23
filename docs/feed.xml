@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 22 Dec 2026 18:13:30 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 10:49:30 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,36 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Pangram zwakt bewering over AI-woorden als ‘climate’ en ‘community’ af</title>
+    <link>https://tweakers.net/nieuws/255892/pangram-zwakt-bewering-over-ai-woorden-als-climate-en-community-af.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255892</guid>
+    <pubDate>Wed, 23 Dec 2026 11:23:23 +0100</pubDate>
+    <description>AI-detector Pangram past een oude blogpost aan over woorden en zinnen die het gebruikt om AI-gegenereerde teksten te identificeren. Het bedrijf doet dit na ophef. De blogpost had het eerst over woorden en zinnen die 'niet voorkomen' in teksten van mensen. Nu staat er 'niet zo vaak voorkomen'.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255892/pangram-zwakt-bewering-over-ai-woorden-als-climate-en-community-af.html#reacties</comments>
+  </item>
+  <item>
+    <title>Hacker dringt W3C binnen via eigen HTML-validator en steelt wachtwoordhashes</title>
+    <link>https://tweakers.net/nieuws/255890/hacker-dringt-w3c-binnen-via-eigen-html-validator-en-steelt-wachtwoordhashes.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255890</guid>
+    <pubDate>Wed, 23 Dec 2026 10:31:09 +0100</pubDate>
+    <description>Een aanvaller is op 19 december binnengedrongen bij webstandaardenorganisatie W3C via een kwetsbaarheid in de openbare validatortool voor HTML-code. De hacker vond daarna SSH-sleutels en systeemwachtwoorden waarmee hij verder doordrong. Dit meldt het W3C in een blogpost.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
+    <comments>https://tweakers.net/nieuws/255890/hacker-dringt-w3c-binnen-via-eigen-html-validator-en-steelt-wachtwoordhashes.html#reacties</comments>
+  </item>
+  <item>
+    <title>Achtergrond - Minder voor meer: het smartphonejaar 2026 en voorspellingen voor 2027</title>
+    <link>https://tweakers.net/reviews/15584/minder-voor-meer-het-smartphonejaar-2026-en-voorspellingen-voor-2027.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15584</guid>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+    <description>We deden eind vorig jaar voorspellingen over de smartphones van 2026. Kwamen die uit of niet?</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Achtergrond / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/reviews/15584/minder-voor-meer-het-smartphonejaar-2026-en-voorspellingen-voor-2027.html#reacties</comments>
+  </item>
   <item>
     <title>Anthropic geeft Claude Opus en Sonnet 5.6 omstreden veiligheidsmaatregelen mee</title>
     <link>https://tweakers.net/nieuws/255880/anthropic-geeft-claude-opus-en-sonnet-56-omstreden-veiligheidsmaatregelen-mee.html</link>
@@ -4795,76 +4825,6 @@
     <dc:creator>Hayte Hugo</dc:creator>
     <category>Nieuws / Computers / Beveiliging en antivirus</category>
     <comments>https://tweakers.net/nieuws/254830/crowdstrike-neemt-securitybedrijf-zscaler-over-voor-43-komma-9-miljard-dollar.html#reacties</comments>
-  </item>
-  <item>
-    <title>Google schrapt zoekknop ten gunste van AI-knoppen in zoekmachine</title>
-    <link>https://tweakers.net/nieuws/254828/google-schrapt-zoekknop-ten-gunste-van-ai-knoppen-in-zoekmachine.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254828</guid>
-    <pubDate>Mon, 23 Nov 2026 11:29:04 +0100</pubDate>
-    <description>Google schrapt de knop 'Google Zoeken' onder het tekstveld van zijn zoekmachine. In plaats daarvan biedt het bedrijf op zijn desktophomepage drie nieuwe knoppen die AI-functies aanroepen. Sommige Nederlandse gebruikers krijgen die al te zien. Zoekopdrachten zijn nog wel mogelijk met de entertoets.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Computerhulp</category>
-    <comments>https://tweakers.net/nieuws/254828/google-schrapt-zoekknop-ten-gunste-van-ai-knoppen-in-zoekmachine.html#reacties</comments>
-  </item>
-  <item>
-    <title>.Community - Terugblik Abodag 2026 - Van thuisbatterijen tot team Zeezout</title>
-    <link>https://tweakers.net/reviews/15650/terugblik-abodag-2026-van-thuisbatterijen-tot-team-zeezout.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15650</guid>
-    <pubDate>Mon, 23 Nov 2026 10:37:15 +0100</pubDate>
-    <description>Ruim honderd abonnees bezochten op 14 november de Tweakers Abodag. Een terugblik op sessies over thuisbatterijen en AI, rallyrijden, retrohardware en een pubquiz.</description>
-    <dc:creator>Michiel Berkhout</dc:creator>
-    <category>.Community / IT Pro / Websites en community's</category>
-    <comments>https://tweakers.net/reviews/15650/terugblik-abodag-2026-van-thuisbatterijen-tot-team-zeezout.html#reacties</comments>
-  </item>
-  <item>
-    <title>Microsoft waarschuwt klanten voor misbruikt lek in Entra Connect Health</title>
-    <link>https://tweakers.net/nieuws/254820/microsoft-waarschuwt-klanten-voor-misbruikt-lek-in-entra-connect-health.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254820</guid>
-    <pubDate>Mon, 23 Nov 2026 10:01:16 +0100</pubDate>
-    <description>Microsoft waarschuwt sommige klanten in een e-mail dat een lek in Entra Connect Health is misbruikt. Daardoor zijn bepaalde gegevens van tenants uitgelekt. Het gaat om de mailadressen van technische contactpersonen en om metadata. Aanvallers zouden de data kunnen gebruiken voor phishing.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254820/microsoft-waarschuwt-klanten-voor-misbruikt-lek-in-entra-connect-health.html#reacties</comments>
-  </item>
-  <item>
-    <title>.Deals - Black Friday-tv-deals - De beste deals volgens de redactie en community</title>
-    <link>https://tweakers.net/reviews/15644/black-friday-tv-deals-de-beste-deals-volgens-de-redactie-en-community.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15644</guid>
-    <pubDate>Mon, 23 Nov 2026 09:30:00 +0100</pubDate>
-    <description>Op deze pagina vind je de beste Black Friday-tv-deals van dit moment, handmatig geselecteerd door de redactie en community van Tweakers.</description>
-    <dc:creator>Eric van Ballegoie</dc:creator>
-    <category>.Deals / Beeld en geluid / Televisies</category>
-    <comments>https://tweakers.net/reviews/15644/black-friday-tv-deals-de-beste-deals-volgens-de-redactie-en-community.html#reacties</comments>
-  </item>
-  <item>
-    <title>Antwerps waterbedrijf vervangt digitale watermeters die stukgaan door water</title>
-    <link>https://tweakers.net/nieuws/254816/antwerps-waterbedrijf-vervangt-digitale-watermeters-die-stukgaan-door-water.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254816</guid>
-    <pubDate>Mon, 23 Nov 2026 08:34:48 +0100</pubDate>
-    <description>Het Antwerpse waterbedrijf Pidpa vervangt een klein deel van de digitale watermeters omdat ze kunnen haperen als ze te nat worden. Getroffen huishoudens krijgen dan weer een analoge meter. Het waterbedrijf werkt nog aan een watermeter die beter tegen water kan.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / IT Pro / Economie en maatschappij</category>
-    <comments>https://tweakers.net/nieuws/254816/antwerps-waterbedrijf-vervangt-digitale-watermeters-die-stukgaan-door-water.html#reacties</comments>
-  </item>
-  <item>
-    <title>NYT: Alice Huang had maandenlang contact met Chinese spionagedienst</title>
-    <link>https://tweakers.net/nieuws/254814/nyt-alice-huang-had-maandenlang-contact-met-chinese-spionagedienst.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254814</guid>
-    <pubDate>Mon, 23 Nov 2026 08:30:25 +0100</pubDate>
-    <description>Alice Huang – met wie de toenmalige Nvidia-ceo Jensen Huang een affaire had – was van de lente van 2025 tot de herfst van 2026 in contact met een Chinese inlichtingendienst. Dat meldt The New York Times. Dit overlapt met de periode waarin Alice en Jensen Huang (geen familie) een relatie met elkaar hadden.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Computers / Videokaarten</category>
-    <comments>https://tweakers.net/nieuws/254814/nyt-alice-huang-had-maandenlang-contact-met-chinese-spionagedienst.html#reacties</comments>
-  </item>
-  <item>
-    <title>Achtergrond - AI-tools maken modden, porten én klonen van games makkelijker: 'Beangstigend'</title>
-    <link>https://tweakers.net/reviews/15610/ai-tools-maken-modden-porten-en-klonen-van-games-makkelijker-beangstigend.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15610</guid>
-    <pubDate>Mon, 23 Nov 2026 06:00:00 +0100</pubDate>
-    <description>AI-tools maken het mogelijk om Minecraft-TNT te plaatsen in Red Dead Redemption en om GTA te spelen in een browser. Op dezelfde manier kan AI ook worden gebruikt voor gameclones.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Achtergrond / Gaming / Games</category>
-    <comments>https://tweakers.net/reviews/15610/ai-tools-maken-modden-porten-en-klonen-van-games-makkelijker-beangstigend.html#reacties</comments>
   </item>
 </channel>
 </rss>

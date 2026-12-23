@@ -40,50 +40,6 @@
   "pubDate": "Tue, 08 Dec 2026 17:13:00 +0100",
   "title": "Play Store-versie Rabobank-app is weer beschikbaar op alternatieve Android-roms"
  },
- "https://tweakers.net/nieuws/254814": {
-  "author": "Hayte Hugo",
-  "category": "Nieuws / Computers / Videokaarten",
-  "comments": "https://tweakers.net/nieuws/254814/nyt-alice-huang-had-maandenlang-contact-met-chinese-spionagedienst.html#reacties",
-  "description": "Alice Huang – met wie de toenmalige Nvidia-ceo Jensen Huang een affaire had – was van de lente van 2025 tot de herfst van 2026 in contact met een Chinese inlichtingendienst. Dat meldt The New York Times. Dit overlapt met de periode waarin Alice en Jensen Huang (geen familie) een relatie met elkaar hadden.",
-  "first": "Mon, 23 Nov 2026 07:40:37 +0000",
-  "guid": "https://tweakers.net/nieuws/254814",
-  "link": "https://tweakers.net/nieuws/254814/nyt-alice-huang-had-maandenlang-contact-met-chinese-spionagedienst.html",
-  "pubDate": "Mon, 23 Nov 2026 08:30:25 +0100",
-  "title": "NYT: Alice Huang had maandenlang contact met Chinese spionagedienst"
- },
- "https://tweakers.net/nieuws/254816": {
-  "author": "Hayte Hugo",
-  "category": "Nieuws / IT Pro / Economie en maatschappij",
-  "comments": "https://tweakers.net/nieuws/254816/antwerps-waterbedrijf-vervangt-digitale-watermeters-die-stukgaan-door-water.html#reacties",
-  "description": "Het Antwerpse waterbedrijf Pidpa vervangt een klein deel van de digitale watermeters omdat ze kunnen haperen als ze te nat worden. Getroffen huishoudens krijgen dan weer een analoge meter. Het waterbedrijf werkt nog aan een watermeter die beter tegen water kan.",
-  "first": "Mon, 23 Nov 2026 07:40:37 +0000",
-  "guid": "https://tweakers.net/nieuws/254816",
-  "link": "https://tweakers.net/nieuws/254816/antwerps-waterbedrijf-vervangt-digitale-watermeters-die-stukgaan-door-water.html",
-  "pubDate": "Mon, 23 Nov 2026 08:34:48 +0100",
-  "title": "Antwerps waterbedrijf vervangt digitale watermeters die stukgaan door water"
- },
- "https://tweakers.net/nieuws/254820": {
-  "author": "Hayte Hugo",
-  "category": "Nieuws / Computers / Beveiliging en antivirus",
-  "comments": "https://tweakers.net/nieuws/254820/microsoft-waarschuwt-klanten-voor-misbruikt-lek-in-entra-connect-health.html#reacties",
-  "description": "Microsoft waarschuwt sommige klanten in een e-mail dat een lek in Entra Connect Health is misbruikt. Daardoor zijn bepaalde gegevens van tenants uitgelekt. Het gaat om de mailadressen van technische contactpersonen en om metadata. Aanvallers zouden de data kunnen gebruiken voor phishing.",
-  "first": "Mon, 23 Nov 2026 12:16:31 +0000",
-  "guid": "https://tweakers.net/nieuws/254820",
-  "link": "https://tweakers.net/nieuws/254820/microsoft-waarschuwt-klanten-voor-misbruikt-lek-in-entra-connect-health.html",
-  "pubDate": "Mon, 23 Nov 2026 10:01:16 +0100",
-  "title": "Microsoft waarschuwt klanten voor misbruikt lek in Entra Connect Health"
- },
- "https://tweakers.net/nieuws/254828": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / IT Pro / Computerhulp",
-  "comments": "https://tweakers.net/nieuws/254828/google-schrapt-zoekknop-ten-gunste-van-ai-knoppen-in-zoekmachine.html#reacties",
-  "description": "Google schrapt de knop 'Google Zoeken' onder het tekstveld van zijn zoekmachine. In plaats daarvan biedt het bedrijf op zijn desktophomepage drie nieuwe knoppen die AI-functies aanroepen. Sommige Nederlandse gebruikers krijgen die al te zien. Zoekopdrachten zijn nog wel mogelijk met de entertoets.",
-  "first": "Mon, 23 Nov 2026 12:16:31 +0000",
-  "guid": "https://tweakers.net/nieuws/254828",
-  "link": "https://tweakers.net/nieuws/254828/google-schrapt-zoekknop-ten-gunste-van-ai-knoppen-in-zoekmachine.html",
-  "pubDate": "Mon, 23 Nov 2026 11:29:04 +0100",
-  "title": "Google schrapt zoekknop ten gunste van AI-knoppen in zoekmachine"
- },
  "https://tweakers.net/nieuws/254830": {
   "author": "Hayte Hugo",
   "category": "Nieuws / Computers / Beveiliging en antivirus",
@@ -4664,6 +4620,26 @@
   "pubDate": "Tue, 22 Dec 2026 16:40:30 +0100",
   "title": "ASUS schroeft refreshrate bij nieuwste oledscherm op naar 750Hz"
  },
+ "https://tweakers.net/nieuws/255890": {
+  "author": "Jasper Bakker",
+  "category": "Nieuws / IT Pro / Netwerk en systeembeheer",
+  "comments": "https://tweakers.net/nieuws/255890/hacker-dringt-w3c-binnen-via-eigen-html-validator-en-steelt-wachtwoordhashes.html#reacties",
+  "description": "Een aanvaller is op 19 december binnengedrongen bij webstandaardenorganisatie W3C via een kwetsbaarheid in de openbare validatortool voor HTML-code. De hacker vond daarna SSH-sleutels en systeemwachtwoorden waarmee hij verder doordrong. Dit meldt het W3C in een blogpost.",
+  "guid": "https://tweakers.net/nieuws/255890",
+  "link": "https://tweakers.net/nieuws/255890/hacker-dringt-w3c-binnen-via-eigen-html-validator-en-steelt-wachtwoordhashes.html",
+  "pubDate": "Wed, 23 Dec 2026 10:31:09 +0100",
+  "title": "Hacker dringt W3C binnen via eigen HTML-validator en steelt wachtwoordhashes"
+ },
+ "https://tweakers.net/nieuws/255892": {
+  "author": "Jasper Bakker",
+  "category": "Nieuws / IT Pro / Bedrijfsnieuws",
+  "comments": "https://tweakers.net/nieuws/255892/pangram-zwakt-bewering-over-ai-woorden-als-climate-en-community-af.html#reacties",
+  "description": "AI-detector Pangram past een oude blogpost aan over woorden en zinnen die het gebruikt om AI-gegenereerde teksten te identificeren. Het bedrijf doet dit na ophef. De blogpost had het eerst over woorden en zinnen die 'niet voorkomen' in teksten van mensen. Nu staat er 'niet zo vaak voorkomen'.",
+  "guid": "https://tweakers.net/nieuws/255892",
+  "link": "https://tweakers.net/nieuws/255892/pangram-zwakt-bewering-over-ai-woorden-als-climate-en-community-af.html",
+  "pubDate": "Wed, 23 Dec 2026 11:23:23 +0100",
+  "title": "Pangram zwakt bewering over AI-woorden als ‘climate’ en ‘community’ af"
+ },
  "https://tweakers.net/reviews/15398": {
   "author": "Tijs Hofmans",
   "category": "Interview / Gaming / Games",
@@ -4705,6 +4681,16 @@
   "pubDate": "Tue, 24 Nov 2026 06:00:00 +0100",
   "title": "Review - Philips PQS8601-qled-tv – Goedkope Ambilight-tv mist beeldprecisie"
  },
+ "https://tweakers.net/reviews/15584": {
+  "author": "Arnoud Wokke",
+  "category": "Achtergrond / Tablets en telefoons / Smartphones",
+  "comments": "https://tweakers.net/reviews/15584/minder-voor-meer-het-smartphonejaar-2026-en-voorspellingen-voor-2027.html#reacties",
+  "description": "We deden eind vorig jaar voorspellingen over de smartphones van 2026. Kwamen die uit of niet?",
+  "guid": "https://tweakers.net/reviews/15584",
+  "link": "https://tweakers.net/reviews/15584/minder-voor-meer-het-smartphonejaar-2026-en-voorspellingen-voor-2027.html",
+  "pubDate": "Wed, 23 Dec 2026 06:00:00 +0100",
+  "title": "Achtergrond - Minder voor meer: het smartphonejaar 2026 en voorspellingen voor 2027"
+ },
  "https://tweakers.net/reviews/15600": {
   "author": "Imre Himmelbauer",
   "category": "Achtergrond / IT Pro / Netwerk en systeembeheer",
@@ -4714,17 +4700,6 @@
   "link": "https://tweakers.net/reviews/15600/europese-overheden-willen-af-van-microsoft-maar-overstappen-blijkt-lastig.html",
   "pubDate": "Fri, 11 Dec 2026 06:00:00 +0100",
   "title": "Achtergrond - Europese overheden willen af van Microsoft, maar overstappen blijkt lastig"
- },
- "https://tweakers.net/reviews/15610": {
-  "author": "Kevin Krikhaar",
-  "category": "Achtergrond / Gaming / Games",
-  "comments": "https://tweakers.net/reviews/15610/ai-tools-maken-modden-porten-en-klonen-van-games-makkelijker-beangstigend.html#reacties",
-  "description": "AI-tools maken het mogelijk om Minecraft-TNT te plaatsen in Red Dead Redemption en om GTA te spelen in een browser. Op dezelfde manier kan AI ook worden gebruikt voor gameclones.",
-  "first": "Mon, 23 Nov 2026 05:10:26 +0000",
-  "guid": "https://tweakers.net/reviews/15610",
-  "link": "https://tweakers.net/reviews/15610/ai-tools-maken-modden-porten-en-klonen-van-games-makkelijker-beangstigend.html",
-  "pubDate": "Mon, 23 Nov 2026 06:00:00 +0100",
-  "title": "Achtergrond - AI-tools maken modden, porten én klonen van games makkelijker: 'Beangstigend'"
  },
  "https://tweakers.net/reviews/15612": {
   "author": "Friso Weijers",
@@ -4758,17 +4733,6 @@
   "pubDate": "Mon, 30 Nov 2026 06:00:00 +0100",
   "title": "Quicktest - Apple iPad mini (2026) - Klein experiment inclusief oledscherm"
  },
- "https://tweakers.net/reviews/15644": {
-  "author": "Eric van Ballegoie",
-  "category": ".Deals / Beeld en geluid / Televisies",
-  "comments": "https://tweakers.net/reviews/15644/black-friday-tv-deals-de-beste-deals-volgens-de-redactie-en-community.html#reacties",
-  "description": "Op deze pagina vind je de beste Black Friday-tv-deals van dit moment, handmatig geselecteerd door de redactie en community van Tweakers.",
-  "first": "Mon, 23 Nov 2026 08:40:42 +0000",
-  "guid": "https://tweakers.net/reviews/15644",
-  "link": "https://tweakers.net/reviews/15644/black-friday-tv-deals-de-beste-deals-volgens-de-redactie-en-community.html",
-  "pubDate": "Mon, 23 Nov 2026 09:30:00 +0100",
-  "title": ".Deals - Black Friday-tv-deals - De beste deals volgens de redactie en community"
- },
  "https://tweakers.net/reviews/15646": {
   "author": "Jelle Stuip",
   "category": "Quicktest / Computers / Laptops",
@@ -4789,17 +4753,6 @@
   "link": "https://tweakers.net/reviews/15648/black-friday-oledmonitoren-koop-je-nu-voor-lcd-prijzen-maar-let-op.html",
   "pubDate": "Wed, 25 Nov 2026 06:00:00 +0100",
   "title": "Achtergrond - Black Friday: oledmonitoren koop je nu voor lcd-prijzen, maar let op"
- },
- "https://tweakers.net/reviews/15650": {
-  "author": "Michiel Berkhout",
-  "category": ".Community / IT Pro / Websites en community's",
-  "comments": "https://tweakers.net/reviews/15650/terugblik-abodag-2026-van-thuisbatterijen-tot-team-zeezout.html#reacties",
-  "description": "Ruim honderd abonnees bezochten op 14 november de Tweakers Abodag. Een terugblik op sessies over thuisbatterijen en AI, rallyrijden, retrohardware en een pubquiz.",
-  "first": "Mon, 23 Nov 2026 12:16:31 +0000",
-  "guid": "https://tweakers.net/reviews/15650",
-  "link": "https://tweakers.net/reviews/15650/terugblik-abodag-2026-van-thuisbatterijen-tot-team-zeezout.html",
-  "pubDate": "Mon, 23 Nov 2026 10:37:15 +0100",
-  "title": ".Community - Terugblik Abodag 2026 - Van thuisbatterijen tot team Zeezout"
  },
  "https://tweakers.net/reviews/15652": {
   "author": "Friso Weijers",

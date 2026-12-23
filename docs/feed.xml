@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 23 Dec 2026 10:49:30 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 17:40:14 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,66 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Italiaanse waakhond neemt urenlimieten voor Xbox Cloud Gaming onder de loep</title>
+    <link>https://tweakers.net/nieuws/255908/italiaanse-waakhond-neemt-urenlimieten-voor-xbox-cloud-gaming-onder-de-loep.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255908</guid>
+    <pubDate>Wed, 23 Dec 2026 16:42:08 +0100</pubDate>
+    <description>De Italiaanse mededingingsautoriteit AGCM stelt onderzoek in naar de tijdslimieten die Microsoft oplegt aan gebruikers van zijn XBOX Cloud Gaming. Game Pass-abonnees mogen sinds november maar een beperkt aantal uren per maand games streamen. Mogelijk schendt dit consumentenrechten.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / Gaming / Games</category>
+    <comments>https://tweakers.net/nieuws/255908/italiaanse-waakhond-neemt-urenlimieten-voor-xbox-cloud-gaming-onder-de-loep.html#reacties</comments>
+  </item>
+  <item>
+    <title>bol, HEMA, Albert Heijn verlengen geldigheid cadeaukaarten na hackaanval</title>
+    <link>https://tweakers.net/nieuws/255906/bol-hema-albert-heijn-verlengen-geldigheid-cadeaukaarten-na-hackaanval.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255906</guid>
+    <pubDate>Wed, 23 Dec 2026 15:50:19 +0100</pubDate>
+    <description>Bol.com, HEMA en Albert Heijn verlengen de geldigheid van hun cadeaukaarten die klanten niet kunnen verzilveren door de hackaanval op Intersolve. Dat cadeaukaartenbedrijf verwacht pas na de jaarwisseling herstel van zijn platform. Bonnen van Rituals en het VVV hebben geen vervaldatum.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
+    <comments>https://tweakers.net/nieuws/255906/bol-hema-albert-heijn-verlengen-geldigheid-cadeaukaarten-na-hackaanval.html#reacties</comments>
+  </item>
+  <item>
+    <title>Samsung toont eerste 83"-QD-oledpaneel en 2027-panelen met 5200 nits</title>
+    <link>https://tweakers.net/nieuws/255904/samsung-toont-eerste-83-inch-qd-oledpaneel-en-2027-panelen-met-5200-nits.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255904</guid>
+    <pubDate>Wed, 23 Dec 2026 15:37:02 +0100</pubDate>
+    <description>Samsung Display onthult op de CES in januari zijn eerste QD-oledpaneel van 83" en verhoogt de piekhelderheid voor zijn 2027-panelen naar 5200 nits. De 2026-generatie haalt maximaal 4500 nits. Naast het 83"-tv-paneel komt het bedrijf ook met 55"-, 65"- en 77"-uitvoeringen.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / Beeld en geluid / Televisies</category>
+    <comments>https://tweakers.net/nieuws/255904/samsung-toont-eerste-83-inch-qd-oledpaneel-en-2027-panelen-met-5200-nits.html#reacties</comments>
+  </item>
+  <item>
+    <title>Hackers stelen identiteitskaartgegevens van 292.000 Bpost-klanten</title>
+    <link>https://tweakers.net/nieuws/255900/hackers-stelen-identiteitskaartgegevens-van-292000-bpost-klanten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255900</guid>
+    <pubDate>Wed, 23 Dec 2026 14:23:31 +0100</pubDate>
+    <description>De hackers achter de aanval op de Belgische postdienst Bpost hebben ook persoonsgegevens gestolen, zoals identiteitskaartgegevens van 292.000 Belgen. Het gaat om gebruikers van de dienst Sign4Me, waarmee ze aangetekende brieven ontvangen. Daarnaast zijn zakelijke contactgegevens buitgemaakt.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / IT Pro / Marktontwikkelingen</category>
+    <comments>https://tweakers.net/nieuws/255900/hackers-stelen-identiteitskaartgegevens-van-292000-bpost-klanten.html#reacties</comments>
+  </item>
+  <item>
+    <title>'Geheugencrisis dreigt langer te duren door contractverlenging naar zeven jaar'</title>
+    <link>https://tweakers.net/nieuws/255896/geheugencrisis-dreigt-langer-te-duren-door-contractverlenging-naar-zeven-jaar.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255896</guid>
+    <pubDate>Wed, 23 Dec 2026 12:47:14 +0100</pubDate>
+    <description>Chipmakers Samsung en SK hynix zouden de maximale looptijd van hun leveringscontracten voor grote techbedrijven hebben verlengd van vijf naar zeven jaar. Dit meldt de Seoul Economic Daily op basis van bronnen in de chipindustrie. Zo'n contractverlenging kan de crisis in de geheugenmarkt verergeren.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / Computers / Videokaarten</category>
+    <comments>https://tweakers.net/nieuws/255896/geheugencrisis-dreigt-langer-te-duren-door-contractverlenging-naar-zeven-jaar.html#reacties</comments>
+  </item>
+  <item>
+    <title>Dreame krijgt na plotse CES-afmelding geld van MediaMarkt-eigenaar JD.com</title>
+    <link>https://tweakers.net/nieuws/255894/dreame-krijgt-na-plotse-ces-afmelding-geld-van-mediamarkt-eigenaar-jd-punt-com.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255894</guid>
+    <pubDate>Wed, 23 Dec 2026 11:56:39 +0100</pubDate>
+    <description>De Chinese retailreus JD.com, sinds kort eigenaar van winkelketen MediaMarkt, schiet Dreame te hulp met een financiële investering. Hierdoor moet de robotstofzuigermaker zijn huidige problemen kunnen doorstaan. Het Chinese Dreame zou op de rand van een faillissement staan.</description>
+    <dc:creator>Jasper Bakker</dc:creator>
+    <category>Nieuws / Beeld en geluid / Robotstofzuigers</category>
+    <comments>https://tweakers.net/nieuws/255894/dreame-krijgt-na-plotse-ces-afmelding-geld-van-mediamarkt-eigenaar-jd-punt-com.html#reacties</comments>
+  </item>
   <item>
     <title>Pangram zwakt bewering over AI-woorden als ‘climate’ en ‘community’ af</title>
     <link>https://tweakers.net/nieuws/255892/pangram-zwakt-bewering-over-ai-woorden-als-climate-en-community-af.html</link>
@@ -4705,126 +4765,6 @@
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / Computers / Beveiliging en antivirus</category>
     <comments>https://tweakers.net/nieuws/254854/europese-commissie-meldt-datalek-na-cyberaanval-op-academy-platform.html#reacties</comments>
-  </item>
-  <item>
-    <title>Ladybird-browser met eigen engine komt uit als alfaversie voor macOS en Linux</title>
-    <link>https://tweakers.net/nieuws/254852/ladybird-browser-met-eigen-engine-komt-uit-als-alfaversie-voor-macos-en-linux.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254852</guid>
-    <pubDate>Mon, 23 Nov 2026 18:27:15 +0100</pubDate>
-    <description>De eerste publieke versie van Ladybird is nu beschikbaar als alfaversie. Deze versie van de opensourcebrowserengine is niet bedoeld voor dagelijks gebruik, maar kan worden gebruikt om websites en functies te testen. De volledige release van Ladybird staat vooralsnog gepland voor ergens in 2028.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Computers / Browsers</category>
-    <comments>https://tweakers.net/nieuws/254852/ladybird-browser-met-eigen-engine-komt-uit-als-alfaversie-voor-macos-en-linux.html#reacties</comments>
-  </item>
-  <item>
-    <title>Cyberleek deelt vermeende GTA VI-executable, recompilatie theoretisch mogelijk</title>
-    <link>https://tweakers.net/nieuws/254850/cyberleek-deelt-vermeende-gta-vi-executable-recompilatie-theoretisch-mogelijk.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254850</guid>
-    <pubDate>Mon, 23 Nov 2026 17:55:03 +0100</pubDate>
-    <description>Leaker Cyberleek deelt de vermeende executable van GTA VI. Eerder deelde de cybercrimineel ook al de gamebestanden van de XBOX-versie van de openwereldgame. Met al deze bestanden kunnen hackers de game in theorie recompileren, waardoor deze speelbaar wordt op de pc. Het is onbekend of dit in de praktijk ook lukt.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254850/cyberleek-deelt-vermeende-gta-vi-executable-recompilatie-theoretisch-mogelijk.html#reacties</comments>
-  </item>
-  <item>
-    <title>VS beperken verkoop van TSMC- en Samsung-chips aan Chinese bedrijven</title>
-    <link>https://tweakers.net/nieuws/254846/vs-beperken-verkoop-van-tsmc-en-samsung-chips-aan-chinese-bedrijven.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254846</guid>
-    <pubDate>Mon, 23 Nov 2026 17:01:28 +0100</pubDate>
-    <description>De regering-Trump beperkt leveringen van bepaalde chips aan Chinese bedrijven. Het gaat om chips gemaakt op een productieproces onder de 16nm. Fabrikanten als TSMC en Samsung mogen die niet meer zelf goedkeuren voor export. Dit raakt ook smartphonemakers als OPPO, vivo en Xiaomi.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254846/vs-beperken-verkoop-van-tsmc-en-samsung-chips-aan-chinese-bedrijven.html#reacties</comments>
-  </item>
-  <item>
-    <title>Achtergrond - Waarom Jensen Huang nu terugkeert als ceo van Nvidia</title>
-    <link>https://tweakers.net/reviews/15668/waarom-jensen-huang-nu-terugkeert-als-ceo-van-nvidia.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15668</guid>
-    <pubDate>Mon, 23 Nov 2026 17:00:00 +0100</pubDate>
-    <description>Jensen Huang keert na bijna twee weken terug als ceo van Nvidia. Waarom gebeurt dat juist nu?</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Achtergrond / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/reviews/15668/waarom-jensen-huang-nu-terugkeert-als-ceo-van-nvidia.html#reacties</comments>
-  </item>
-  <item>
-    <title>Hackers misbruiken kritieke bug in jaren oude ASP.net-library van derde partij</title>
-    <link>https://tweakers.net/nieuws/254836/hackers-misbruiken-kritieke-bug-in-jaren-oude-asp-punt-net-library-van-derde-partij.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254836</guid>
-    <pubDate>Mon, 23 Nov 2026 16:55:54 +0100</pubDate>
-    <description>Google heeft een kritieke kwetsbaarheid gevonden in een oude ASP.net Anti-CSRF-bibliotheek van een derde partij. Hackers kunnen via de kwetsbaarheid code op afstand uitvoeren. De kwetsbaarheid is al uitgebuit door hackers.</description>
-    <dc:creator>Lumen Heijdendael</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/254836/hackers-misbruiken-kritieke-bug-in-jaren-oude-asp-punt-net-library-van-derde-partij.html#reacties</comments>
-  </item>
-  <item>
-    <title>Lapsus$-hacker die eerste GTA VI-beelden lekte is voorwaardelijk vrijgelaten</title>
-    <link>https://tweakers.net/nieuws/254844/lapsus-hacker-die-eerste-gta-vi-beelden-lekte-is-voorwaardelijk-vrijgelaten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254844</guid>
-    <pubDate>Mon, 23 Nov 2026 16:21:35 +0100</pubDate>
-    <description>De Lapsus$-hacker die in 2022 beelden van het destijds onaangekondigde GTA VI lekte, is op vrije voeten. Hij werd veroordeeld tot zeven jaar gevangenisstraf, maar heeft het gros daarvan in voorarrest uitgezeten en is daarom voorwaardelijk vrijgelaten.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254844/lapsus-hacker-die-eerste-gta-vi-beelden-lekte-is-voorwaardelijk-vrijgelaten.html#reacties</comments>
-  </item>
-  <item>
-    <title>BNP Paribas wordt eigenaar van het Belgische glasvezelnetwerk van Orange</title>
-    <link>https://tweakers.net/nieuws/254838/bnp-paribas-wordt-eigenaar-van-het-belgische-glasvezelnetwerk-van-orange.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254838</guid>
-    <pubDate>Mon, 23 Nov 2026 15:36:24 +0100</pubDate>
-    <description>De Franse bank BNP Paribas wil 800 miljoen euro steken in het glasvezelnetwerk van de Belgische provider Orange in Brussel en Wallonië. In ruil daarvoor wordt de bank eigenaar van het netwerk en mag Orange het 15 jaar gebruiken. De provider wil de komende 14 jaar een groot deel van zijn huidige coaxnetwerk verglazen.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / IT Pro / Internettoegang</category>
-    <comments>https://tweakers.net/nieuws/254838/bnp-paribas-wordt-eigenaar-van-het-belgische-glasvezelnetwerk-van-orange.html#reacties</comments>
-  </item>
-  <item>
-    <title>Start-up Clicks stelt BlackBerry-achtige Communicator uit tot eind januari</title>
-    <link>https://tweakers.net/nieuws/254840/start-up-clicks-stelt-blackberry-achtige-communicator-uit-tot-eind-januari.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254840</guid>
-    <pubDate>Mon, 23 Nov 2026 15:13:57 +0100</pubDate>
-    <description>De Amerikaanse start-up Clicks stelt de levering van zijn eerste smartphone, de Communicator, uit. De eerste exemplaren gaan eind januari volgend jaar de deur uit, in plaats van voor het einde van dit jaar. Wie al besteld heeft, krijgt het toestel uiterlijk eind februari.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254840/start-up-clicks-stelt-blackberry-achtige-communicator-uit-tot-eind-januari.html#reacties</comments>
-  </item>
-  <item>
-    <title>Jensen Huang komt terug als ceo van Nvidia</title>
-    <link>https://tweakers.net/nieuws/254842/jensen-huang-komt-terug-als-ceo-van-nvidia.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254842</guid>
-    <pubDate>Mon, 23 Nov 2026 15:13:10 +0100</pubDate>
-    <description>Jensen Huang keert terug als directeur van chipbedrijf Nvidia. Dat zegt het bedrijf. Huang trad twee weken geleden af na de onthulling over buitenechtelijke affaires, waaronder eentje met een vrouw die vermoedelijk een Chinese spion is.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254842/jensen-huang-komt-terug-als-ceo-van-nvidia.html#reacties</comments>
-  </item>
-  <item>
-    <title>Rene Haas blijft ceo van Arm ondanks gerucht over Nvidia-overstap</title>
-    <link>https://tweakers.net/nieuws/254834/rene-haas-blijft-ceo-van-arm-ondanks-gerucht-over-nvidia-overstap.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254834</guid>
-    <pubDate>Mon, 23 Nov 2026 14:41:22 +0100</pubDate>
-    <description>Rene Haas blijft aan als ceo van Arm. Nvidia zou hem hebben benaderd om Jensen Huang op te volgen. Dat bevestigt Haas niet, maar hij zegt te geloven in de toekomst van Arm en bij het bedrijf te blijven. Hij heeft een nieuw contract getekend dat tot 2033 loopt.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254834/rene-haas-blijft-ceo-van-arm-ondanks-gerucht-over-nvidia-overstap.html#reacties</comments>
-  </item>
-  <item>
-    <title>Rechter verbiedt verkoop BYD-suv wegens gelijkenis met Land Rover</title>
-    <link>https://tweakers.net/nieuws/254832/rechter-verbiedt-verkoop-byd-suv-wegens-gelijkenis-met-land-rover.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254832</guid>
-    <pubDate>Mon, 23 Nov 2026 14:38:58 +0100</pubDate>
-    <description>BYD mag de Ti7-suv niet verkopen in de Europese Unie, zo heeft de rechtbank in Den Haag besloten. Volgens de rechter lijkt de auto te veel op de Land Rover Defender uit 2019. BYD mag de auto wel verkopen in het Verenigd Koninkrijk.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Beeld en geluid / Cartech</category>
-    <comments>https://tweakers.net/nieuws/254832/rechter-verbiedt-verkoop-byd-suv-wegens-gelijkenis-met-land-rover.html#reacties</comments>
-  </item>
-  <item>
-    <title>CrowdStrike neemt securitybedrijf Zscaler over voor 43,9 miljard dollar</title>
-    <link>https://tweakers.net/nieuws/254830/crowdstrike-neemt-securitybedrijf-zscaler-over-voor-43-komma-9-miljard-dollar.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254830</guid>
-    <pubDate>Mon, 23 Nov 2026 12:52:05 +0100</pubDate>
-    <description>Cybersecuritybedrijf CrowdStrike neemt branchegenoot Zscaler over voor 43,9 miljard dollar. Met de deal gaat CrowdStrike Zscaler-producten verkopen. Zo krijgen beide bedrijven toegang tot meer klanten, is het idee. Ze bedienen andere delen van de securitymarkt.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254830/crowdstrike-neemt-securitybedrijf-zscaler-over-voor-43-komma-9-miljard-dollar.html#reacties</comments>
   </item>
 </channel>
 </rss>

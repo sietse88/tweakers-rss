@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 23 Dec 2026 22:17:40 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 09:32:45 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,66 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Nieuwe Tesla Model 3 en Model Y kunnen in Europa apparaten van stroom voorzien</title>
+    <link>https://tweakers.net/nieuws/255922/nieuwe-tesla-model-3-en-model-y-kunnen-in-europa-apparaten-van-stroom-voorzien.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255922</guid>
+    <pubDate>Thu, 24 Dec 2026 10:19:04 +0100</pubDate>
+    <description>Nieuwe varianten van de Tesla Model 3 en Model Y krijgen ondersteuning voor Powershare in Nederland, België en de rest van Europa. Dat is Tesla's naam voor bidirectionaal laden. Met een adapter kan de auto andere apparaten van stroom gaan voorzien.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Beeld en geluid / Gadgets</category>
+    <comments>https://tweakers.net/nieuws/255922/nieuwe-tesla-model-3-en-model-y-kunnen-in-europa-apparaten-van-stroom-voorzien.html#reacties</comments>
+  </item>
+  <item>
+    <title>Google brengt Antigravity uit voor Android en iOS</title>
+    <link>https://tweakers.net/nieuws/255910/google-brengt-antigravity-uit-voor-android-en-ios.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255910</guid>
+    <pubDate>Thu, 24 Dec 2026 09:52:47 +0100</pubDate>
+    <description>Google heeft zijn ontwikkelaarsomgeving Antigravity als app uitgebracht voor Android en iOS. Antigravity werkte afgelopen jaar alleen op Windows, macOS en Linux. De mobiele app heeft ook pushnotificaties.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255910/google-brengt-antigravity-uit-voor-android-en-ios.html#reacties</comments>
+  </item>
+  <item>
+    <title>Samsung kondigt soc aan voor Galaxy S27-telefoons zonder Lpddr6</title>
+    <link>https://tweakers.net/nieuws/255912/samsung-kondigt-soc-aan-voor-galaxy-s27-telefoons-zonder-lpddr6.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255912</guid>
+    <pubDate>Thu, 24 Dec 2026 08:34:00 +0100</pubDate>
+    <description>Samsung heeft de Exynos 2700 aangekondigd, een nieuwe soc voor smartphones. Die komt naar verwachting in de Galaxy S27-telefoons, behalve de Ultra. De Exynos 2700 heeft geen ondersteuning voor de nieuwe geheugenstandaard Lpddr6.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Computers / Processors</category>
+    <comments>https://tweakers.net/nieuws/255912/samsung-kondigt-soc-aan-voor-galaxy-s27-telefoons-zonder-lpddr6.html#reacties</comments>
+  </item>
+  <item>
+    <title>Duitsland wil dat TikTok in EU Europese eigenaar krijgt, TikTok vindt dat onzin</title>
+    <link>https://tweakers.net/nieuws/255918/duitsland-wil-dat-tiktok-in-eu-europese-eigenaar-krijgt-tiktok-vindt-dat-onzin.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255918</guid>
+    <pubDate>Thu, 24 Dec 2026 07:46:33 +0100</pubDate>
+    <description>De Duitse minister Wolfram Weimer heeft TikTok opgeroepen om gesprekken te voeren over Europese eigenaars voor zijn EU-tak. In de Verenigde Staten heeft TikToks Amerikaanse tak al lokale investeerders, maar noemt het plan in Europa 'onzin'.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255918/duitsland-wil-dat-tiktok-in-eu-europese-eigenaar-krijgt-tiktok-vindt-dat-onzin.html#reacties</comments>
+  </item>
+  <item>
+    <title>Data preorders Galaxy S25 liggen op straat na hack IT-dienstverlener Samsung</title>
+    <link>https://tweakers.net/nieuws/255916/data-preorders-galaxy-s25-liggen-op-straat-na-hack-it-dienstverlener-samsung.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255916</guid>
+    <pubDate>Thu, 24 Dec 2026 07:04:46 +0100</pubDate>
+    <description>Samsung Electronics Benelux heeft klanten die bijna twee jaar geleden een preorder plaatsten voor de Galaxy S25 in Nederland gemaild dat hun data mogelijk is uitgelekt. Dat komt door een hack bij een externe dienstverlener. Betaalgegevens zijn niet uitgelekt.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / IT Pro / Privacy</category>
+    <comments>https://tweakers.net/nieuws/255916/data-preorders-galaxy-s25-liggen-op-straat-na-hack-it-dienstverlener-samsung.html#reacties</comments>
+  </item>
+  <item>
+    <title>Achtergrond - 2026 was niet het jaar van Linux op de desktop … MAAR!</title>
+    <link>https://tweakers.net/reviews/15552/2026-was-niet-het-jaar-van-linux-op-de-desktop-maar.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15552</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+    <description>Het is al jaren een meme: "Volgend jaar wordt het jaar van de Linux-desktop." Ook in 2026 bleek dat niet het geval, al zit er wel schot in de zaak.</description>
+    <dc:creator>Daan van Monsjou</dc:creator>
+    <category>Achtergrond / Computers / Besturingssystemen</category>
+    <comments>https://tweakers.net/reviews/15552/2026-was-niet-het-jaar-van-linux-op-de-desktop-maar.html#reacties</comments>
+  </item>
   <item>
     <title>Italiaanse waakhond neemt urenlimieten voor Xbox Cloud Gaming onder de loep</title>
     <link>https://tweakers.net/nieuws/255908/italiaanse-waakhond-neemt-urenlimieten-voor-xbox-cloud-gaming-onder-de-loep.html</link>
@@ -4675,56 +4735,6 @@
     <dc:creator>Kevin Krikhaar</dc:creator>
     <category>Nieuws / Beeld en geluid / Oordopjes</category>
     <comments>https://tweakers.net/nieuws/254868/nothing-werkt-aan-oortjes-voor-samenvatten-en-transcriberen-van-gesprekken.html#reacties</comments>
-  </item>
-  <item>
-    <title>BumaStemra dreigt met rechtszaak tegen Nederlandse aanbieder van AI-muziek</title>
-    <link>https://tweakers.net/nieuws/254866/bumastemra-dreigt-met-rechtszaak-tegen-nederlandse-aanbieder-van-ai-muziek.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254866</guid>
-    <pubDate>Tue, 24 Nov 2026 10:18:34 +0100</pubDate>
-    <description>BumaStemra dreigt met juridische stappen tegen een aanbieder van AI-muziek. De muziekorganisatie wil dat het Nederlandse YourNeuroTune stopt AI-muziek aanbieden die onrechtmatig werk van muziekmakers gebruikt.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/254866/bumastemra-dreigt-met-rechtszaak-tegen-nederlandse-aanbieder-van-ai-muziek.html#reacties</comments>
-  </item>
-  <item>
-    <title>.Deals - Black Friday-monitordeals - De beste deals volgens de redactie en community</title>
-    <link>https://tweakers.net/reviews/15652/black-friday-monitordeals-de-beste-deals-volgens-de-redactie-en-community.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15652</guid>
-    <pubDate>Tue, 24 Nov 2026 09:15:00 +0100</pubDate>
-    <description>Op deze pagina vind je de beste Black Friday-monitordeals van dit moment, handmatig geselecteerd door de redactie en community van Tweakers.</description>
-    <dc:creator>Friso Weijers</dc:creator>
-    <category>.Deals / Computers / Monitors</category>
-    <comments>https://tweakers.net/reviews/15652/black-friday-monitordeals-de-beste-deals-volgens-de-redactie-en-community.html#reacties</comments>
-  </item>
-  <item>
-    <title>'Samsung brengt minder Galaxy Watches uit door tegenvallende verkoopcijfers'</title>
-    <link>https://tweakers.net/nieuws/254864/samsung-brengt-minder-galaxy-watches-uit-door-tegenvallende-verkoopcijfers.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254864</guid>
-    <pubDate>Tue, 24 Nov 2026 08:51:39 +0100</pubDate>
-    <description>Samsung zou niet langer ieder jaar een nieuw model van zijn Galaxy Watches willen uitbrengen. Dat claimt het Zuid-Koreaanse ETNews. Het laatste model verkocht naar verluidt beneden verwachting.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartwatches</category>
-    <comments>https://tweakers.net/nieuws/254864/samsung-brengt-minder-galaxy-watches-uit-door-tegenvallende-verkoopcijfers.html#reacties</comments>
-  </item>
-  <item>
-    <title>VS legt handelsverbod op aan Megaspeed voor doorsluizen Nvidia-chips naar China</title>
-    <link>https://tweakers.net/nieuws/254862/vs-legt-handelsverbod-op-aan-megaspeed-voor-doorsluizen-nvidia-chips-naar-china.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254862</guid>
-    <pubDate>Tue, 24 Nov 2026 08:21:20 +0100</pubDate>
-    <description>De Amerikaanse overheid heeft het Singaporese bedrijf Megaspeed en aanverwante partijen toegevoegd aan haar Entity List. Een daarvan is een dochterbedrijf van de Chinese webwinkel Alibaba. Amerikaanse bedrijven mogen alleen nog met een speciale licentie handelen met Megaspeed. Dat bedrijf zou Nvidia-chips naar China hebben gesmokkeld.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/254862/vs-legt-handelsverbod-op-aan-megaspeed-voor-doorsluizen-nvidia-chips-naar-china.html#reacties</comments>
-  </item>
-  <item>
-    <title>Review - Philips PQS8601-qled-tv – Goedkope Ambilight-tv mist beeldprecisie</title>
-    <link>https://tweakers.net/reviews/15580/philips-pqs8601-qled-tv-goedkope-ambilight-tv-mist-beeldprecisie.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15580</guid>
-    <pubDate>Tue, 24 Nov 2026 06:00:00 +0100</pubDate>
-    <description>Wil je een sfeervolle tv die vooral niet te veel mag kosten? We checken of de Philips PQS8601 een interessant Ambilight-instapmodel is.</description>
-    <dc:creator>Sjef Weller</dc:creator>
-    <category>Review / Beeld en geluid / Televisies</category>
-    <comments>https://tweakers.net/reviews/15580/philips-pqs8601-qled-tv-goedkope-ambilight-tv-mist-beeldprecisie.html#reacties</comments>
   </item>
 </channel>
 </rss>

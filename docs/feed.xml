@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 24 Dec 2026 09:32:45 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 16:49:55 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -16,11 +16,81 @@
     <height>192</height>
   </image>
   <item>
+    <title>WhatsApp komt met postquantumencryptie en stickers met geluid</title>
+    <link>https://tweakers.net/nieuws/255924/whatsapp-komt-met-postquantumencryptie-en-stickers-met-geluid.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255924</guid>
+    <pubDate>Thu, 24 Dec 2026 15:35:00 +0100</pubDate>
+    <description>Meta is begonnen met het uitbrengen van twee nieuwe functies in de stabiele versie van WhatsApp. Er komt postquantumencryptie voor berichten en Nederlandse gebruikers zien nu de optie voor stickers met geluid.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255924/whatsapp-komt-met-postquantumencryptie-en-stickers-met-geluid.html#reacties</comments>
+  </item>
+  <item>
+    <title>Singapore klaagt Megaspeed aan vanwege smokkel Nvidia-chips</title>
+    <link>https://tweakers.net/nieuws/255928/singapore-klaagt-megaspeed-aan-vanwege-smokkel-nvidia-chips.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255928</guid>
+    <pubDate>Thu, 24 Dec 2026 14:45:00 +0100</pubDate>
+    <description>Singapore gaat komende week Megaspeed aanklagen voor de rol van het bedrijf bij de smokkel van Nvidia-chips naar China. Het bedrijf van voormalig ceo Alice Huang, bekend van haar affaire met Nvidia-ceo Jensen Huang, kan daarvoor een hoge boete krijgen.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/255928/singapore-klaagt-megaspeed-aan-vanwege-smokkel-nvidia-chips.html#reacties</comments>
+  </item>
+  <item>
+    <title>Startscherm LG webOS op tv's uit 2027 zet aanbevelingen centraal</title>
+    <link>https://tweakers.net/nieuws/255920/startscherm-lg-webos-op-tvs-uit-2027-zet-aanbevelingen-centraal.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255920</guid>
+    <pubDate>Thu, 24 Dec 2026 14:05:00 +0100</pubDate>
+    <description>LG heeft een nieuw startscherm gepresenteerd voor zijn tv-besturingssysteem webOS. Daarin staan aanbevelingen meer centraal. Bovendien moet er op het homescreen meer content samenkomen, zoals sport en gaming.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Beeld en geluid / Televisies</category>
+    <comments>https://tweakers.net/nieuws/255920/startscherm-lg-webos-op-tvs-uit-2027-zet-aanbevelingen-centraal.html#reacties</comments>
+  </item>
+  <item>
+    <title>Quicktest - Grote AI-modellen op je game-pc: zo werkt Strata</title>
+    <link>https://tweakers.net/reviews/15750/grote-ai-modellen-op-je-game-pc-zo-werkt-strata.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15750</guid>
+    <pubDate>Thu, 24 Dec 2026 13:00:00 +0100</pubDate>
+    <description>Voor grote lokale AI-modellen had je een groot gedeeld geheugen nodig. Met Strata draai je dat soort modellen ook gewoon op je game-pc.</description>
+    <dc:creator>Tomas Hochstenbach</dc:creator>
+    <category>Quicktest / Computers / Videokaarten</category>
+    <comments>https://tweakers.net/reviews/15750/grote-ai-modellen-op-je-game-pc-zo-werkt-strata.html#reacties</comments>
+  </item>
+  <item>
+    <title>Storing laat liedjes op Spotify binnen tien seconden stoppen</title>
+    <link>https://tweakers.net/nieuws/255930/storing-laat-liedjes-op-spotify-binnen-tien-seconden-stoppen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255930</guid>
+    <pubDate>Thu, 24 Dec 2026 12:59:37 +0100</pubDate>
+    <description>Spotify heeft een storing waarbij liedjes na een seconde of negen stoppen. De dienst kan daarna wel doorgaan naar een volgend liedje, maar ook die stopt weer na een aantal seconden. Spotify heeft nog niet gereageerd.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Beeld en geluid / Audio</category>
+    <comments>https://tweakers.net/nieuws/255930/storing-laat-liedjes-op-spotify-binnen-tien-seconden-stoppen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Verkoop Meta AI-brillen is verboden in Nederland na uitspraak rechter</title>
+    <link>https://tweakers.net/nieuws/255926/verkoop-meta-ai-brillen-is-verboden-in-nederland-na-uitspraak-rechter.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255926</guid>
+    <pubDate>Thu, 24 Dec 2026 12:35:10 +0100</pubDate>
+    <description>De rechtbank in Amsterdam heeft in een kort geding besloten dat Meta zijn AI-brillen in Nederland niet meer mag verkopen. Als de bril over een maand nog te koop is, moet Meta 100.000 euro per dag betalen. Meta gaat in beroep.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Wearable-accessoires</category>
+    <comments>https://tweakers.net/nieuws/255926/verkoop-meta-ai-brillen-is-verboden-in-nederland-na-uitspraak-rechter.html#reacties</comments>
+  </item>
+  <item>
+    <title>'Samsung Galaxy S27 kan onder water filmen met cameramodus'</title>
+    <link>https://tweakers.net/nieuws/255914/samsung-galaxy-s27-kan-onder-water-filmen-met-cameramodus.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255914</guid>
+    <pubDate>Thu, 24 Dec 2026 11:23:07 +0100</pubDate>
+    <description>Samsung voegt volgens een nieuw gerucht een cameramodus toe aan de Galaxy S27-telefoons om onder water te filmen. De Ocean Mode kon tot nu toe foto's maken onder water op voorgaande Samsung-telefoons.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Tablets en telefoons / Smartphones</category>
+    <comments>https://tweakers.net/nieuws/255914/samsung-galaxy-s27-kan-onder-water-filmen-met-cameramodus.html#reacties</comments>
+  </item>
+  <item>
     <title>Nieuwe Tesla Model 3 en Model Y kunnen in Europa apparaten van stroom voorzien</title>
     <link>https://tweakers.net/nieuws/255922/nieuwe-tesla-model-3-en-model-y-kunnen-in-europa-apparaten-van-stroom-voorzien.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255922</guid>
     <pubDate>Thu, 24 Dec 2026 10:19:04 +0100</pubDate>
-    <description>Nieuwe varianten van de Tesla Model 3 en Model Y krijgen ondersteuning voor Powershare in Nederland, België en de rest van Europa. Dat is Tesla's naam voor bidirectionaal laden. Met een adapter kan de auto andere apparaten van stroom gaan voorzien.</description>
+    <description>Nieuwe varianten van de Tesla Model 3 en Model Y krijgen ondersteuning voor Powershare in Nederland, België en de rest van Europa. Dat is Tesla's naam voor bidirectioneel laden. Met een adapter kan de auto andere apparaten van stroom gaan voorzien.</description>
     <dc:creator>Arnoud Wokke</dc:creator>
     <category>Nieuws / Beeld en geluid / Gadgets</category>
     <comments>https://tweakers.net/nieuws/255922/nieuwe-tesla-model-3-en-model-y-kunnen-in-europa-apparaten-van-stroom-voorzien.html#reacties</comments>
@@ -90,7 +160,7 @@
     <link>https://tweakers.net/nieuws/255906/bol-hema-albert-heijn-verlengen-geldigheid-cadeaukaarten-na-hackaanval.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255906</guid>
     <pubDate>Wed, 23 Dec 2026 15:50:19 +0100</pubDate>
-    <description>Bol.com, HEMA en Albert Heijn verlengen de geldigheid van hun cadeaukaarten die klanten niet kunnen verzilveren door de hackaanval op Intersolve. Dat cadeaukaartenbedrijf verwacht pas na de jaarwisseling herstel van zijn platform. Bonnen van Rituals en het VVV hebben geen vervaldatum.</description>
+    <description>Bol.com, HEMA en Albert Heijn verlengen de geldigheid van hun cadeaukaarten die klanten niet kunnen verzilveren door de hackaanval op Intersolve. Dat cadeaukaartenbedrijf verwacht pas na de jaarwisseling herstel van zijn platform. Bonnen van Rituals en de VVV hebben geen vervaldatum.</description>
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
     <comments>https://tweakers.net/nieuws/255906/bol-hema-albert-heijn-verlengen-geldigheid-cadeaukaarten-na-hackaanval.html#reacties</comments>
@@ -4625,116 +4695,6 @@
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / Computers / 3D-printers</category>
     <comments>https://tweakers.net/nieuws/254892/bambu-lab-p3c-3d-printer-heeft-plek-voor-zeven-printkoppen-en-kost-1149-euro.html#reacties</comments>
-  </item>
-  <item>
-    <title>Sony: GTA VI is grootste PlayStation-launch ooit met 39 miljoen spelers op PS5</title>
-    <link>https://tweakers.net/nieuws/254890/sony-gta-vi-is-grootste-playstation-launch-ooit-met-39-miljoen-spelers-op-ps5.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254890</guid>
-    <pubDate>Tue, 24 Nov 2026 17:40:01 +0100</pubDate>
-    <description>De introductie van Grand Theft Auto VI was de grootste launch ooit voor PlayStation, meldt Sony. In de eerste vier dagen speelden meer dan 39 miljoen unieke spelers het spel op de PlayStation 5. Zij waren goed voor 683 miljoen speeluren, gemiddeld 17,4 uur per speler.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254890/sony-gta-vi-is-grootste-playstation-launch-ooit-met-39-miljoen-spelers-op-ps5.html#reacties</comments>
-  </item>
-  <item>
-    <title>'Apple geeft iPhone 18e bijna vierkant camerablok en iPhone Air 2 tweede camera'</title>
-    <link>https://tweakers.net/nieuws/254886/apple-geeft-iphone-18e-bijna-vierkant-camerablok-en-iphone-air-2-tweede-camera.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254886</guid>
-    <pubDate>Tue, 24 Nov 2026 16:30:00 +0100</pubDate>
-    <description>De iPhone 18e krijgt naar verluidt een bijna vierkant camera-eiland. Dat meldt Engadget op basis van cadtekeningen afkomstig van een bron binnen Apples toeleveringsketen. Ook lijkt de iPhone Air 2 een tweede camera te krijgen.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254886/apple-geeft-iphone-18e-bijna-vierkant-camerablok-en-iphone-air-2-tweede-camera.html#reacties</comments>
-  </item>
-  <item>
-    <title>Anthropic bewaart niet langer data van alle klanten van Fable 5 en Mythos 5</title>
-    <link>https://tweakers.net/nieuws/254888/anthropic-bewaart-niet-langer-data-van-alle-klanten-van-fable-5-en-mythos-5.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254888</guid>
-    <pubDate>Tue, 24 Nov 2026 15:25:14 +0100</pubDate>
-    <description>Anthropic bewaart niet langer zelf dertig dagen lang alle input van zijn Claude Fable 5- en Mythos 5-modellen. De fabrikant vereist nog steeds dat de prompts en antwoorden dertig dagen bewaard blijven, maar voortaan mogen zakelijke klanten de gegevens in hun eigen omgeving opslaan.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Computers / Software</category>
-    <comments>https://tweakers.net/nieuws/254888/anthropic-bewaart-niet-langer-data-van-alle-klanten-van-fable-5-en-mythos-5.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nvidia-ceo Jensen Huang getuigt op 3 december voor Amerikaanse Senaat</title>
-    <link>https://tweakers.net/nieuws/254884/nvidia-ceo-jensen-huang-getuigt-op-3-december-voor-amerikaanse-senaat.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254884</guid>
-    <pubDate>Tue, 24 Nov 2026 14:50:38 +0100</pubDate>
-    <description>Jensen Huang, de recent herbenoemde ceo van Nvidia, getuigt op 3 december openbaar voor de Amerikaanse Senaatscommissie voor Bankzaken. Die commissie verzocht hem eerder deze maand te getuigen na zijn affaire met Alice Huang (geen familie). Zij spioneerde mogelijk voor de Chinese overheid.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Computers / Videokaarten</category>
-    <comments>https://tweakers.net/nieuws/254884/nvidia-ceo-jensen-huang-getuigt-op-3-december-voor-amerikaanse-senaat.html#reacties</comments>
-  </item>
-  <item>
-    <title>Vlaanderen maakt archief van 25.000 radio- en tv-fragmenten gratis beschikbaar</title>
-    <link>https://tweakers.net/nieuws/254878/vlaanderen-maakt-archief-van-25000-radio-en-tv-fragmenten-gratis-beschikbaar.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254878</guid>
-    <pubDate>Tue, 24 Nov 2026 14:30:40 +0100</pubDate>
-    <description>Het Vlaamse archiveringsinstituut meemoo heeft een archief met 25.000 audio- en videofragmenten gratis beschikbaar gemaakt. In tegenstelling tot bij het soortgelijke archief van Nederland, de Schatkamer, gaat het veelal om losse fragmenten in plaats van hele uitzendingen.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Beeld en geluid / TV en home cinema</category>
-    <comments>https://tweakers.net/nieuws/254878/vlaanderen-maakt-archief-van-25000-radio-en-tv-fragmenten-gratis-beschikbaar.html#reacties</comments>
-  </item>
-  <item>
-    <title>Samsung Galaxy S27 krijgt mogelijk Dynamic Island-achtige meldingen</title>
-    <link>https://tweakers.net/nieuws/254882/samsung-galaxy-s27-krijgt-mogelijk-dynamic-island-achtige-meldingen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254882</guid>
-    <pubDate>Tue, 24 Nov 2026 14:23:24 +0100</pubDate>
-    <description>Samsung wil de meldingen in de Now Bar op de Galaxy S27 mogelijk in een Dynamic Island-achtig ontwerp weergeven. De fabrikant wil ze naar verluidt naar het midden bovenaan het scherm verplaatsen.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/254882/samsung-galaxy-s27-krijgt-mogelijk-dynamic-island-achtige-meldingen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Google Meet zet 1080p-kwaliteit aan voor alle videogesprekken via browser</title>
-    <link>https://tweakers.net/nieuws/254874/google-meet-zet-1080p-kwaliteit-aan-voor-alle-videogesprekken-via-browser.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254874</guid>
-    <pubDate>Tue, 24 Nov 2026 13:13:15 +0100</pubDate>
-    <description>Google geeft alle gebruikers van de webversie van Meet voortaan standaard toegang tot 1080p-videostreams. Tot nu toe was de hogere beeldkwaliteit alleen beschikbaar voor klanten met bepaalde betaalde abonnementen.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Computers / Software</category>
-    <comments>https://tweakers.net/nieuws/254874/google-meet-zet-1080p-kwaliteit-aan-voor-alle-videogesprekken-via-browser.html#reacties</comments>
-  </item>
-  <item>
-    <title>Spotify had last van storing - update</title>
-    <link>https://tweakers.net/nieuws/254876/spotify-had-last-van-storing.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254876</guid>
-    <pubDate>Tue, 24 Nov 2026 13:03:45 +0100</pubDate>
-    <description>Spotify had dinsdagmiddag last van een storing. Daardoor konden gebruikers de muziekstreamingdienst niet gebruiken. Het bedrijf zegt de storing te hebben opgelost.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Internet</category>
-    <comments>https://tweakers.net/nieuws/254876/spotify-had-last-van-storing.html#reacties</comments>
-  </item>
-  <item>
-    <title>'XBOX overwoog betaalde multiplayer voor Project Helix te schrappen'</title>
-    <link>https://tweakers.net/nieuws/254872/xbox-overwoog-betaalde-multiplayer-voor-project-helix-te-schrappen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254872</guid>
-    <pubDate>Tue, 24 Nov 2026 13:00:46 +0100</pubDate>
-    <description>XBOX overwoog om betaalde multiplayer af te schaffen voor zijn volgende console, die de codenaam Project Helix heeft. Dat meldt Windows Central. Het bedrijf heeft de plannen naar verluidt gewijzigd en wil van het apparaat een traditionelere console maken.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Gaming / Consoles</category>
-    <comments>https://tweakers.net/nieuws/254872/xbox-overwoog-betaalde-multiplayer-voor-project-helix-te-schrappen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Kagi brengt advertentie- en trackingvrije maildienst uit voor 99 dollar per jaar</title>
-    <link>https://tweakers.net/nieuws/254870/kagi-brengt-advertentie-en-trackingvrije-maildienst-uit-voor-99-dollar-per-jaar.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254870</guid>
-    <pubDate>Tue, 24 Nov 2026 12:36:13 +0100</pubDate>
-    <description>Kagi heeft een e-maildienst uitgebracht als openbare bèta. De maker belooft dat Kagi Mail geen advertenties bevat en geen gegevens van gebruikers verwerkt. Het op privacy gerichte bedrijf heeft al een betaalde zoekdienst en browser.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Computers / Software</category>
-    <comments>https://tweakers.net/nieuws/254870/kagi-brengt-advertentie-en-trackingvrije-maildienst-uit-voor-99-dollar-per-jaar.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nothing werkt aan oortjes voor samenvatten en transcriberen van gesprekken</title>
-    <link>https://tweakers.net/nieuws/254868/nothing-werkt-aan-oortjes-voor-samenvatten-en-transcriberen-van-gesprekken.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254868</guid>
-    <pubDate>Tue, 24 Nov 2026 11:21:06 +0100</pubDate>
-    <description>Nothing werkt aan oortjes die audio kunnen opnemen, waarna een AI-model de gesprekken transcribeert en samenvat. Deze Ear note moet ook 'verschillende AI-agents' kunnen gebruiken. De release staat gepland voor 8 december.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Beeld en geluid / Oordopjes</category>
-    <comments>https://tweakers.net/nieuws/254868/nothing-werkt-aan-oortjes-voor-samenvatten-en-transcriberen-van-gesprekken.html#reacties</comments>
   </item>
 </channel>
 </rss>

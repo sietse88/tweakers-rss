@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 24 Dec 2026 16:49:55 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 21:45:28 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4665,36 +4665,6 @@
     <dc:creator>Friso Weijers</dc:creator>
     <category>Achtergrond / Computers / Monitors</category>
     <comments>https://tweakers.net/reviews/15648/black-friday-oledmonitoren-koop-je-nu-voor-lcd-prijzen-maar-let-op.html#reacties</comments>
-  </item>
-  <item>
-    <title>Microsoft roept intern code rood uit na storing van 36 uur</title>
-    <link>https://tweakers.net/nieuws/254896/microsoft-roept-intern-code-rood-uit-na-storing-van-36-uur.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254896</guid>
-    <pubDate>Tue, 24 Nov 2026 20:57:47 +0100</pubDate>
-    <description>Microsoft heeft intern code rood uitgeroepen na de grote storing van anderhalve week geleden. Daardoor waren verschillende diensten, zoals Outlook, Microsoft 365, Teams en OneDrive, onbruikbaar. De storing duurde in totaal ongeveer 36 uur.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Software development</category>
-    <comments>https://tweakers.net/nieuws/254896/microsoft-roept-intern-code-rood-uit-na-storing-van-36-uur.html#reacties</comments>
-  </item>
-  <item>
-    <title>DNB vreest cyberaanvallen op banken en pleit voor oefeningen voor systeemuitval</title>
-    <link>https://tweakers.net/nieuws/254894/dnb-vreest-cyberaanvallen-op-banken-en-pleit-voor-oefeningen-voor-systeemuitval.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254894</guid>
-    <pubDate>Tue, 24 Nov 2026 20:07:06 +0100</pubDate>
-    <description>De Nederlandsche Bank waarschuwt voor de mogelijke gevolgen van cyberaanvallen op banken. DNB schrijft in een halfjaarlijks rapport dat de risico's voor financiële instellingen toenemen, vooral door de snelle ontwikkeling van AI.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/254894/dnb-vreest-cyberaanvallen-op-banken-en-pleit-voor-oefeningen-voor-systeemuitval.html#reacties</comments>
-  </item>
-  <item>
-    <title>Bambu Lab P3C-3d-printer heeft plek voor zeven printkoppen en kost 1149 euro</title>
-    <link>https://tweakers.net/nieuws/254892/bambu-lab-p3c-3d-printer-heeft-plek-voor-zeven-printkoppen-en-kost-1149-euro.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254892</guid>
-    <pubDate>Tue, 24 Nov 2026 19:05:23 +0100</pubDate>
-    <description>Bambu Lab heeft de P3C-3d-printer aangekondigd. Het apparaat heeft ruimte voor maximaal zeven printkoppen, hoewel de fabrikant maar vijf 0,4mm-nozzles meelevert. De printer kan daarmee ook tussen verschillende materialen wisselen. De P3C kost minimaal 1149 euro.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Computers / 3D-printers</category>
-    <comments>https://tweakers.net/nieuws/254892/bambu-lab-p3c-3d-printer-heeft-plek-voor-zeven-printkoppen-en-kost-1149-euro.html#reacties</comments>
   </item>
 </channel>
 </rss>

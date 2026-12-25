@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 24 Dec 2026 21:45:28 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 08:54:14 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,26 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Round-up - In de schaduw van GTA VI: Dawn of War IV, Rayman en Wing Commander III</title>
+    <link>https://tweakers.net/reviews/15762/in-de-schaduw-van-gta-vi-dawn-of-war-iv-rayman-en-wing-commander-iii.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15762</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0100</pubDate>
+    <description>GTA VI slokte deze maand alle aandacht op, maar er verschenen meer games. We bespreken er in dit artikel drie die soms wel en soms niet de moeite waard zijn.</description>
+    <dc:creator>Jurian Ubachs</dc:creator>
+    <category>Round-up / Gaming / Games</category>
+    <comments>https://tweakers.net/reviews/15762/in-de-schaduw-van-gta-vi-dawn-of-war-iv-rayman-en-wing-commander-iii.html#reacties</comments>
+  </item>
+  <item>
+    <title>Achtergrond - Nederland flirt met open source, maar van een relatie is het nog niet gekomen</title>
+    <link>https://tweakers.net/reviews/15702/nederland-flirt-met-open-source-maar-van-een-relatie-is-het-nog-niet-gekomen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15702</guid>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 +0100</pubDate>
+    <description>2026 leek het jaar van opensourcealternatieven voor Microsoft en Google, maar grote adoptie bleef uit. Hoe komt dat?</description>
+    <dc:creator>Yannick Spinner</dc:creator>
+    <category>Achtergrond / Computers / Business software</category>
+    <comments>https://tweakers.net/reviews/15702/nederland-flirt-met-open-source-maar-van-een-relatie-is-het-nog-niet-gekomen.html#reacties</comments>
+  </item>
   <item>
     <title>WhatsApp komt met postquantumencryptie en stickers met geluid</title>
     <link>https://tweakers.net/nieuws/255924/whatsapp-komt-met-postquantumencryptie-en-stickers-met-geluid.html</link>
@@ -4625,46 +4645,6 @@
     <dc:creator>Jasper Bakker</dc:creator>
     <category>Nieuws / IT Pro / Fotografie en video</category>
     <comments>https://tweakers.net/nieuws/254904/new-york-times-verbiedt-photoshop-2027-voor-fotojournalisten-vanwege-ai-functies.html#reacties</comments>
-  </item>
-  <item>
-    <title>Voormalige ASML-cto Martin van den Brink krijgt deze week eredoctoraat van UT</title>
-    <link>https://tweakers.net/nieuws/254900/voormalige-asml-cto-martin-van-den-brink-krijgt-deze-week-eredoctoraat-van-ut.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254900</guid>
-    <pubDate>Wed, 25 Nov 2026 08:47:59 +0100</pubDate>
-    <description>De Universiteit Twente reikt vrijdag 27 november een eredoctoraat uit aan voormalig ASML-cto Martin van den Brink voor zijn bijdrage aan de wetenschap en samenleving. Volgens de UT zette de fabrikant van chipproductiemachines onder zijn leiding 'miljarden in op een techniek die nog niet bestond'.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Onderwijs en werkgelegenheid</category>
-    <comments>https://tweakers.net/nieuws/254900/voormalige-asml-cto-martin-van-den-brink-krijgt-deze-week-eredoctoraat-van-ut.html#reacties</comments>
-  </item>
-  <item>
-    <title>Amerikaanse jury veroordeelt Huawei voor diefstal, fraude en verboden handel</title>
-    <link>https://tweakers.net/nieuws/254898/amerikaanse-jury-veroordeelt-huawei-voor-diefstal-fraude-en-verboden-handel.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254898</guid>
-    <pubDate>Wed, 25 Nov 2026 08:25:51 +0100</pubDate>
-    <description>De jury in de Amerikaanse strafzaak tegen Huawei oordeelt dat het Chinese bedrijf schuldig is aan diefstal van bedrijfsgeheimen, financiële fraude en illegale leveringen aan landen als Iran. In de beschuldiging van Justitie dat Huawei een criminele organisatie zou zijn, gaat de jury niet mee.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254898/amerikaanse-jury-veroordeelt-huawei-voor-diefstal-fraude-en-verboden-handel.html#reacties</comments>
-  </item>
-  <item>
-    <title>.Deals - Black Friday-laptopdeals - De beste deals volgens de redactie en community</title>
-    <link>https://tweakers.net/reviews/15654/black-friday-laptopdeals-de-beste-deals-volgens-de-redactie-en-community.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15654</guid>
-    <pubDate>Wed, 25 Nov 2026 08:15:00 +0100</pubDate>
-    <description>Op deze pagina vind je de beste Black Friday-laptopdeals van dit moment, handmatig geselecteerd door de redactie en community van Tweakers.</description>
-    <dc:creator>Jelle Stuip</dc:creator>
-    <category>.Deals / Computers / Laptops en systemen</category>
-    <comments>https://tweakers.net/reviews/15654/black-friday-laptopdeals-de-beste-deals-volgens-de-redactie-en-community.html#reacties</comments>
-  </item>
-  <item>
-    <title>Achtergrond - Black Friday: oledmonitoren koop je nu voor lcd-prijzen, maar let op</title>
-    <link>https://tweakers.net/reviews/15648/black-friday-oledmonitoren-koop-je-nu-voor-lcd-prijzen-maar-let-op.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15648</guid>
-    <pubDate>Wed, 25 Nov 2026 06:00:00 +0100</pubDate>
-    <description>Met Black Friday waren oledmonitoren nog nooit zo goedkoop. Niet ieder betaalbaar oledscherm is een even goede deal.</description>
-    <dc:creator>Friso Weijers</dc:creator>
-    <category>Achtergrond / Computers / Monitors</category>
-    <comments>https://tweakers.net/reviews/15648/black-friday-oledmonitoren-koop-je-nu-voor-lcd-prijzen-maar-let-op.html#reacties</comments>
   </item>
 </channel>
 </rss>

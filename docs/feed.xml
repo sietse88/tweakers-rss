@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 25 Dec 2026 21:32:12 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 07:51:12 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Achtergrond - Stokoude securitynachtmerrie X11 blijft nodig terwijl Linux overstapt op Wayland</title>
+    <link>https://tweakers.net/reviews/15694/stokoude-securitynachtmerrie-x11-blijft-nodig-terwijl-linux-overstapt-op-wayland.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15694</guid>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 +0100</pubDate>
+    <description>Al veertien jaar speelt ongemerkt een strijd achter het Linux-scherm. Het oude X11 is onveilig, maar opvolger Wayland kan niet iedereen bedienen. Ook XLibre is controversieel.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Achtergrond / Computers / Software</category>
+    <comments>https://tweakers.net/reviews/15694/stokoude-securitynachtmerrie-x11-blijft-nodig-terwijl-linux-overstapt-op-wayland.html#reacties</comments>
+  </item>
   <item>
     <title>Datalek bij leverancier raakt 198.000 Achmea- en 115.000 Menzis-klanten</title>
     <link>https://tweakers.net/nieuws/255942/datalek-bij-leverancier-raakt-198000-achmea-en-115000-menzis-klanten.html</link>
@@ -4515,26 +4525,6 @@
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / Computers / Processors</category>
     <comments>https://tweakers.net/nieuws/254946/topmodel-intel-nova-lake-s-krijgt-28-cores-en-144mb-l3-cache.html#reacties</comments>
-  </item>
-  <item>
-    <title>Canonical brengt in januari AI-launcher voor Ubuntu uit</title>
-    <link>https://tweakers.net/nieuws/254944/canonical-brengt-in-januari-ai-launcher-voor-ubuntu-uit.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254944</guid>
-    <pubDate>Thu, 26 Nov 2026 08:05:58 +0100</pubDate>
-    <description>Canonical brengt in januari een door AI aangedreven launcher voor Ubuntu uit. Dat meldt Didier Roche, ontwikkelaar bij het bedrijf. De Warty-launcher moet gebruikers 'een nieuwe manier om met je Ubuntu-desktop om te gaan' bieden.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Computers / Software</category>
-    <comments>https://tweakers.net/nieuws/254944/canonical-brengt-in-januari-ai-launcher-voor-ubuntu-uit.html#reacties</comments>
-  </item>
-  <item>
-    <title>Review - ASUS ZenWiFi BN12-meshset - Duur wachten op Wi-Fi 8-clients</title>
-    <link>https://tweakers.net/reviews/15662/asus-zenwifi-bn12-meshset-duur-wachten-op-wi-fi-8-clients.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15662</guid>
-    <pubDate>Thu, 26 Nov 2026 06:00:00 +0100</pubDate>
-    <description>In dit artikel kijken we naar de ASUS ZenWiFi BN12, die snel en goed is, maar zijn tijd te ver vooruit is.</description>
-    <dc:creator>Olaf Weijers</dc:creator>
-    <category>Review / Computers / Modems en routers</category>
-    <comments>https://tweakers.net/reviews/15662/asus-zenwifi-bn12-meshset-duur-wachten-op-wi-fi-8-clients.html#reacties</comments>
   </item>
 </channel>
 </rss>

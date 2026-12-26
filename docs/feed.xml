@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 26 Dec 2026 07:51:12 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 14:51:05 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,36 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>'AI-bedrijven en Amerikaanse regering werken aan meldsysteem voor AI-incidenten'</title>
+    <link>https://tweakers.net/nieuws/255950/ai-bedrijven-en-amerikaanse-regering-werken-aan-meldsysteem-voor-ai-incidenten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255950</guid>
+    <pubDate>Sat, 26 Dec 2026 12:42:22 +0100</pubDate>
+    <description>AI-bedrijven werken samen met de Amerikaanse overheid aan een gestandaardiseerde manier om incidenten met AI-modellen te melden, meldt The Information. Dat framework moet naar verluidt begin volgend jaar klaar zijn. De partijen stellen ook gedeelde richtlijnen op waar hun AI-modellen zich aan moeten houden, maar daar zijn geen consequenties aan verbonden.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/255950/ai-bedrijven-en-amerikaanse-regering-werken-aan-meldsysteem-voor-ai-incidenten.html#reacties</comments>
+  </item>
+  <item>
+    <title>Microsoft wil NVMe-ssd's officieel ondersteunen in Windows 11</title>
+    <link>https://tweakers.net/nieuws/255948/microsoft-wil-nvme-ssds-officieel-ondersteunen-in-windows-11.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255948</guid>
+    <pubDate>Sat, 26 Dec 2026 11:25:23 +0100</pubDate>
+    <description>Microsoft wil NVMe-ssd's officieel ondersteunen in Windows 11. Dat moet de latency van lees- en schrijfopdrachten flink verlagen. Vorig jaar kreeg Windows Server 2025 al native NVMe-ondersteuning.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Computers / Besturingssystemen</category>
+    <comments>https://tweakers.net/nieuws/255948/microsoft-wil-nvme-ssds-officieel-ondersteunen-in-windows-11.html#reacties</comments>
+  </item>
+  <item>
+    <title>Google ontdekt backdoor die aanvallers rootrechten op Ubuntu en Kali kon geven</title>
+    <link>https://tweakers.net/nieuws/255944/google-ontdekt-backdoor-die-aanvallers-rootrechten-op-ubuntu-en-kali-kon-geven.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255944</guid>
+    <pubDate>Sat, 26 Dec 2026 10:20:18 +0100</pubDate>
+    <description>Google heeft een backdoor in Anacron ontdekt. Dat is software die standaard bij Linux-distro's Ubuntu, Debian en Kali Linux wordt geleverd. Al een jaar lang kon een aanvaller met beperkte toegang tot een Linux-pc daarmee rootrechten krijgen. De kwetsbaarheid is inmiddels gepatcht.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Nieuws / Computers / Besturingssystemen</category>
+    <comments>https://tweakers.net/nieuws/255944/google-ontdekt-backdoor-die-aanvallers-rootrechten-op-ubuntu-en-kali-kon-geven.html#reacties</comments>
+  </item>
   <item>
     <title>Achtergrond - Stokoude securitynachtmerrie X11 blijft nodig terwijl Linux overstapt op Wayland</title>
     <link>https://tweakers.net/reviews/15694/stokoude-securitynachtmerrie-x11-blijft-nodig-terwijl-linux-overstapt-op-wayland.html</link>
@@ -4425,106 +4455,6 @@
     <dc:creator>Lumen Heijdendael</dc:creator>
     <category>Achtergrond / IT Pro / Economie en maatschappij</category>
     <comments>https://tweakers.net/reviews/15682/meta-schuift-verantwoordelijkheid-voor-misbruik-camerabrillen-naar-gebruikers.html#reacties</comments>
-  </item>
-  <item>
-    <title>X rolt ouderlijk toezicht voor tieners van 13 tot 17 jaar wereldwijd uit</title>
-    <link>https://tweakers.net/nieuws/254968/x-rolt-ouderlijk-toezicht-voor-tieners-van-13-tot-17-jaar-wereldwijd-uit.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254968</guid>
-    <pubDate>Thu, 26 Nov 2026 15:41:31 +0100</pubDate>
-    <description>Het socialemediaplatform X heeft functies voor ouderlijk toezicht geïntroduceerd voor accounts van dertien- tot zeventienjarigen. Daardoor kunnen ouders het X-gebruik van hun kinderen onder meer inzien en beperken. De functies zijn wereldwijd beschikbaar.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Websites en community's</category>
-    <comments>https://tweakers.net/nieuws/254968/x-rolt-ouderlijk-toezicht-voor-tieners-van-13-tot-17-jaar-wereldwijd-uit.html#reacties</comments>
-  </item>
-  <item>
-    <title>Todoist bevestigt hack waarbij sommige gehashte wachtwoorden zijn gestolen</title>
-    <link>https://tweakers.net/nieuws/254964/todoist-bevestigt-hack-waarbij-sommige-gehashte-wachtwoorden-zijn-gestolen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254964</guid>
-    <pubDate>Thu, 26 Nov 2026 15:03:29 +0100</pubDate>
-    <description>Planningsapp Todoist waarschuwt gebruikers voor een datalek. De gegevens van zes procent van de gebruikers zijn volgens het bedrijf gestolen na een hack op 22 november. Daaronder vallen ook slecht gehashte wachtwoorden van oudere accounts. Getroffen gebruikers moeten hun wachtwoord veranderen.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254964/todoist-bevestigt-hack-waarbij-sommige-gehashte-wachtwoorden-zijn-gestolen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Modders draaien GTA VI met maximaal 60fps op gejailbreakte PS5</title>
-    <link>https://tweakers.net/nieuws/254962/modders-draaien-gta-vi-met-maximaal-60fps-op-gejailbreakte-ps5.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254962</guid>
-    <pubDate>Thu, 26 Nov 2026 14:45:05 +0100</pubDate>
-    <description>Modders hebben Grand Theft Auto VI met maximaal 60fps laten draaien op een gejailbreakte PlayStation 5 of PlayStation 5 Pro. Daarvoor was wel een beeldscherm met een verversingssnelheid van 120Hz nodig.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/254962/modders-draaien-gta-vi-met-maximaal-60fps-op-gejailbreakte-ps5.html#reacties</comments>
-  </item>
-  <item>
-    <title>Foto's tonen vermeende Intel Razor Lake-cpu met vier geheugenchips aan boord</title>
-    <link>https://tweakers.net/nieuws/254960/fotos-tonen-vermeende-intel-razor-lake-cpu-met-vier-geheugenchips-aan-boord.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254960</guid>
-    <pubDate>Thu, 26 Nov 2026 13:56:31 +0100</pubDate>
-    <description>Er zijn vermeende foto's van een Intel Razor Lake-AX-prototype verschenen. Het gaat om een laptopchip die naar verwachting in 2028 op de markt komt. De foto's lijken een eerder gerucht te bevestigen: Razor Lake-AX-laptopprocessors krijgen on-package ram, net als Lunar Lake uit 2024.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / Computers / Processors</category>
-    <comments>https://tweakers.net/nieuws/254960/fotos-tonen-vermeende-intel-razor-lake-cpu-met-vier-geheugenchips-aan-boord.html#reacties</comments>
-  </item>
-  <item>
-    <title>AI-gebruik bij Nederlandse bedrijven verdubbelt in een jaar naar 41 procent</title>
-    <link>https://tweakers.net/nieuws/254958/ai-gebruik-bij-nederlandse-bedrijven-verdubbelt-in-een-jaar-naar-41-procent.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254958</guid>
-    <pubDate>Thu, 26 Nov 2026 13:28:25 +0100</pubDate>
-    <description>41 procent van de Nederlandse bedrijven gebruikt AI, meldt het CBS. Dat is ruim twee keer zoveel als in 2025, toen nog 18 procent van de bedrijven kunstmatige intelligentie gebruikte. De toename was het grootst bij kleine en middelgrote ondernemingen.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254958/ai-gebruik-bij-nederlandse-bedrijven-verdubbelt-in-een-jaar-naar-41-procent.html#reacties</comments>
-  </item>
-  <item>
-    <title>GPT-6.2-gebruikers bereiken limiet tot 40 procent sneller na 'herstelde fout'</title>
-    <link>https://tweakers.net/nieuws/254954/gpt-62-gebruikers-bereiken-limiet-tot-40-procent-sneller-na-herstelde-fout.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254954</guid>
-    <pubDate>Thu, 26 Nov 2026 11:38:05 +0100</pubDate>
-    <description>Gebruikers van OpenAI's krachtigste GPT-6.2-modellen lopen sneller tegen de gebruikslimiet aan. Het bedrijf heeft bij de introductie van de modellen naar eigen zeggen een 'factureringsfout' gemaakt. Daardoor konden gebruikers GPT-6.2 Sol en Astra meer gebruiken dan bedoeld.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Websites en community's</category>
-    <comments>https://tweakers.net/nieuws/254954/gpt-62-gebruikers-bereiken-limiet-tot-40-procent-sneller-na-herstelde-fout.html#reacties</comments>
-  </item>
-  <item>
-    <title>.Deals - Black Friday-smartphonedeals - De beste deals volgens de redactie en community</title>
-    <link>https://tweakers.net/reviews/15656/black-friday-smartphonedeals-de-beste-deals-volgens-de-redactie-en-community.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15656</guid>
-    <pubDate>Thu, 26 Nov 2026 11:20:00 +0100</pubDate>
-    <description>Op deze pagina vind je de beste Black Friday-smartphonedeals van dit moment, handmatig geselecteerd door de redactie en community van Tweakers.</description>
-    <dc:creator>Dennis de Vries</dc:creator>
-    <category>.Deals / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/reviews/15656/black-friday-smartphonedeals-de-beste-deals-volgens-de-redactie-en-community.html#reacties</comments>
-  </item>
-  <item>
-    <title>Apple brengt in 2027 mogelijk MacBook Air met oledscherm uit</title>
-    <link>https://tweakers.net/nieuws/254952/apple-brengt-in-2027-mogelijk-macbook-air-met-oledscherm-uit.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254952</guid>
-    <pubDate>Thu, 26 Nov 2026 10:57:24 +0100</pubDate>
-    <description>Apple komt in de tweede helft van 2027 mogelijk met een MacBook Air met een nieuw ontwerp en een oledscherm. Dat meldt Bloomberg-journalist Mark Gurman in de Power On-podcast. Apple heeft het huidige ontwerp van de MacBook Air sinds het M2-model in 2022 niet gewijzigd.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Computers / Laptops</category>
-    <comments>https://tweakers.net/nieuws/254952/apple-brengt-in-2027-mogelijk-macbook-air-met-oledscherm-uit.html#reacties</comments>
-  </item>
-  <item>
-    <title>Hackers stelen klantgegevens van Belgische tak Eneco</title>
-    <link>https://tweakers.net/nieuws/254950/hackers-stelen-klantgegevens-van-belgische-tak-eneco.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254950</guid>
-    <pubDate>Thu, 26 Nov 2026 09:55:24 +0100</pubDate>
-    <description>Hackers hebben volgens het Centrum voor Cybersecurity België gegevens van klanten gestolen bij de Belgische tak van energieleverancier Eneco. Dat zegt een woordvoerder van Eneco tegen persbureau Belga. Het bedrijf ontkende eerder dat zijn database was gehackt.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / IT Pro / Privacy</category>
-    <comments>https://tweakers.net/nieuws/254950/hackers-stelen-klantgegevens-van-belgische-tak-eneco.html#reacties</comments>
-  </item>
-  <item>
-    <title>'Topmodel Intel Nova Lake-S krijgt 28 cores en 144MB L3-cache'</title>
-    <link>https://tweakers.net/nieuws/254946/topmodel-intel-nova-lake-s-krijgt-28-cores-en-144mb-l3-cache.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254946</guid>
-    <pubDate>Thu, 26 Nov 2026 09:20:43 +0100</pubDate>
-    <description>De krachtigste Intel Core 4000-desktop-cpu krijgt 144MB L3-cache en 28 cores met een maximale kloksnelheid van 5,5GHz. Dat meldt VideoCardz. Het medium baseert zich op een specificatiedocument op basis van qualification samples van Intel.</description>
-    <dc:creator>Imre Himmelbauer</dc:creator>
-    <category>Nieuws / Computers / Processors</category>
-    <comments>https://tweakers.net/nieuws/254946/topmodel-intel-nova-lake-s-krijgt-28-cores-en-144mb-l3-cache.html#reacties</comments>
   </item>
 </channel>
 </rss>

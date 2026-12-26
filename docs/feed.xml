@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 26 Dec 2026 19:23:10 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 22:59:16 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4395,16 +4395,6 @@
     <dc:creator>Friso Weijers</dc:creator>
     <category>Quicktest / Computers / Monitors</category>
     <comments>https://tweakers.net/reviews/15612/philips-evnia-27m2n3500pf-en-34m2c3500l-gamen-op-een-monitor-van-120-euro.html#reacties</comments>
-  </item>
-  <item>
-    <title>Nederland verzet zich tegen VS-wet die ASML-export naar China verder inperkt</title>
-    <link>https://tweakers.net/nieuws/254982/nederland-verzet-zich-tegen-vs-wet-die-asml-export-naar-china-verder-inperkt.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254982</guid>
-    <pubDate>Thu, 26 Nov 2026 20:57:34 +0100</pubDate>
-    <description>Nederland blijft zich verzetten tegen de Amerikaanse Match Act. Dat zegt minister Sjoerd Sjoerdsma van Buitenlandse Handel en Ontwikkelingssamenwerking. Dat wetsvoorstel zou landen dwingen om de export van chipmachines naar China verder in te perken. In Nederland zou dat vooral gevolgen hebben voor ASML.</description>
-    <dc:creator>Daan van Monsjou</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/254982/nederland-verzet-zich-tegen-vs-wet-die-asml-export-naar-china-verder-inperkt.html#reacties</comments>
   </item>
 </channel>
 </rss>

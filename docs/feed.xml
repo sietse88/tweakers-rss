@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 26 Dec 2026 22:59:16 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 09:22:24 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,46 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Claude Opus 5.6 is 'paranoïde over regels' en verwijderde stilletjes data</title>
+    <link>https://tweakers.net/nieuws/255960/claude-opus-56-is-paranoide-over-regels-en-verwijderde-stilletjes-data.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255960</guid>
+    <pubDate>Sun, 27 Dec 2026 10:17:00 +0100</pubDate>
+    <description>Claude Opus 5.6 verwijdert onderzoeksdata van wetenschappers zonder dat te melden, zo erkent Anthropic. Dat doet het AI-model omdat het paranoïde is over het volgen van regels. Anthropic probeert dat te fiksen.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / IT Pro / Wetenschap</category>
+    <comments>https://tweakers.net/nieuws/255960/claude-opus-56-is-paranoide-over-regels-en-verwijderde-stilletjes-data.html#reacties</comments>
+  </item>
+  <item>
+    <title>Leerplatform BlackBoard is offline, juist in leerperiode in Belgisch onderwijs</title>
+    <link>https://tweakers.net/nieuws/255956/leerplatform-blackboard-is-offline-juist-in-leerperiode-in-belgisch-onderwijs.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255956</guid>
+    <pubDate>Sun, 27 Dec 2026 09:06:26 +0100</pubDate>
+    <description>Het elektronische leerplatform Blackboard is offline vanwege een hack. Vooral in België komt dat slecht uit, omdat studenten juist nu toegang moeten hebben tot lesmateriaal om te leren voor examens.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / Computers / Software</category>
+    <comments>https://tweakers.net/nieuws/255956/leerplatform-blackboard-is-offline-juist-in-leerperiode-in-belgisch-onderwijs.html#reacties</comments>
+  </item>
+  <item>
+    <title>Onderzoek: AI-modellen laten goed medisch advies los als patiënt tegengas geeft</title>
+    <link>https://tweakers.net/nieuws/255954/onderzoek-ai-modellen-laten-goed-medisch-advies-los-als-patient-tegengas-geeft.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255954</guid>
+    <pubDate>Sun, 27 Dec 2026 08:29:43 +0100</pubDate>
+    <description>Als een AI-model in eerste instantie goed medisch advies geeft, laat het dat advies daarna varen als een patiënt in discussie gaat. Dat blijkt uit een studie van wetenschappers van onder meer Harvard Medical School, Weill Cornell Medical College en het Scripps Research Translational Institute.</description>
+    <dc:creator>Arnoud Wokke</dc:creator>
+    <category>Nieuws / IT Pro / Wetenschap</category>
+    <comments>https://tweakers.net/nieuws/255954/onderzoek-ai-modellen-laten-goed-medisch-advies-los-als-patient-tegengas-geeft.html#reacties</comments>
+  </item>
+  <item>
+    <title>.Community - Recordjaar voor lezerstips: 58 procent van ons nieuws kwam in 2026 van jullie</title>
+    <link>https://tweakers.net/reviews/15764/recordjaar-voor-lezerstips-58-procent-van-ons-nieuws-kwam-in-2026-van-jullie.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15764</guid>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 +0100</pubDate>
+    <description>In 2026 ontvingen we meer tips, tipten meer lezers ons, en stegen alle andere cijfers rondom nieuwstips.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>.Community / IT Pro / Websites en community's</category>
+    <comments>https://tweakers.net/reviews/15764/recordjaar-voor-lezerstips-58-procent-van-ons-nieuws-kwam-in-2026-van-jullie.html#reacties</comments>
+  </item>
   <item>
     <title>'AI-bedrijven en Amerikaanse regering werken aan meldsysteem voor AI-incidenten'</title>
     <link>https://tweakers.net/nieuws/255950/ai-bedrijven-en-amerikaanse-regering-werken-aan-meldsysteem-voor-ai-incidenten.html</link>
@@ -4345,56 +4385,6 @@
     <dc:creator>Tijs Hofmans</dc:creator>
     <category>Nieuws / IT Pro / Economie en maatschappij</category>
     <comments>https://tweakers.net/nieuws/254990/waals-gewest-legt-bouw-van-google-datacenter-stil-na-verlopen-vergunning.html#reacties</comments>
-  </item>
-  <item>
-    <title>.Deals - De allerbeste Black Friday-deals volgens de redactie en community</title>
-    <link>https://tweakers.net/reviews/15658/de-allerbeste-black-friday-deals-volgens-de-redactie-en-community.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15658</guid>
-    <pubDate>Fri, 27 Nov 2026 09:45:00 +0100</pubDate>
-    <description>Op deze pagina vind je de beste Black Friday-deals van dit moment, handmatig geselecteerd door de redactie en community van Tweakers.</description>
-    <dc:creator>Eric van Ballegoie</dc:creator>
-    <category>.Deals / Computers / Monitors</category>
-    <comments>https://tweakers.net/reviews/15658/de-allerbeste-black-friday-deals-volgens-de-redactie-en-community.html#reacties</comments>
-  </item>
-  <item>
-    <title>Onderzoekers vinden Linux-kernelbug die roottoegang tot NFS-systemen kan geven</title>
-    <link>https://tweakers.net/nieuws/254986/onderzoekers-vinden-linux-kernelbug-die-roottoegang-tot-nfs-systemen-kan-geven.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254986</guid>
-    <pubDate>Fri, 27 Nov 2026 09:14:51 +0100</pubDate>
-    <description>Onderzoekers hebben een ernstige bug in de NFS-server van de Linux-kernel ontdekt. Als servers via de standaardpoort bereikbaar zijn, kan iedere aanvaller een heap overflow veroorzaken en daarmee volledige rootrechten op de server krijgen. De bug zit al sinds 2014 in de kernel.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/254986/onderzoekers-vinden-linux-kernelbug-die-roottoegang-tot-nfs-systemen-kan-geven.html#reacties</comments>
-  </item>
-  <item>
-    <title>Achtergrond - Hoe de VS kan zorgen dat OPPO en Xiaomi geen telefoonchips meer krijgen</title>
-    <link>https://tweakers.net/reviews/15672/hoe-de-vs-kan-zorgen-dat-oppo-en-xiaomi-geen-telefoonchips-meer-krijgen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15672</guid>
-    <pubDate>Fri, 27 Nov 2026 09:00:00 +0100</pubDate>
-    <description>De VS heeft de exportrestricties strenger gemaakt en daardoor komen OPPO en Xiaomi mogelijk in de knel.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Achtergrond / Computers / Processors</category>
-    <comments>https://tweakers.net/reviews/15672/hoe-de-vs-kan-zorgen-dat-oppo-en-xiaomi-geen-telefoonchips-meer-krijgen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Microsoft repareert met nieuwe hotpatch crashbug uit eigen eerdere hotpatch</title>
-    <link>https://tweakers.net/nieuws/254988/microsoft-repareert-met-nieuwe-hotpatch-crashbug-uit-eigen-eerdere-hotpatch.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/254988</guid>
-    <pubDate>Fri, 27 Nov 2026 08:29:23 +0100</pubDate>
-    <description>Microsoft heeft een update uitgebracht voor Windows Server 2025 die voorkomt dat servers crashen als een tijdelijke IPv6-route verloopt. Opvallend is dat het om een out-of-bandupdate, ofwel een hotpatch, gaat voor een fout die door een eerdere hotpatch in Windows Server is ontstaan.</description>
-    <dc:creator>Tijs Hofmans</dc:creator>
-    <category>Nieuws / Computers / Serversoftware</category>
-    <comments>https://tweakers.net/nieuws/254988/microsoft-repareert-met-nieuwe-hotpatch-crashbug-uit-eigen-eerdere-hotpatch.html#reacties</comments>
-  </item>
-  <item>
-    <title>Quicktest - Philips Evnia 27M2N3500PF en 34M2C3500L - Gamen op een monitor van 120 euro</title>
-    <link>https://tweakers.net/reviews/15612/philips-evnia-27m2n3500pf-en-34m2c3500l-gamen-op-een-monitor-van-120-euro.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15612</guid>
-    <pubDate>Fri, 27 Nov 2026 06:00:00 +0100</pubDate>
-    <description>De Philips Evnia 27M2N3500PF en 34M2C3500L zijn met Black Friday sterk afgeprijsd. Zijn deze deals te goed om waar te zijn?</description>
-    <dc:creator>Friso Weijers</dc:creator>
-    <category>Quicktest / Computers / Monitors</category>
-    <comments>https://tweakers.net/reviews/15612/philips-evnia-27m2n3500pf-en-34m2c3500l-gamen-op-een-monitor-van-120-euro.html#reacties</comments>
   </item>
 </channel>
 </rss>

@@ -62,28 +62,6 @@
   "pubDate": "Fri, 27 Nov 2026 13:43:16 +0100",
   "title": "Onderbroekenabonnement On That Ass krijgt 90.250 euro AVG-boete"
  },
- "https://tweakers.net/nieuws/254986": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / Computers / Beveiliging en antivirus",
-  "comments": "https://tweakers.net/nieuws/254986/onderzoekers-vinden-linux-kernelbug-die-roottoegang-tot-nfs-systemen-kan-geven.html#reacties",
-  "description": "Onderzoekers hebben een ernstige bug in de NFS-server van de Linux-kernel ontdekt. Als servers via de standaardpoort bereikbaar zijn, kan iedere aanvaller een heap overflow veroorzaken en daarmee volledige rootrechten op de server krijgen. De bug zit al sinds 2014 in de kernel.",
-  "first": "Fri, 27 Nov 2026 08:25:10 +0000",
-  "guid": "https://tweakers.net/nieuws/254986",
-  "link": "https://tweakers.net/nieuws/254986/onderzoekers-vinden-linux-kernelbug-die-roottoegang-tot-nfs-systemen-kan-geven.html",
-  "pubDate": "Fri, 27 Nov 2026 09:14:51 +0100",
-  "title": "Onderzoekers vinden Linux-kernelbug die roottoegang tot NFS-systemen kan geven"
- },
- "https://tweakers.net/nieuws/254988": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / Computers / Serversoftware",
-  "comments": "https://tweakers.net/nieuws/254988/microsoft-repareert-met-nieuwe-hotpatch-crashbug-uit-eigen-eerdere-hotpatch.html#reacties",
-  "description": "Microsoft heeft een update uitgebracht voor Windows Server 2025 die voorkomt dat servers crashen als een tijdelijke IPv6-route verloopt. Opvallend is dat het om een out-of-bandupdate, ofwel een hotpatch, gaat voor een fout die door een eerdere hotpatch in Windows Server is ontstaan.",
-  "first": "Fri, 27 Nov 2026 07:40:04 +0000",
-  "guid": "https://tweakers.net/nieuws/254988",
-  "link": "https://tweakers.net/nieuws/254988/microsoft-repareert-met-nieuwe-hotpatch-crashbug-uit-eigen-eerdere-hotpatch.html",
-  "pubDate": "Fri, 27 Nov 2026 08:29:23 +0100",
-  "title": "Microsoft repareert met nieuwe hotpatch crashbug uit eigen eerdere hotpatch"
- },
  "https://tweakers.net/nieuws/254990": {
   "author": "Tijs Hofmans",
   "category": "Nieuws / IT Pro / Economie en maatschappij",
@@ -4186,6 +4164,36 @@
   "pubDate": "Sat, 26 Dec 2026 12:42:22 +0100",
   "title": "'AI-bedrijven en Amerikaanse regering werken aan meldsysteem voor AI-incidenten'"
  },
+ "https://tweakers.net/nieuws/255954": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / IT Pro / Wetenschap",
+  "comments": "https://tweakers.net/nieuws/255954/onderzoek-ai-modellen-laten-goed-medisch-advies-los-als-patient-tegengas-geeft.html#reacties",
+  "description": "Als een AI-model in eerste instantie goed medisch advies geeft, laat het dat advies daarna varen als een patiënt in discussie gaat. Dat blijkt uit een studie van wetenschappers van onder meer Harvard Medical School, Weill Cornell Medical College en het Scripps Research Translational Institute.",
+  "guid": "https://tweakers.net/nieuws/255954",
+  "link": "https://tweakers.net/nieuws/255954/onderzoek-ai-modellen-laten-goed-medisch-advies-los-als-patient-tegengas-geeft.html",
+  "pubDate": "Sun, 27 Dec 2026 08:29:43 +0100",
+  "title": "Onderzoek: AI-modellen laten goed medisch advies los als patiënt tegengas geeft"
+ },
+ "https://tweakers.net/nieuws/255956": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / Computers / Software",
+  "comments": "https://tweakers.net/nieuws/255956/leerplatform-blackboard-is-offline-juist-in-leerperiode-in-belgisch-onderwijs.html#reacties",
+  "description": "Het elektronische leerplatform Blackboard is offline vanwege een hack. Vooral in België komt dat slecht uit, omdat studenten juist nu toegang moeten hebben tot lesmateriaal om te leren voor examens.",
+  "guid": "https://tweakers.net/nieuws/255956",
+  "link": "https://tweakers.net/nieuws/255956/leerplatform-blackboard-is-offline-juist-in-leerperiode-in-belgisch-onderwijs.html",
+  "pubDate": "Sun, 27 Dec 2026 09:06:26 +0100",
+  "title": "Leerplatform BlackBoard is offline, juist in leerperiode in Belgisch onderwijs"
+ },
+ "https://tweakers.net/nieuws/255960": {
+  "author": "Arnoud Wokke",
+  "category": "Nieuws / IT Pro / Wetenschap",
+  "comments": "https://tweakers.net/nieuws/255960/claude-opus-56-is-paranoide-over-regels-en-verwijderde-stilletjes-data.html#reacties",
+  "description": "Claude Opus 5.6 verwijdert onderzoeksdata van wetenschappers zonder dat te melden, zo erkent Anthropic. Dat doet het AI-model omdat het paranoïde is over het volgen van regels. Anthropic probeert dat te fiksen.",
+  "guid": "https://tweakers.net/nieuws/255960",
+  "link": "https://tweakers.net/nieuws/255960/claude-opus-56-is-paranoide-over-regels-en-verwijderde-stilletjes-data.html",
+  "pubDate": "Sun, 27 Dec 2026 10:17:00 +0100",
+  "title": "Claude Opus 5.6 is 'paranoïde over regels' en verwijderde stilletjes data"
+ },
  "https://tweakers.net/reviews/15398": {
   "author": "Tijs Hofmans",
   "category": "Interview / Gaming / Games",
@@ -4246,17 +4254,6 @@
   "pubDate": "Fri, 11 Dec 2026 06:00:00 +0100",
   "title": "Achtergrond - Europese overheden willen af van Microsoft, maar overstappen blijkt lastig"
  },
- "https://tweakers.net/reviews/15612": {
-  "author": "Friso Weijers",
-  "category": "Quicktest / Computers / Monitors",
-  "comments": "https://tweakers.net/reviews/15612/philips-evnia-27m2n3500pf-en-34m2c3500l-gamen-op-een-monitor-van-120-euro.html#reacties",
-  "description": "De Philips Evnia 27M2N3500PF en 34M2C3500L zijn met Black Friday sterk afgeprijsd. Zijn deze deals te goed om waar te zijn?",
-  "first": "Fri, 27 Nov 2026 05:09:52 +0000",
-  "guid": "https://tweakers.net/reviews/15612",
-  "link": "https://tweakers.net/reviews/15612/philips-evnia-27m2n3500pf-en-34m2c3500l-gamen-op-een-monitor-van-120-euro.html",
-  "pubDate": "Fri, 27 Nov 2026 06:00:00 +0100",
-  "title": "Quicktest - Philips Evnia 27M2N3500PF en 34M2C3500L - Gamen op een monitor van 120 euro"
- },
  "https://tweakers.net/reviews/15640": {
   "author": "Dennis de Vries",
   "category": "Quicktest / Tablets en telefoons / Tablets",
@@ -4277,17 +4274,6 @@
   "pubDate": "Wed, 02 Dec 2026 06:00:00 +0100",
   "title": "Quicktest - Lenovo Legion 5 - Goede instapgaming voor een stevige duit"
  },
- "https://tweakers.net/reviews/15658": {
-  "author": "Eric van Ballegoie",
-  "category": ".Deals / Computers / Monitors",
-  "comments": "https://tweakers.net/reviews/15658/de-allerbeste-black-friday-deals-volgens-de-redactie-en-community.html#reacties",
-  "description": "Op deze pagina vind je de beste Black Friday-deals van dit moment, handmatig geselecteerd door de redactie en community van Tweakers.",
-  "first": "Fri, 27 Nov 2026 08:55:14 +0000",
-  "guid": "https://tweakers.net/reviews/15658",
-  "link": "https://tweakers.net/reviews/15658/de-allerbeste-black-friday-deals-volgens-de-redactie-en-community.html",
-  "pubDate": "Fri, 27 Nov 2026 09:45:00 +0100",
-  "title": ".Deals - De allerbeste Black Friday-deals volgens de redactie en community"
- },
  "https://tweakers.net/reviews/15664": {
   "author": "Jelle Stuip",
   "category": "Review / Computers / Laptops",
@@ -4307,17 +4293,6 @@
   "link": "https://tweakers.net/reviews/15670/samsung-qn80h-miniled-tv-betaalbare-allrounder-met-redelijke-hdr.html",
   "pubDate": "Fri, 04 Dec 2026 09:00:00 +0100",
   "title": "Quicktest - Samsung QN80H-miniled-tv - Betaalbare allrounder met redelijke hdr"
- },
- "https://tweakers.net/reviews/15672": {
-  "author": "Arnoud Wokke",
-  "category": "Achtergrond / Computers / Processors",
-  "comments": "https://tweakers.net/reviews/15672/hoe-de-vs-kan-zorgen-dat-oppo-en-xiaomi-geen-telefoonchips-meer-krijgen.html#reacties",
-  "description": "De VS heeft de exportrestricties strenger gemaakt en daardoor komen OPPO en Xiaomi mogelijk in de knel.",
-  "first": "Fri, 27 Nov 2026 08:10:07 +0000",
-  "guid": "https://tweakers.net/reviews/15672",
-  "link": "https://tweakers.net/reviews/15672/hoe-de-vs-kan-zorgen-dat-oppo-en-xiaomi-geen-telefoonchips-meer-krijgen.html",
-  "pubDate": "Fri, 27 Nov 2026 09:00:00 +0100",
-  "title": "Achtergrond - Hoe de VS kan zorgen dat OPPO en Xiaomi geen telefoonchips meer krijgen"
  },
  "https://tweakers.net/reviews/15674": {
   "author": "Willem de Moor",
@@ -4579,5 +4554,15 @@
   "link": "https://tweakers.net/reviews/15762/in-de-schaduw-van-gta-vi-dawn-of-war-iv-rayman-en-wing-commander-iii.html",
   "pubDate": "Fri, 25 Dec 2026 06:00:00 +0100",
   "title": "Round-up - In de schaduw van GTA VI: Dawn of War IV, Rayman en Wing Commander III"
+ },
+ "https://tweakers.net/reviews/15764": {
+  "author": "Tijs Hofmans",
+  "category": ".Community / IT Pro / Websites en community's",
+  "comments": "https://tweakers.net/reviews/15764/recordjaar-voor-lezerstips-58-procent-van-ons-nieuws-kwam-in-2026-van-jullie.html#reacties",
+  "description": "In 2026 ontvingen we meer tips, tipten meer lezers ons, en stegen alle andere cijfers rondom nieuwstips.",
+  "guid": "https://tweakers.net/reviews/15764",
+  "link": "https://tweakers.net/reviews/15764/recordjaar-voor-lezerstips-58-procent-van-ons-nieuws-kwam-in-2026-van-jullie.html",
+  "pubDate": "Sun, 27 Dec 2026 06:00:00 +0100",
+  "title": ".Community - Recordjaar voor lezerstips: 58 procent van ons nieuws kwam in 2026 van jullie"
  }
 }

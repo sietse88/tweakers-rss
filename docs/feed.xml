@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sun, 27 Dec 2026 21:07:57 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 08:48:23 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Achtergrond - Steam wil dat gamemakers onthullen of ze AI gebruiken, maar boekt weinig succes</title>
+    <link>https://tweakers.net/reviews/15732/steam-wil-dat-gamemakers-onthullen-of-ze-ai-gebruiken-maar-boekt-weinig-succes.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15732</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 +0100</pubDate>
+    <description>Steam verplicht dat ontwikkelaars transparant zijn over het gebruik van generatieve AI in games. Maar veel games zijn alsnog vaag over het AI-gebruik of melden het helemaal niet.</description>
+    <dc:creator>Kevin Krikhaar</dc:creator>
+    <category>Achtergrond / Gaming / Games</category>
+    <comments>https://tweakers.net/reviews/15732/steam-wil-dat-gamemakers-onthullen-of-ze-ai-gebruiken-maar-boekt-weinig-succes.html#reacties</comments>
+  </item>
   <item>
     <title>Alle torrents EZTV lijken te wijzen naar Windows-malware</title>
     <link>https://tweakers.net/nieuws/255962/alle-torrents-eztv-lijken-te-wijzen-naar-windows-malware.html</link>
@@ -4235,16 +4245,6 @@
     <dc:creator>Daan van Monsjou</dc:creator>
     <category>Nieuws / Computers / Overclocking</category>
     <comments>https://tweakers.net/nieuws/255028/thermal-grizzly-tool-kan-cpus-helpen-delidden-door-ze-te-bakken-in-de-oven.html#reacties</comments>
-  </item>
-  <item>
-    <title>Review - Grand Theft Auto VI - Iconische game overtreft verwachtingen</title>
-    <link>https://tweakers.net/reviews/15684/grand-theft-auto-vi-iconische-game-overtreft-verwachtingen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15684</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 +0100</pubDate>
-    <description>Grand Theft Auto VI voldoet niet alleen aan de hooggespannen verwachtingen, maar weet ze zelfs te overtreffen.</description>
-    <dc:creator>Jurian Ubachs</dc:creator>
-    <category>Review / Gaming / Games</category>
-    <comments>https://tweakers.net/reviews/15684/grand-theft-auto-vi-iconische-game-overtreft-verwachtingen.html#reacties</comments>
   </item>
 </channel>
 </rss>

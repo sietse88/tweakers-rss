@@ -51,50 +51,6 @@
   "pubDate": "Mon, 30 Nov 2026 09:00:00 +0100",
   "title": "Fairphone Gen 6-serie krijgt Android 17, Fairphone 5 volgend jaar - update"
  },
- "https://tweakers.net/nieuws/255026": {
-  "author": "Daan van Monsjou",
-  "category": "Nieuws / Computers / Beveiliging en antivirus",
-  "comments": "https://tweakers.net/nieuws/255026/wachtwoordmanager-pcloud-pass-bevestigt-cyberaanval-na-vreemde-inlogmeldingen.html#reacties",
-  "description": "Wachtwoordmanager pCloud Pass is getroffen door een cyberaanval. Dat bevestigt het bedrijf, nadat gebruikers notificaties kregen dat nieuwe apparaten waren gekoppeld aan hun accounts. PCloud spreekt van 'inlogpogingen' nadat 'een klein aantal e-mailadressen' uitlekte.",
-  "first": "Sat, 28 Nov 2026 14:06:30 +0000",
-  "guid": "https://tweakers.net/nieuws/255026",
-  "link": "https://tweakers.net/nieuws/255026/wachtwoordmanager-pcloud-pass-bevestigt-cyberaanval-na-vreemde-inlogmeldingen.html",
-  "pubDate": "Sat, 28 Nov 2026 11:36:37 +0100",
-  "title": "Wachtwoordmanager pCloud Pass bevestigt cyberaanval na vreemde inlogmeldingen"
- },
- "https://tweakers.net/nieuws/255028": {
-  "author": "Daan van Monsjou",
-  "category": "Nieuws / Computers / Overclocking",
-  "comments": "https://tweakers.net/nieuws/255028/thermal-grizzly-tool-kan-cpus-helpen-delidden-door-ze-te-bakken-in-de-oven.html#reacties",
-  "description": "Thermal Grizzly introduceert zijn Delid-Heat-Mate, een tool die het makkelijker maakt om cpu's te delidden. Dat gebeurt door de cpu in de tool te plaatsen en die vervolgens in de oven te stoppen. Door de cpu daarin te bakken, moet de heatspreader vanzelf loslaten.",
-  "first": "Sat, 28 Nov 2026 09:16:36 +0000",
-  "guid": "https://tweakers.net/nieuws/255028",
-  "link": "https://tweakers.net/nieuws/255028/thermal-grizzly-tool-kan-cpus-helpen-delidden-door-ze-te-bakken-in-de-oven.html",
-  "pubDate": "Sat, 28 Nov 2026 10:15:55 +0100",
-  "title": "Thermal Grizzly-tool kan cpu's helpen delidden door ze te bakken in de oven"
- },
- "https://tweakers.net/nieuws/255030": {
-  "author": "Daan van Monsjou",
-  "category": "Nieuws / Tablets en telefoons / Smartphones",
-  "comments": "https://tweakers.net/nieuws/255030/ook-chili-wil-dat-apple-zijn-ios-ecosysteem-openbreekt-en-dreigt-met-boete.html#reacties",
-  "description": "De Chileense markttoezichthouder FNE wil Apple een boete van omgerekend zo'n 80 miljoen dollar geven. De toezichthouder beschuldigt Apple ervan de 'vrije concurrentie' op het iOS-besturingssysteem te belemmeren. Een rechtbank gaat het verzoek beoordelen.",
-  "first": "Sat, 28 Nov 2026 14:06:30 +0000",
-  "guid": "https://tweakers.net/nieuws/255030",
-  "link": "https://tweakers.net/nieuws/255030/ook-chili-wil-dat-apple-zijn-ios-ecosysteem-openbreekt-en-dreigt-met-boete.html",
-  "pubDate": "Sat, 28 Nov 2026 12:35:12 +0100",
-  "title": "Ook Chili wil dat Apple zijn iOS-ecosysteem openbreekt en dreigt met boete"
- },
- "https://tweakers.net/nieuws/255032": {
-  "author": "Daan van Monsjou",
-  "category": "Nieuws / Computers / Geheugen intern",
-  "comments": "https://tweakers.net/nieuws/255032/trendforce-ziet-geheugenprijzen-in-2028-dalen-mogelijk-iets-eerder.html#reacties",
-  "description": "De geheugenprijzen dalen mogelijk in 2028 of iets eerder, blijkt uit een analyse van marktanalist TrendForce. Fabrikanten twijfelen over hun productieplannen vanwege de recente verkiezingsuitslag in de VS en de situatie bij Nvidia.",
-  "first": "Sat, 28 Nov 2026 14:06:30 +0000",
-  "guid": "https://tweakers.net/nieuws/255032",
-  "link": "https://tweakers.net/nieuws/255032/trendforce-ziet-geheugenprijzen-in-2028-dalen-mogelijk-iets-eerder.html",
-  "pubDate": "Sat, 28 Nov 2026 13:29:27 +0100",
-  "title": "TrendForce ziet geheugenprijzen in 2028 dalen, mogelijk iets eerder"
- },
  "https://tweakers.net/nieuws/255034": {
   "author": "Arnoud Wokke",
   "category": "Nieuws / Beeld en geluid / Thermostaten",
@@ -4048,6 +4004,76 @@
   "link": "https://tweakers.net/nieuws/255962/alle-torrents-eztv-lijken-te-wijzen-naar-windows-malware.html",
   "pubDate": "Sun, 27 Dec 2026 12:34:00 +0100",
   "title": "Alle torrents EZTV lijken te wijzen naar Windows-malware"
+ },
+ "https://tweakers.net/nieuws/255968": {
+  "author": "Imre Himmelbauer",
+  "category": "Nieuws / IT Pro / Internet",
+  "comments": "https://tweakers.net/nieuws/255968/mesh-vpn-dienst-zerotier-adviseert-klanten-om-nieuw-netwerk-op-te-zetten-na-hack.html#reacties",
+  "description": "ZeroTier is slachtoffer van een datalek, zo meldt het bedrijf. Met de dienst kunnen gebruikers apparaten op afstand met elkaar verbinden, alsof ze op hetzelfde lokale netwerk zitten. Hackers hebben mogelijk controllerkeys en gehashte wachtwoorden gestolen. ZeroTier adviseert klanten om een nieuw netwerk aan te maken en alle apparaten daarnaar te migreren.",
+  "guid": "https://tweakers.net/nieuws/255968",
+  "link": "https://tweakers.net/nieuws/255968/mesh-vpn-dienst-zerotier-adviseert-klanten-om-nieuw-netwerk-op-te-zetten-na-hack.html",
+  "pubDate": "Mon, 28 Dec 2026 12:53:11 +0100",
+  "title": "Mesh-vpn-dienst ZeroTier adviseert klanten om nieuw netwerk op te zetten na hack"
+ },
+ "https://tweakers.net/nieuws/255970": {
+  "author": "Imre Himmelbauer",
+  "category": "Nieuws / Gaming / Consoles",
+  "comments": "https://tweakers.net/nieuws/255970/sony-kan-persoonlijke-data-playstation-gebruikers-inzetten-om-ai-te-trainen.html#reacties",
+  "description": "Sony kan de persoonlijke informatie van PlayStation-gebruikers inzetten om AI-modellen te trainen. Dat blijkt uit het privacybeleid van het bedrijf. Sony wijzigde dat beleid al op 29 september, maar informeert gebruikers daar nu pas over per e-mail.",
+  "guid": "https://tweakers.net/nieuws/255970",
+  "link": "https://tweakers.net/nieuws/255970/sony-kan-persoonlijke-data-playstation-gebruikers-inzetten-om-ai-te-trainen.html",
+  "pubDate": "Mon, 28 Dec 2026 10:20:31 +0100",
+  "title": "Sony kan persoonlijke data PlayStation-gebruikers inzetten om AI te trainen"
+ },
+ "https://tweakers.net/nieuws/255972": {
+  "author": "Imre Himmelbauer",
+  "category": "Nieuws / Computers / Processors",
+  "comments": "https://tweakers.net/nieuws/255972/webshop-zet-intel-core-ultra-9-4970k-bfc-kort-online-voor-omgerekend-667-euro.html#reacties",
+  "description": "De Britse webshop LambdaTek heeft de productpagina's van de Intel Core Ultra 9 4970K BFC en Core Ultra 7 4870K BFC kort online gezet. Daarin stonden prijzen van respectievelijk 558 pond en 400 pond exclusief btw, omgerekend ongeveer 808 euro en 579 euro inclusief btw.",
+  "guid": "https://tweakers.net/nieuws/255972",
+  "link": "https://tweakers.net/nieuws/255972/webshop-zet-intel-core-ultra-9-4970k-bfc-kort-online-voor-omgerekend-667-euro.html",
+  "pubDate": "Mon, 28 Dec 2026 11:17:45 +0100",
+  "title": "Webshop zet Intel Core Ultra 9 4970K BFC kort online voor omgerekend 667 euro"
+ },
+ "https://tweakers.net/nieuws/255974": {
+  "author": "Imre Himmelbauer",
+  "category": "Nieuws / IT Pro / Marktontwikkelingen",
+  "comments": "https://tweakers.net/nieuws/255974/odido-verhoogt-prijs-klik-en-klaar-voor-bestaande-klanten-naar-27-komma-50-euro.html#reacties",
+  "description": "Odido verhoogt de prijs van zijn 5G-thuisinternetabonnement Klik&Klaar voor bestaande klanten vanaf 1 februari 2027 naar 27,50 euro per maand. Dat meldt de provider in een e-mail aan bestaande klanten. Voor nieuwe klanten geldt het hogere tarief al sinds begin december.",
+  "guid": "https://tweakers.net/nieuws/255974",
+  "link": "https://tweakers.net/nieuws/255974/odido-verhoogt-prijs-klik-en-klaar-voor-bestaande-klanten-naar-27-komma-50-euro.html",
+  "pubDate": "Mon, 28 Dec 2026 13:07:02 +0100",
+  "title": "Odido verhoogt prijs Klik&Klaar voor bestaande klanten naar 27,50 euro"
+ },
+ "https://tweakers.net/nieuws/255978": {
+  "author": "Imre Himmelbauer",
+  "category": "Nieuws / IT Pro / Internet",
+  "comments": "https://tweakers.net/nieuws/255978/hackers-stelen-paspoortnummers-bastion-hotels-gasten.html#reacties",
+  "description": "Hackers hebben op 23 december bij een aanval op Bastion Hotels documentnummers van paspoorten, rijbewijzen en identiteitskaarten gestolen. Dat meldt de hotelketen op de eigen website. Hoeveel mensen precies zijn getroffen, maakt het bedrijf niet bekend.",
+  "guid": "https://tweakers.net/nieuws/255978",
+  "link": "https://tweakers.net/nieuws/255978/hackers-stelen-paspoortnummers-bastion-hotels-gasten.html",
+  "pubDate": "Mon, 28 Dec 2026 14:33:15 +0100",
+  "title": "Hackers stelen paspoortnummers Bastion Hotels-gasten"
+ },
+ "https://tweakers.net/nieuws/255980": {
+  "author": "Imre Himmelbauer",
+  "category": "Nieuws / Computers / Software",
+  "comments": "https://tweakers.net/nieuws/255980/anthropic-schakelt-verborgen-apparaatcontrole-in-claude-desktop-uit-na-ophef.html#reacties",
+  "description": "Anthropic heeft een verborgen controle in Claude Desktop uitgeschakeld die verschillende details over de computer verzamelde. De Umber Finch-module produceerde naar verluidt een rapport met 136 gegevens, waaronder Windows-machine-ID-nummers, antivirusstatussen en openstaande netwerkpoorten. Anthropic heeft de module in versie 20.3155.2 verwijderd.",
+  "guid": "https://tweakers.net/nieuws/255980",
+  "link": "https://tweakers.net/nieuws/255980/anthropic-schakelt-verborgen-apparaatcontrole-in-claude-desktop-uit-na-ophef.html",
+  "pubDate": "Mon, 28 Dec 2026 16:24:14 +0100",
+  "title": "Anthropic schakelt verborgen apparaatcontrole in Claude Desktop uit na ophef"
+ },
+ "https://tweakers.net/nieuws/255982": {
+  "author": "Imre Himmelbauer",
+  "category": "Nieuws / Tablets en telefoons / Smartphones",
+  "comments": "https://tweakers.net/nieuws/255982/nothing-onthult-phone-4c-met-4gb-langzaam-werkgeheugen-voor-241-euro.html#reacties",
+  "description": "Nothing heeft de Phone 4c onthuld. Het toestel heeft onder meer 4GB werkgeheugen en 128GB opslagruimte. De telefoon is vanaf 8 januari in India verkrijgbaar voor omgerekend 241 euro. Het is nog niet bekend of de Phone 4c ook naar Europa komt.",
+  "guid": "https://tweakers.net/nieuws/255982",
+  "link": "https://tweakers.net/nieuws/255982/nothing-onthult-phone-4c-met-4gb-langzaam-werkgeheugen-voor-241-euro.html",
+  "pubDate": "Mon, 28 Dec 2026 17:31:14 +0100",
+  "title": "Nothing onthult Phone 4c met 4GB langzaam werkgeheugen voor 241 euro"
  },
  "https://tweakers.net/reviews/15398": {
   "author": "Tijs Hofmans",

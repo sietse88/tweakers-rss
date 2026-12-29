@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Mon, 28 Dec 2026 19:32:38 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 10:06:00 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,36 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Pas gestarte Nederlandse AI-zender TalkRadio stopt begin 2027 door geldgebrek</title>
+    <link>https://tweakers.net/nieuws/255986/pas-gestarte-nederlandse-ai-zender-talkradio-stopt-begin-2027-door-geldgebrek.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255986</guid>
+    <pubDate>Tue, 29 Dec 2026 10:34:04 +0100</pubDate>
+    <description>TalkRadio, de Nederlandse zender die sinds 1 oktober nieuws brengt met AI-stemmen, stopt begin 2027 alweer. Dat nieuws komt 24 uur per dag van het persbureau ANP. De organisatie zegt dat er op dit moment niet genoeg geld is om haar commerciële doelen te bereiken.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Beeld en geluid / Audiosets</category>
+    <comments>https://tweakers.net/nieuws/255986/pas-gestarte-nederlandse-ai-zender-talkradio-stopt-begin-2027-door-geldgebrek.html#reacties</comments>
+  </item>
+  <item>
+    <title>Klanten Ayvens en NIBC kunnen niet bij spaargeld door 'cyberactiviteit' - update</title>
+    <link>https://tweakers.net/nieuws/255984/klanten-ayvens-en-nibc-kunnen-niet-bij-spaargeld-door-cyberactiviteit.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255984</guid>
+    <pubDate>Tue, 29 Dec 2026 09:56:39 +0100</pubDate>
+    <description>Ayvens Bank, NIBC en BNG Bank hebben last van technische problemen. Daardoor kunnen klanten van de eerste twee banken onder meer niet bij hun spaarrekening. Ook is het niet mogelijk een nieuwe spaarrekening te openen. De problemen spelen volgens de NOS sinds maandag.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/255984/klanten-ayvens-en-nibc-kunnen-niet-bij-spaargeld-door-cyberactiviteit.html#reacties</comments>
+  </item>
+  <item>
+    <title>Achtergrond - Dankzij Tesla FSD kwam de zelfrijdende auto in 2026 een stapje dichterbij</title>
+    <link>https://tweakers.net/reviews/15578/dankzij-tesla-fsd-kwam-de-zelfrijdende-auto-in-2026-een-stapje-dichterbij.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15578</guid>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 +0100</pubDate>
+    <description>Tesla zette in 2026 een grote stap naar de zelfrijdende auto in Europa. Sinds april 2026 is Tesla FSD goedgekeurd in Nederland. Maar de concurrentie staat niet stil.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Achtergrond / Beeld en geluid / Cartech</category>
+    <comments>https://tweakers.net/reviews/15578/dankzij-tesla-fsd-kwam-de-zelfrijdende-auto-in-2026-een-stapje-dichterbij.html#reacties</comments>
+  </item>
   <item>
     <title>Nothing onthult Phone 4c met 4GB langzaam werkgeheugen voor 241 euro</title>
     <link>https://tweakers.net/nieuws/255982/nothing-onthult-phone-4c-met-4gb-langzaam-werkgeheugen-voor-241-euro.html</link>
@@ -4245,36 +4275,6 @@
     <dc:creator>Arnoud Wokke</dc:creator>
     <category>Nieuws / Computers / Games en strategy guides</category>
     <comments>https://tweakers.net/nieuws/255036/runescape-was-korte-tijd-niet-toegankelijk-na-hack.html#reacties</comments>
-  </item>
-  <item>
-    <title>RDW: geen relevante meldingen over Tesla's zelfrijdende functie in Nederland</title>
-    <link>https://tweakers.net/nieuws/255038/rdw-geen-relevante-meldingen-over-teslas-zelfrijdende-functie-in-nederland.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255038</guid>
-    <pubDate>Sun, 29 Nov 2026 10:11:00 +0100</pubDate>
-    <description>Er zijn in Nederland bij de Rijksdienst voor het Wegverkeer geen 'relevante incidenten' geweest met de zelfrijdende functie van Tesla's sinds de goedkeuring eerder dit jaar. De RDW monitort wat er gebeurt met de Tesla's 'vrijwel in real time'.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Beeld en geluid / Cartech</category>
-    <comments>https://tweakers.net/nieuws/255038/rdw-geen-relevante-meldingen-over-teslas-zelfrijdende-functie-in-nederland.html#reacties</comments>
-  </item>
-  <item>
-    <title>IKEA-radiatorknop met Matter is uit in België, 5 euro duurder dan in Duitsland</title>
-    <link>https://tweakers.net/nieuws/255034/ikea-radiatorknop-met-matter-is-uit-in-belgie-5-euro-duurder-dan-in-duitsland.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255034</guid>
-    <pubDate>Sun, 29 Nov 2026 09:09:00 +0100</pubDate>
-    <description>IKEA heeft zijn slimme radiatorknop met Matter uitgebracht in België. De knop kost 19,99 euro. In Duitsland is de knop al uit voor 14,99 euro. Het is onbekend waar het prijsverschil vandaan komt. De knop komt in januari in Nederland uit, ook voor 19,99 euro.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Beeld en geluid / Thermostaten</category>
-    <comments>https://tweakers.net/nieuws/255034/ikea-radiatorknop-met-matter-is-uit-in-belgie-5-euro-duurder-dan-in-duitsland.html#reacties</comments>
-  </item>
-  <item>
-    <title>Review - Zendure SolarFlow 2400 AC+ en 3000 Mix AC+ – Modulaire batterij of één knoeperd?</title>
-    <link>https://tweakers.net/reviews/15674/zendure-solarflow-2400-ac+-en-3000-mix-ac+-modulaire-batterij-of-een-knoeperd.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15674</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:00 +0100</pubDate>
-    <description>De Zendure 2400 AC+ is makkelijk instappen en de opslagcapaciteit is uitbreidbaar met extra modules. Met de 3000 Mix AC+ koop je in één keer een batterij met 8kWh aan capaciteit.</description>
-    <dc:creator>Willem de Moor</dc:creator>
-    <category>Review / Beeld en geluid / Thuisbatterijen</category>
-    <comments>https://tweakers.net/reviews/15674/zendure-solarflow-2400-ac+-en-3000-mix-ac+-modulaire-batterij-of-een-knoeperd.html#reacties</comments>
   </item>
 </channel>
 </rss>

@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Tue, 29 Dec 2026 10:06:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 18:08:41 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,56 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Google: hacker heeft code van AI-modellen Hydrogen en Carbon gestolen</title>
+    <link>https://tweakers.net/nieuws/255998/google-hacker-heeft-code-van-ai-modellen-hydrogen-en-carbon-gestolen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255998</guid>
+    <pubDate>Tue, 29 Dec 2026 16:29:08 +0100</pubDate>
+    <description>Een hacker heeft op 24 en 25 december toegang gekregen tot een testomgeving voor Google Gemini-modellen, meldt de zoekgigant. Daarbij heeft de aanvaller de code van de Gemini 4 Hydrogen- en Carbon-modellen in handen gekregen. Google heeft geen aanwijzingen dat de hacker ook toegang heeft gekregen tot andere modellen.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Computers / Software</category>
+    <comments>https://tweakers.net/nieuws/255998/google-hacker-heeft-code-van-ai-modellen-hydrogen-en-carbon-gestolen.html#reacties</comments>
+  </item>
+  <item>
+    <title>Liberty Global verkoopt aandelen in Belgisch glasvezelproject Wyre</title>
+    <link>https://tweakers.net/nieuws/255992/liberty-global-verkoopt-aandelen-in-belgisch-glasvezelproject-wyre.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255992</guid>
+    <pubDate>Tue, 29 Dec 2026 15:32:07 +0100</pubDate>
+    <description>Liberty Global heeft 56,8 procent van de aandelen in het Vlaamse glasvezelproject Wyre verkocht aan Ardian. Het moederbedrijf van Telenet en VodafoneZiggo ontvangt 711 miljoen euro van de Franse investeringsmaatschappij.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Computers / Netwerk</category>
+    <comments>https://tweakers.net/nieuws/255992/liberty-global-verkoopt-aandelen-in-belgisch-glasvezelproject-wyre.html#reacties</comments>
+  </item>
+  <item>
+    <title>Samsung Display toont QD-oledpaneel met 1100Hz en oledscherm met 5k-resolutie</title>
+    <link>https://tweakers.net/nieuws/255994/samsung-display-toont-qd-oledpaneel-met-1100hz-en-oledscherm-met-5k-resolutie.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255994</guid>
+    <pubDate>Tue, 29 Dec 2026 15:02:41 +0100</pubDate>
+    <description>Samsung Display toont op CES een 27"-QD-oledpaneel met een maximale verversingssnelheid van 1100Hz. Nooit eerder haalde een oledpaneel zo'n hoge refreshrate. Ook kondigt het bedrijf een 31,5"-oledpaneel met een resolutie van 5120x2880 pixels aan.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Computers / Monitors</category>
+    <comments>https://tweakers.net/nieuws/255994/samsung-display-toont-qd-oledpaneel-met-1100hz-en-oledscherm-met-5k-resolutie.html#reacties</comments>
+  </item>
+  <item>
+    <title>Belgische banken Nagelmackers en Degroof Petercam halen website en app offline</title>
+    <link>https://tweakers.net/nieuws/255990/belgische-banken-nagelmackers-en-degroof-petercam-halen-website-en-app-offline.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255990</guid>
+    <pubDate>Tue, 29 Dec 2026 13:26:29 +0100</pubDate>
+    <description>De Belgische private banken Nagelmackers en Degroof Petercam hebben dinsdag hun website en app offline gehaald vanwege de toegenomen cyberdreiging. Wanneer deze weer online komen, is niet duidelijk. Beobank pauzeert de mogelijkheid om instantbetalingen te doen. Dat komt naar verluidt door een fout in de serversoftware JBoss.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/255990/belgische-banken-nagelmackers-en-degroof-petercam-halen-website-en-app-offline.html#reacties</comments>
+  </item>
+  <item>
+    <title>'OpenAI werkt aan Spotify-speler in ChatGPT die volledige nummers afspeelt'</title>
+    <link>https://tweakers.net/nieuws/255988/openai-werkt-aan-spotify-speler-in-chatgpt-die-volledige-nummers-afspeelt.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/255988</guid>
+    <pubDate>Tue, 29 Dec 2026 11:52:41 +0100</pubDate>
+    <description>OpenAI lijkt te werken aan een Spotify-speler die volledige nummers kan afspelen in ChatGPT. Dat meldt de doorgaans betrouwbare apponderzoeker Nima Owji op X. Ook kunnen gebruikers naar verluidt nummers toevoegen aan of verwijderen uit hun favorieten via de chatbot.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Computers / Software</category>
+    <comments>https://tweakers.net/nieuws/255988/openai-werkt-aan-spotify-speler-in-chatgpt-die-volledige-nummers-afspeelt.html#reacties</comments>
+  </item>
   <item>
     <title>Pas gestarte Nederlandse AI-zender TalkRadio stopt begin 2027 door geldgebrek</title>
     <link>https://tweakers.net/nieuws/255986/pas-gestarte-nederlandse-ai-zender-talkradio-stopt-begin-2027-door-geldgebrek.html</link>
@@ -26,14 +76,14 @@
     <comments>https://tweakers.net/nieuws/255986/pas-gestarte-nederlandse-ai-zender-talkradio-stopt-begin-2027-door-geldgebrek.html#reacties</comments>
   </item>
   <item>
-    <title>Klanten Ayvens en NIBC kunnen niet bij spaargeld door 'cyberactiviteit' - update</title>
-    <link>https://tweakers.net/nieuws/255984/klanten-ayvens-en-nibc-kunnen-niet-bij-spaargeld-door-cyberactiviteit.html</link>
+    <title>Klanten Ayvens kunnen niet bij spaargeld door 'cyberactiviteit' - update 2</title>
+    <link>https://tweakers.net/nieuws/255984/klanten-ayvens-kunnen-niet-bij-spaargeld-door-cyberactiviteit.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/255984</guid>
     <pubDate>Tue, 29 Dec 2026 09:56:39 +0100</pubDate>
     <description>Ayvens Bank, NIBC en BNG Bank hebben last van technische problemen. Daardoor kunnen klanten van de eerste twee banken onder meer niet bij hun spaarrekening. Ook is het niet mogelijk een nieuwe spaarrekening te openen. De problemen spelen volgens de NOS sinds maandag.</description>
     <dc:creator>Imre Himmelbauer</dc:creator>
     <category>Nieuws / IT Pro / Economie en maatschappij</category>
-    <comments>https://tweakers.net/nieuws/255984/klanten-ayvens-en-nibc-kunnen-niet-bij-spaargeld-door-cyberactiviteit.html#reacties</comments>
+    <comments>https://tweakers.net/nieuws/255984/klanten-ayvens-kunnen-niet-bij-spaargeld-door-cyberactiviteit.html#reacties</comments>
   </item>
   <item>
     <title>Achtergrond - Dankzij Tesla FSD kwam de zelfrijdende auto in 2026 een stapje dichterbij</title>
@@ -4235,46 +4285,6 @@
     <dc:creator>Dennis de Vries</dc:creator>
     <category>Quicktest / Tablets en telefoons / Tablets</category>
     <comments>https://tweakers.net/reviews/15640/apple-ipad-mini-2026-klein-experiment-inclusief-oledscherm.html#reacties</comments>
-  </item>
-  <item>
-    <title>Gerucht: Samsung presenteert in januari eerste humanoïde robot</title>
-    <link>https://tweakers.net/nieuws/255048/gerucht-samsung-presenteert-in-januari-eerste-humanoide-robot.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255048</guid>
-    <pubDate>Sun, 29 Nov 2026 13:37:00 +0100</pubDate>
-    <description>Samsung zou op de Consumer Electronics Show in Las Vegas in januari zijn eerste humanoïde robot willen laten zien. Samsung zou zich daarbij richten op de besturing van de handen, zodat de robot voorwerpen kan oppakken en manipuleren.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Beeld en geluid / Gadgets</category>
-    <comments>https://tweakers.net/nieuws/255048/gerucht-samsung-presenteert-in-januari-eerste-humanoide-robot.html#reacties</comments>
-  </item>
-  <item>
-    <title>Apple repareert nu scherm iPhone Duo in plaats van vervangen exemplaren</title>
-    <link>https://tweakers.net/nieuws/255044/apple-repareert-nu-scherm-iphone-duo-in-plaats-van-vervangen-exemplaren.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255044</guid>
-    <pubDate>Sun, 29 Nov 2026 12:57:00 +0100</pubDate>
-    <description>Apple is begonnen met het repareren van iPhone Duo's met een gebroken scherm, in plaats van een heel nieuw exemplaar te sturen. Bij de reparatie vervangt het bedrijf het scherm, het scharnier en de accu's.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/255044/apple-repareert-nu-scherm-iphone-duo-in-plaats-van-vervangen-exemplaren.html#reacties</comments>
-  </item>
-  <item>
-    <title>Experts: AI heeft mogelijk cryptografie van banksystemen gekraakt</title>
-    <link>https://tweakers.net/nieuws/255042/experts-ai-heeft-mogelijk-cryptografie-van-banksystemen-gekraakt.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255042</guid>
-    <pubDate>Sun, 29 Nov 2026 12:02:00 +0100</pubDate>
-    <description>AI-systemen hebben mogelijk de cryptografie achter banksystemen en andere vormen van encryptie gekraakt, of bewezen dat het niet kan. Dat denken experts op basis van recente aankondigingen van AI-bedrijven.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / IT Pro / Wetenschap</category>
-    <comments>https://tweakers.net/nieuws/255042/experts-ai-heeft-mogelijk-cryptografie-van-banksystemen-gekraakt.html#reacties</comments>
-  </item>
-  <item>
-    <title>RuneScape was korte tijd niet toegankelijk na hack</title>
-    <link>https://tweakers.net/nieuws/255036/runescape-was-korte-tijd-niet-toegankelijk-na-hack.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255036</guid>
-    <pubDate>Sun, 29 Nov 2026 11:17:00 +0100</pubDate>
-    <description>De game RuneScape is korte tijd niet toegankelijk geweest na een hack bij maker Jagex. Het bedrijf haalde loginsystemen offline. Bij die hack zijn gebruikersnamen en gehashte wachtwoorden buitgemaakt, zo meldt de gameontwikkelaar. Alle systemen werken weer.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Games en strategy guides</category>
-    <comments>https://tweakers.net/nieuws/255036/runescape-was-korte-tijd-niet-toegankelijk-na-hack.html#reacties</comments>
   </item>
 </channel>
 </rss>

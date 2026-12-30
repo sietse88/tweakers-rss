@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 30 Dec 2026 11:24:18 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 18:40:52 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,46 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Wooting werkt aan 100-procenttoetsenbord dat in 2027 verschijnt</title>
+    <link>https://tweakers.net/nieuws/256020/wooting-werkt-aan-100-procenttoetsenbord-dat-in-2027-verschijnt.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/256020</guid>
+    <pubDate>Wed, 30 Dec 2026 14:39:19 +0100</pubDate>
+    <description>Het Nederlandse Wooting werkt aan een nieuw 100-procenttoetsenbord. Dat wordt een opvolger van de Two HE uit 2021. Veel details over het toetsenbord zijn nog niet bekend, maar waarschijnlijk krijgt het nieuwe model magnetische Lekker-switches die ook in het eerdere model zaten.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Toetsenborden</category>
+    <comments>https://tweakers.net/nieuws/256020/wooting-werkt-aan-100-procenttoetsenbord-dat-in-2027-verschijnt.html#reacties</comments>
+  </item>
+  <item>
+    <title>Inspectie begint onderzoek naar Telenet vanwege overstap naar digitale facturen</title>
+    <link>https://tweakers.net/nieuws/256014/inspectie-begint-onderzoek-naar-telenet-vanwege-overstap-naar-digitale-facturen.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/256014</guid>
+    <pubDate>Wed, 30 Dec 2026 13:58:54 +0100</pubDate>
+    <description>De Economische Inspectie van de FOD Economie doet in België onderzoek naar Telenet vanwege het uitfaseren van papieren facturen. De ombudsdienst kreeg honderden klachten van Belgen die een uitzondering wilden, maar dat niet konden krijgen.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/256014/inspectie-begint-onderzoek-naar-telenet-vanwege-overstap-naar-digitale-facturen.html#reacties</comments>
+  </item>
+  <item>
+    <title>SK hynix koopt voor 6,6 miljard euro aan DUV-machines van ASML</title>
+    <link>https://tweakers.net/nieuws/256018/sk-hynix-koopt-voor-6-komma-6-miljard-euro-aan-duv-machines-van-asml.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/256018</guid>
+    <pubDate>Wed, 30 Dec 2026 12:59:45 +0100</pubDate>
+    <description>Het Koreaanse SK hynix koopt voor 6,6 miljard euro aan DUV-machines van ASML. Het is niet duidelijk om hoeveel machines het gaat en waar SK hynix die precies voor wil gebruiken. Het bedrijf probeert in het algemeen aan een toenemende vraag naar geheugenchips te voldoen.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / IT Pro / Economie en maatschappij</category>
+    <comments>https://tweakers.net/nieuws/256018/sk-hynix-koopt-voor-6-komma-6-miljard-euro-aan-duv-machines-van-asml.html#reacties</comments>
+  </item>
+  <item>
+    <title>ASUS raadt gebruik van oudere laptops af door kwetsbaarheid in touchpaddriver</title>
+    <link>https://tweakers.net/nieuws/256016/asus-raadt-gebruik-van-oudere-laptops-af-door-kwetsbaarheid-in-touchpaddriver.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/256016</guid>
+    <pubDate>Wed, 30 Dec 2026 12:30:33 +0100</pubDate>
+    <description>ASUS waarschuwt gebruikers van tientallen oudere laptopmodellen die apparaten niet langer te gebruiken. In de driver voor het touchpad op die laptops zit een kwetsbaarheid waarmee een aanvaller systeemrechten op de computer kan krijgen, maar die driver wordt niet meer bijgewerkt en levert dus risico's op.</description>
+    <dc:creator>Tijs Hofmans</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/256016/asus-raadt-gebruik-van-oudere-laptops-af-door-kwetsbaarheid-in-touchpaddriver.html#reacties</comments>
+  </item>
   <item>
     <title>NIBC sluit spaarplatform opnieuw af door 'aanhoudende cyberactiviteit'</title>
     <link>https://tweakers.net/nieuws/256012/nibc-sluit-spaarplatform-opnieuw-af-door-aanhoudende-cyberactiviteit.html</link>
@@ -4175,106 +4215,6 @@
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / IT Pro / Internettoegang</category>
     <comments>https://tweakers.net/nieuws/255092/freedom-verhoogt-prijzen-van-vrijwel-al-zijn-diensten.html#reacties</comments>
-  </item>
-  <item>
-    <title>Anthropic trapt op de rem en stelt training volgend AI-model uit tot 2027</title>
-    <link>https://tweakers.net/nieuws/255090/anthropic-trapt-op-de-rem-en-stelt-training-volgend-ai-model-uit-tot-2027.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255090</guid>
-    <pubDate>Mon, 30 Nov 2026 19:04:27 +0100</pubDate>
-    <description>Anthropic-ceo Dario Amodei claimt dat zijn bedrijf het ontwikkelproces op verschillende punten vrijwillig vertraagt van zijn geavanceerdste AI-modellen. Zo stelt het bedrijf de 'pre-training' van het volgende model uit van november naar januari 2027. Ook stelt het bedrijf een wachtperiode in voor het trainen van nieuwe modellen met huidige frontiermodellen.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Wetenschap</category>
-    <comments>https://tweakers.net/nieuws/255090/anthropic-trapt-op-de-rem-en-stelt-training-volgend-ai-model-uit-tot-2027.html#reacties</comments>
-  </item>
-  <item>
-    <title>Raspberry Pi werkt downloads van Pi OS voortaan dagelijks bij voor veiligheid</title>
-    <link>https://tweakers.net/nieuws/255086/raspberry-pi-werkt-downloads-van-pi-os-voortaan-dagelijks-bij-voor-veiligheid.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255086</guid>
-    <pubDate>Mon, 30 Nov 2026 17:35:54 +0100</pubDate>
-    <description>Raspberry Pi gaat de downloadversies van Raspberry Pi OS op zijn website voortaan dagelijks bijwerken zodat nieuwe gebruikers meteen de nieuwste patches krijgen. Tot dusver gebeurde dat eens in de paar maanden. In het verlengde daarvan stopt het bedrijf met het standaard aanbieden van Chromium of Firefox.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Computers / Besturingssystemen</category>
-    <comments>https://tweakers.net/nieuws/255086/raspberry-pi-werkt-downloads-van-pi-os-voortaan-dagelijks-bij-voor-veiligheid.html#reacties</comments>
-  </item>
-  <item>
-    <title>GTA VI-spelers krijgen na update ander weer dan alleen zon</title>
-    <link>https://tweakers.net/nieuws/255078/gta-vi-spelers-krijgen-na-update-ander-weer-dan-alleen-zon.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255078</guid>
-    <pubDate>Mon, 30 Nov 2026 17:10:51 +0100</pubDate>
-    <description>Rockstar Games heeft de eerste grote update voor GTA VI uitgebracht. Die moet 117 technische problemen oplossen. Zo moet het weersysteem weer naar behoren functioneren. Ook kunnen gebruikers de framerate van GTA VI niet meer ontgrendelen via een Quick Resume-glitch op de XBOX Series X|S-consoles.</description>
-    <dc:creator>Lumen Heijdendael</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/255078/gta-vi-spelers-krijgen-na-update-ander-weer-dan-alleen-zon.html#reacties</comments>
-  </item>
-  <item>
-    <title>Amazon daagt Microsoft uit met alternatieven voor Word, Excel en PowerPoint</title>
-    <link>https://tweakers.net/nieuws/255060/amazon-daagt-microsoft-uit-met-alternatieven-voor-word-excel-en-powerpoint.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255060</guid>
-    <pubDate>Mon, 30 Nov 2026 17:07:57 +0100</pubDate>
-    <description>Amazon gaat kantoorsoftware uitbrengen met AI-integratie om te concurreren met Microsoft. De techgigant onthult alternatieven voor Word, Excel en PowerPoint. Amazon noemt ze Quick Docs, Quick Sheets en Quick Slides. Quick Docs is vanaf december als preview beschikbaar. De overige programma's volgen in januari volgend jaar.</description>
-    <dc:creator>Lumen Heijdendael</dc:creator>
-    <category>Nieuws / Computers / Officesoftware en suites</category>
-    <comments>https://tweakers.net/nieuws/255060/amazon-daagt-microsoft-uit-met-alternatieven-voor-word-excel-en-powerpoint.html#reacties</comments>
-  </item>
-  <item>
-    <title>Siri AI gaat content van lokale nieuwsuitgevers verwerken in antwoorden</title>
-    <link>https://tweakers.net/nieuws/255084/siri-ai-gaat-content-van-lokale-nieuwsuitgevers-verwerken-in-antwoorden.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255084</guid>
-    <pubDate>Mon, 30 Nov 2026 16:45:23 +0100</pubDate>
-    <description>Siri AI gaat artikelen en informatie van lokale en wereldwijde media verwerken in antwoorden. Dat heeft Apple bekendgemaakt. Het bedrijf heeft daarvoor al contracten afgesloten met onder meer de BBC, CNN en The Chosun Daily.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Software</category>
-    <comments>https://tweakers.net/nieuws/255084/siri-ai-gaat-content-van-lokale-nieuwsuitgevers-verwerken-in-antwoorden.html#reacties</comments>
-  </item>
-  <item>
-    <title>Moto G-telefoons krijgen Lenovo-software voor samenwerking met laptop niet</title>
-    <link>https://tweakers.net/nieuws/255080/moto-g-telefoons-krijgen-lenovo-software-voor-samenwerking-met-laptop-niet.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255080</guid>
-    <pubDate>Mon, 30 Nov 2026 16:13:21 +0100</pubDate>
-    <description>Telefoons in de Motorola moto G-serie krijgen geen toegang tot Qira, de AI-assistent van Lenovo die werkt op telefoons, tablets en laptops en informatie tussen die apparaten kan delen. Veel recente modellen in de edge- en razr-series krijgen de software wel.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/255080/moto-g-telefoons-krijgen-lenovo-software-voor-samenwerking-met-laptop-niet.html#reacties</comments>
-  </item>
-  <item>
-    <title>Belgische onderzoekers presenteren prototype van end-to-end versleuteld llm</title>
-    <link>https://tweakers.net/nieuws/255076/belgische-onderzoekers-presenteren-prototype-van-end-to-end-versleuteld-llm.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255076</guid>
-    <pubDate>Mon, 30 Nov 2026 16:01:27 +0100</pubDate>
-    <description>Het Belgische Belfort Labs heeft een prototype van een groot taalmodel (llm) online gezet dat werkt met versleutelde data. De software versleutelt de prompt voordat die het llm ingaat en ontsleutelt de output op het apparaat van de gebruiker.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / IT Pro / Wetenschap</category>
-    <comments>https://tweakers.net/nieuws/255076/belgische-onderzoekers-presenteren-prototype-van-end-to-end-versleuteld-llm.html#reacties</comments>
-  </item>
-  <item>
-    <title>Meta maakt illegale content melden op Facebook en Instagram simpeler na EU-druk</title>
-    <link>https://tweakers.net/nieuws/255066/meta-maakt-illegale-content-melden-op-facebook-en-instagram-simpeler-na-eu-druk.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255066</guid>
-    <pubDate>Mon, 30 Nov 2026 15:43:28 +0100</pubDate>
-    <description>Meta maakt het voor gebruikers makkelijker om illegale content op Facebook en Instagram te melden. Straks kan dat met twee klikken in plaats van elf tot twintig. Dit is een van de verbeteringen die Meta binnen vier maanden doorvoert na druk van de Europese Unie vanwege de Digital Services Act (DSA).</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/255066/meta-maakt-illegale-content-melden-op-facebook-en-instagram-simpeler-na-eu-druk.html#reacties</comments>
-  </item>
-  <item>
-    <title>Ransomwaregroep claimt datadiefstal van 18TB bij Wolters Kluwer</title>
-    <link>https://tweakers.net/nieuws/255068/ransomwaregroep-claimt-datadiefstal-van-18tb-bij-wolters-kluwer.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255068</guid>
-    <pubDate>Mon, 30 Nov 2026 15:08:02 +0100</pubDate>
-    <description>Wolters Kluwer onderzoekt met interne teams en externe specialisten een mogelijk groot cybersecurityincident. Een ransomwaregroep claimt zo'n 18TB aan data te hebben gestolen bij het Nederlandse informatie- en softwarebedrijf. De digitale dienstverlening zou niet zijn verstoord.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/255068/ransomwaregroep-claimt-datadiefstal-van-18tb-bij-wolters-kluwer.html#reacties</comments>
-  </item>
-  <item>
-    <title>Netbeheerders laten Nokia eigen LTE-M-netwerk aanleggen in heel Nederland</title>
-    <link>https://tweakers.net/nieuws/255070/netbeheerders-laten-nokia-eigen-lte-m-netwerk-aanleggen-in-heel-nederland.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255070</guid>
-    <pubDate>Mon, 30 Nov 2026 14:29:14 +0100</pubDate>
-    <description>Netbeheerders Alliander en Stedin laten Nokia een LTE-M-netwerk aanleggen in de 450MHz-band. Beide bedrijven mogen die frequentie tot 2050 gebruiken. Het netwerk is onder meer bedoeld voor slimme meters, bruggen en sluizen en gaat live in 2028.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Mobiele netwerken</category>
-    <comments>https://tweakers.net/nieuws/255070/netbeheerders-laten-nokia-eigen-lte-m-netwerk-aanleggen-in-heel-nederland.html#reacties</comments>
   </item>
 </channel>
 </rss>

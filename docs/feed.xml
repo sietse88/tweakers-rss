@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 31 Dec 2026 15:13:25 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 21:26:50 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -16,14 +16,34 @@
     <height>192</height>
   </image>
   <item>
-    <title>Datalek bij extern bedrijf treft tienduizenden sollicitanten van NS en Odido</title>
-    <link>https://tweakers.net/nieuws/256042/datalek-bij-extern-bedrijf-treft-tienduizenden-sollicitanten-van-ns-en-odido.html</link>
+    <title>Ook Ayvens, een verzekeraar en leasebedrijf zijn slachtoffer van Serrala-datalek</title>
+    <link>https://tweakers.net/nieuws/256046/ook-ayvens-een-verzekeraar-en-leasebedrijf-zijn-slachtoffer-van-serrala-datalek.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/256046</guid>
+    <pubDate>Thu, 31 Dec 2026 17:19:02 +0100</pubDate>
+    <description>Verschillende bedrijven melden vandaag aan klanten dat zij ook betrokken zijn bij het recente datalek bij betaalbevestigingsverwerker Serrala. Zo blijken de bank Ayvens, verzekeraar Kingpolis en autoleasebedrijf Athlon slachtoffer te zijn. Die laatste verwerkt ook bekeuringen, die vanwege het datalek via uitgelekte e-mailadressen mogelijk aan klanten gekoppeld kunnen worden.</description>
+    <dc:creator>Yannick Spinner</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/256046/ook-ayvens-een-verzekeraar-en-leasebedrijf-zijn-slachtoffer-van-serrala-datalek.html#reacties</comments>
+  </item>
+  <item>
+    <title>Ladybird brengt alfaversie van browser met eigen engine onverwachts naar Windows</title>
+    <link>https://tweakers.net/nieuws/256044/ladybird-brengt-alfaversie-van-browser-met-eigen-engine-onverwachts-naar-windows.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/256044</guid>
+    <pubDate>Thu, 31 Dec 2026 16:57:50 +0100</pubDate>
+    <description>Ladybird is plotseling als alfaversie voor Windows beschikbaar. De browser met eigen engine kwam een maand geleden als alfa voor macOS en Linux uit en toen was er nog niets over een Windows-versie bekend. De browser werkt vooralsnog alleen voor Windows-x64-systemen.</description>
+    <dc:creator>Yannick Spinner</dc:creator>
+    <category>Nieuws / Computers / Browsers</category>
+    <comments>https://tweakers.net/nieuws/256044/ladybird-brengt-alfaversie-van-browser-met-eigen-engine-onverwachts-naar-windows.html#reacties</comments>
+  </item>
+  <item>
+    <title>Tienduizenden sollicitanten van NS en Odido slachtoffer van datalek - update</title>
+    <link>https://tweakers.net/nieuws/256042/tienduizenden-sollicitanten-van-ns-en-odido-slachtoffer-van-datalek.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/256042</guid>
     <pubDate>Thu, 31 Dec 2026 15:43:17 +0100</pubDate>
     <description>Wervingssoftwarebedrijf Ubeeo is getroffen door een datalek. Daardoor zijn de gegevens van minstens tienduizenden sollicitanten mogelijk gestolen. De Nederlandse Spoorwegen en Odido hebben inmiddels laten weten dat zij indirect bij het datalek betrokken zijn. Het is nog niet duidelijk om welke gegevens het precies gaat.</description>
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/256042/datalek-bij-extern-bedrijf-treft-tienduizenden-sollicitanten-van-ns-en-odido.html#reacties</comments>
+    <comments>https://tweakers.net/nieuws/256042/tienduizenden-sollicitanten-van-ns-en-odido-slachtoffer-van-datalek.html#reacties</comments>
   </item>
   <item>
     <title>Samsung en Razer werken samen aan 45"-oledmonitor met 5120x2160 pixels</title>
@@ -66,14 +86,14 @@
     <comments>https://tweakers.net/nieuws/256032/knab-heeft-last-van-storing-bank-wijst-op-gepland-onderhoud.html#reacties</comments>
   </item>
   <item>
-    <title>NSA maakt bekend welke encryptiestandaarden door AI onveilig zijn</title>
-    <link>https://tweakers.net/nieuws/256028/nsa-maakt-bekend-welke-encryptiestandaarden-door-ai-onveilig-zijn.html</link>
+    <title>NSA maakt bekend welke encryptiestandaarden door AI kwetsbaar zijn</title>
+    <link>https://tweakers.net/nieuws/256028/nsa-maakt-bekend-welke-encryptiestandaarden-door-ai-kwetsbaar-zijn.html</link>
     <guid isPermaLink="false">https://tweakers.net/nieuws/256028</guid>
     <pubDate>Thu, 31 Dec 2026 12:07:47 +0100</pubDate>
     <description>De Amerikaanse inlichtingendienst National Security Agency (NSA) geeft voorbeelden van encryptiealgoritmes die vanwege de snelle ontwikkeling van AI-modellen kwetsbaar zouden zijn. Dit gebeurt weken nadat de organisatie al waarschuwde voor kwetsbaarheden, zonder daar verder over uit te weiden. Het advies om versneld over te stappen op postquantumencryptie blijft van kracht.</description>
     <dc:creator>Yannick Spinner</dc:creator>
     <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/256028/nsa-maakt-bekend-welke-encryptiestandaarden-door-ai-onveilig-zijn.html#reacties</comments>
+    <comments>https://tweakers.net/nieuws/256028/nsa-maakt-bekend-welke-encryptiestandaarden-door-ai-kwetsbaar-zijn.html#reacties</comments>
   </item>
   <item>
     <title>NYT: SpaceX-medewerkers trainden Grok stiekem met Anthropics Claude</title>
@@ -4065,86 +4085,6 @@
     <dc:creator>Jelle Stuip</dc:creator>
     <category>Quicktest / Computers / Laptops</category>
     <comments>https://tweakers.net/reviews/15646/lenovo-legion-5-goede-instapgaming-voor-een-stevige-duit.html#reacties</comments>
-  </item>
-  <item>
-    <title>IKEA-radiatorknop met Matter komt uit in Nederland en is alleen fysiek te koop</title>
-    <link>https://tweakers.net/nieuws/255162/ikea-radiatorknop-met-matter-komt-uit-in-nederland-en-is-alleen-fysiek-te-koop.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255162</guid>
-    <pubDate>Tue, 01 Dec 2026 21:05:00 +0100</pubDate>
-    <description>IKEA heeft de met Matter uitgeruste radiatorknop Liljebagge nadat die beschikbaar was in België ook in Nederland in winkels gelegd. De knop ligt in diverse vestigingen in Nederland, zo melden Tweakers op GoT. Per vestiging zijn er honderden op voorraad.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Beeld en geluid / Thermostaten</category>
-    <comments>https://tweakers.net/nieuws/255162/ikea-radiatorknop-met-matter-komt-uit-in-nederland-en-is-alleen-fysiek-te-koop.html#reacties</comments>
-  </item>
-  <item>
-    <title>App moet wachttijden bij Europese grens korter maken door checks vooraf te doen</title>
-    <link>https://tweakers.net/nieuws/255154/app-moet-wachttijden-bij-europese-grens-korter-maken-door-checks-vooraf-te-doen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255154</guid>
-    <pubDate>Tue, 01 Dec 2026 20:41:00 +0100</pubDate>
-    <description>Nederlanders, Belgen en andere EU-burgers kunnen hun wachttijd aan de grens verkorten door vooraf in een app aan te geven dat zij de EU tijdelijk verlaten of juist terugkomen. Daardoor kunnen grensbewakers controles die nu bij de grens plaatsvinden al vooraf doen.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/255154/app-moet-wachttijden-bij-europese-grens-korter-maken-door-checks-vooraf-te-doen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Google geeft kinderaccountbeheersoftware Family Link ingebouwde AI-chatbot</title>
-    <link>https://tweakers.net/nieuws/255158/google-geeft-kinderaccountbeheersoftware-family-link-ingebouwde-ai-chatbot.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255158</guid>
-    <pubDate>Tue, 01 Dec 2026 20:12:00 +0100</pubDate>
-    <description>Google heeft een AI-chatbot in Family Link gezet. De Gemini-integratie maakt het mogelijk om in natuurlijke taal te vragen hoeveel schermtijd een kind heeft gehad of om de beheertools van de software te gebruiken.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/255158/google-geeft-kinderaccountbeheersoftware-family-link-ingebouwde-ai-chatbot.html#reacties</comments>
-  </item>
-  <item>
-    <title>Russische app VKontakte vermomde zich als huisdierapp na App Store-blokkade</title>
-    <link>https://tweakers.net/nieuws/255156/russische-app-vkontakte-vermomde-zich-als-huisdierapp-na-app-store-blokkade.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255156</guid>
-    <pubDate>Tue, 01 Dec 2026 19:54:01 +0100</pubDate>
-    <description>VKontakte, het grootste sociale netwerk van Rusland, heeft geprobeerd zijn app terug te krijgen op iOS na een blokkade eerder dit jaar. Dat deed het bedrijf door de app te vermommen als app voor eigenaren van huisdieren.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/255156/russische-app-vkontakte-vermomde-zich-als-huisdierapp-na-app-store-blokkade.html#reacties</comments>
-  </item>
-  <item>
-    <title>Gegevens klanten HEMA en Hornbach zijn gelekt door hack server toeleverancier</title>
-    <link>https://tweakers.net/nieuws/255152/gegevens-klanten-hema-en-hornbach-zijn-gelekt-door-hack-server-toeleverancier.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255152</guid>
-    <pubDate>Tue, 01 Dec 2026 19:24:00 +0100</pubDate>
-    <description>Gegevens van klanten van de Nederlanse takken van HEMA en Hornbach zijn uitgelekt in een hack van een server van Bazaarvoice, een bedrijf dat klanten na de bestelling mailt om feedback daarover. Exacte orders, wachtwoorden en betaalgegevens zaten er niet tussen.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/255152/gegevens-klanten-hema-en-hornbach-zijn-gelekt-door-hack-server-toeleverancier.html#reacties</comments>
-  </item>
-  <item>
-    <title>Topman OpenAI kopieerde volgens Apple voor vertrek tienduizenden documenten</title>
-    <link>https://tweakers.net/nieuws/255146/topman-openai-kopieerde-volgens-apple-voor-vertrek-tienduizenden-documenten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255146</guid>
-    <pubDate>Tue, 01 Dec 2026 17:32:42 +0100</pubDate>
-    <description>De hardwaretopman van OpenAI kopieerde voor zijn vertrek bij Apple in 2024 tienduizenden documenten op een persoonlijke MacBook Air, zo zegt Apple in een gewijzigde versie van zijn aanklacht in de rechtszaak tegen OpenAI. Dat was nog niet bekend.</description>
-    <dc:creator>Arnoud Wokke</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/255146/topman-openai-kopieerde-volgens-apple-voor-vertrek-tienduizenden-documenten.html#reacties</comments>
-  </item>
-  <item>
-    <title>Jensen Huang ontkent tegen Congres beschuldigingen rond zijn affaire met 'spion'</title>
-    <link>https://tweakers.net/nieuws/255144/jensen-huang-ontkent-tegen-congres-beschuldigingen-rond-zijn-affaire-met-spion.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255144</guid>
-    <pubDate>Tue, 01 Dec 2026 17:01:37 +0100</pubDate>
-    <description>Nvidia-ceo Jensen Huang ontkent gevoelige informatie over zijn bedrijf met de voormalige Megaspeed-topvrouw en vermeende Chinese spion Alice Huang (geen familie) te hebben gedeeld. De twee hadden een affaire en Megaspeed werd vervolgens verdacht van het doorsluizen van Nvidia-hardware naar China.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/255144/jensen-huang-ontkent-tegen-congres-beschuldigingen-rond-zijn-affaire-met-spion.html#reacties</comments>
-  </item>
-  <item>
-    <title>Proton Mail laat mobiele gebruikers lokaal in mails zoeken ondanks encryptie</title>
-    <link>https://tweakers.net/nieuws/255142/proton-mail-laat-mobiele-gebruikers-lokaal-in-mails-zoeken-ondanks-encryptie.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255142</guid>
-    <pubDate>Tue, 01 Dec 2026 16:20:26 +0100</pubDate>
-    <description>Proton Mail laat gebruikers binnenkort lokaal in hun e-mails zoeken naar sleutelwoorden. Tot dusver was het alleen mogelijk om in titels en afzenders te zoeken. Dat komt doordat Proton gebruikerscontent versleutelt. De nieuwe functie moet eind december voor alle appgebruikers beschikbaar komen.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Computers / Beveiliging en antivirus</category>
-    <comments>https://tweakers.net/nieuws/255142/proton-mail-laat-mobiele-gebruikers-lokaal-in-mails-zoeken-ondanks-encryptie.html#reacties</comments>
   </item>
 </channel>
 </rss>

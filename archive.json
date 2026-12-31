@@ -19,16 +19,6 @@
   "pubDate": "Thu, 03 Dec 2026 06:00:00 +0100",
   "title": "Best Buy Guide - Beste accesspoints"
  },
- "https://tweakers.net/best-buy-guide/opladers/beste-usb-c-laders": {
-  "author": "Jelle Stuip",
-  "category": "Best Buy Guide / Tablets en telefoons / Opladers",
-  "comments": "https://tweakers.net/best-buy-guide/opladers/beste-usb-c-laders/4/beste-usb-c-laders-testresultaten-65w#reacties",
-  "description": "In deze Best Buy Guide geven we advies over de beste USB-C-laders van 65, 100 en 140 watt.",
-  "guid": "https://tweakers.net/best-buy-guide/opladers/beste-usb-c-laders",
-  "link": "https://tweakers.net/best-buy-guide/opladers/beste-usb-c-laders",
-  "pubDate": "Tue, 01 Dec 2026 06:00:00 +0100",
-  "title": "Best Buy Guide - Beste USB-C-laders"
- },
  "https://tweakers.net/nieuws/254608": {
   "author": "Imre Himmelbauer",
   "category": "Nieuws / Tablets en telefoons / Mobiele besturingssystemen",
@@ -4330,5 +4320,15 @@
   "link": "https://tweakers.net/reviews/15764/recordjaar-voor-lezerstips-58-procent-van-ons-nieuws-kwam-in-2026-van-jullie.html",
   "pubDate": "Sun, 27 Dec 2026 06:00:00 +0100",
   "title": ".Community - Recordjaar voor lezerstips: 58 procent van ons nieuws kwam in 2026 van jullie"
+ },
+ "https://tweakers.net/reviews/15766": {
+  "author": "Yannick Spinner",
+  "category": ".Community / IT Pro / Websites en community's",
+  "comments": "https://tweakers.net/reviews/15766/slechtst-gelezen-2026-de-521-nieuwsberichten-die-tweakers-links-lieten-liggen.html#reacties",
+  "description": "Zelfs de meest nieuwsgierige tweakers slaan weleens een bericht over. Dit zijn de nieuwsberichten die tweakers in 2026 massaal oversloegen.",
+  "guid": "https://tweakers.net/reviews/15766",
+  "link": "https://tweakers.net/reviews/15766/slechtst-gelezen-2026-de-521-nieuwsberichten-die-tweakers-links-lieten-liggen.html",
+  "pubDate": "Thu, 31 Dec 2026 06:00:00 +0100",
+  "title": ".Community - Slechtst gelezen 2026: de 521 nieuwsberichten die tweakers links lieten liggen"
  }
 }

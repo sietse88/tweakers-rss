@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Wed, 30 Dec 2026 18:40:52 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 00:11:04 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -4195,26 +4195,6 @@
     <dc:creator>Jelle Stuip</dc:creator>
     <category>Best Buy Guide / Tablets en telefoons / Opladers</category>
     <comments>https://tweakers.net/best-buy-guide/opladers/beste-usb-c-laders/4/beste-usb-c-laders-testresultaten-65w#reacties</comments>
-  </item>
-  <item>
-    <title>Nederlands 365-alternatief draait op Franse overheidssoftware - update</title>
-    <link>https://tweakers.net/nieuws/255072/nederlands-365-alternatief-draait-op-franse-overheidssoftware.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255072</guid>
-    <pubDate>Mon, 30 Nov 2026 20:59:44 +0100</pubDate>
-    <description>Het Nederlandse mosa.cloud introduceerde deze zomer een kantoorsoftwarepakket op basis van LaSuite, opensourcesoftware van de Franse overheid. Voor zover bekend is mosa.cloud de eerste Nederlandse partij die een eigen versie van de Franse software aan bedrijven verkoopt. De software wordt in Nederland gehost en moet een alternatief voor Microsoft 365 en Google Workspace zijn.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Computers / Business software</category>
-    <comments>https://tweakers.net/nieuws/255072/nederlands-365-alternatief-draait-op-franse-overheidssoftware.html#reacties</comments>
-  </item>
-  <item>
-    <title>Freedom verhoogt prijzen van vrijwel al zijn diensten</title>
-    <link>https://tweakers.net/nieuws/255092/freedom-verhoogt-prijzen-van-vrijwel-al-zijn-diensten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255092</guid>
-    <pubDate>Mon, 30 Nov 2026 19:44:03 +0100</pubDate>
-    <description>Freedom Internet verhoogt de prijzen van vrijwel al zijn diensten en producten. De laatste prijswijziging was in februari 2025. De nieuwe prijzen gelden vanaf 1 december voor nieuwe klanten en vanaf 1 januari 2027 voor bestaande klanten. Bestaande klanten kunnen tot 31 januari 2027 kosteloos hun lopende contract opzeggen.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / IT Pro / Internettoegang</category>
-    <comments>https://tweakers.net/nieuws/255092/freedom-verhoogt-prijzen-van-vrijwel-al-zijn-diensten.html#reacties</comments>
   </item>
 </channel>
 </rss>

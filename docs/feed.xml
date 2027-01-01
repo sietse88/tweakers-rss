@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 01 Jan 2027 17:46:49 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 22:55:59 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -3965,36 +3965,6 @@
     <dc:creator>Olaf Weijers</dc:creator>
     <category>Best Buy Guide / Computers / Accesspoints</category>
     <comments>https://tweakers.net/best-buy-guide/netwerken/beste-accesspoints#reacties</comments>
-  </item>
-  <item>
-    <title>Nederlandse stroomprijs bereikt donderdagavond nieuwe piek: 1,236 euro per kWh</title>
-    <link>https://tweakers.net/nieuws/255208/nederlandse-stroomprijs-bereikt-donderdagavond-nieuwe-piek-1-komma-236-euro-per-kwh.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255208</guid>
-    <pubDate>Wed, 02 Dec 2026 21:04:16 +0100</pubDate>
-    <description>Nederlanders met een dynamisch energiecontract betalen donderdagavond 1,236 euro of 1,201 euro per kWh, afhankelijk van het contract. Dat zijn beide nieuwe recordprijzen. De vorige records stammen uit juni. De prijs piekt door een gebrek aan zon- en windenergie.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / IT Pro / Economie en maatschappij</category>
-    <comments>https://tweakers.net/nieuws/255208/nederlandse-stroomprijs-bereikt-donderdagavond-nieuwe-piek-1-komma-236-euro-per-kwh.html#reacties</comments>
-  </item>
-  <item>
-    <title>Twitch-ceo Dan Clancy stopt na bijna vier jaar, opvolger is nog niet bekend</title>
-    <link>https://tweakers.net/nieuws/255206/twitch-ceo-dan-clancy-stopt-na-bijna-vier-jaar-opvolger-is-nog-niet-bekend.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255206</guid>
-    <pubDate>Wed, 02 Dec 2026 19:51:32 +0100</pubDate>
-    <description>Twitch-ceo Dan Clancy stopt. Hij zegt dat het bedrijf nu gezonder is dan toen hij bijna vier jaar geleden begon en dat hij nu iets anders wil doen. Clancy blijft aan tot er een opvolger is gevonden.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/255206/twitch-ceo-dan-clancy-stopt-na-bijna-vier-jaar-opvolger-is-nog-niet-bekend.html#reacties</comments>
-  </item>
-  <item>
-    <title>Ex-XBOX-studio brengt State of Decay 3 op 2 maart uit in Early Access</title>
-    <link>https://tweakers.net/nieuws/255204/ex-xbox-studio-brengt-state-of-decay-3-op-2-maart-uit-in-early-access.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255204</guid>
-    <pubDate>Wed, 02 Dec 2026 19:05:09 +0100</pubDate>
-    <description>Zombiegame State of Decay 3 verschijnt op 2 maart 2027 als Early Access-titel. De game wordt gemaakt door Undead Labs, die deze zomer door XBOX werd verkocht aan de werknemers van Undead Labs. Daardoor moesten ze zoeken naar een nieuwe uitgever, die ze bij Secret Mode hebben gevonden.</description>
-    <dc:creator>Hayte Hugo</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/255204/ex-xbox-studio-brengt-state-of-decay-3-op-2-maart-uit-in-early-access.html#reacties</comments>
   </item>
 </channel>
 </rss>

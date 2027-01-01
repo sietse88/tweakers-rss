@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Thu, 31 Dec 2026 21:26:50 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 02:04:44 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,16 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Achtergrond - Gelukkig nieuwjaar! Dit waren de cijfers van 2026</title>
+    <link>https://tweakers.net/reviews/15768/gelukkig-nieuwjaar-dit-waren-de-cijfers-van-2026.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15768</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0100</pubDate>
+    <description>Gelukkig nieuwjaar! Traditiegetrouw trappen we het nieuwe jaar af met een duik in de cijfers van de laatste twaalf maanden.</description>
+    <dc:creator>Wout Funnekotter</dc:creator>
+    <category>Achtergrond / IT Pro / Websites en community's</category>
+    <comments>https://tweakers.net/reviews/15768/gelukkig-nieuwjaar-dit-waren-de-cijfers-van-2026.html#reacties</comments>
+  </item>
   <item>
     <title>Ook Ayvens, een verzekeraar en leasebedrijf zijn slachtoffer van Serrala-datalek</title>
     <link>https://tweakers.net/nieuws/256046/ook-ayvens-een-verzekeraar-en-leasebedrijf-zijn-slachtoffer-van-serrala-datalek.html</link>

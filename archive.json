@@ -41,127 +41,6 @@
   "pubDate": "Fri, 04 Dec 2026 17:00:00 +0100",
   "title": "Lebara onderzoekt mogelijk datalek nadat klanten spammails ontvingen"
  },
- "https://tweakers.net/nieuws/255170": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / Beeld en geluid / Smarthome",
-  "comments": "https://tweakers.net/nieuws/255170/home-assistant-stopt-met-opnemen-van-integraties-van-externe-ontwikkelaars.html#reacties",
-  "description": "Home Assistant neemt standaard geen nieuwe integraties van derde partijen meer op. Ontwikkelaars die zelf apps maken voor het smarthomeplatform kunnen die voortaan alleen nog in de Marketplace publiceren.",
-  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
-  "guid": "https://tweakers.net/nieuws/255170",
-  "link": "https://tweakers.net/nieuws/255170/home-assistant-stopt-met-opnemen-van-integraties-van-externe-ontwikkelaars.html",
-  "pubDate": "Wed, 02 Dec 2026 11:34:38 +0100",
-  "title": "Home Assistant stopt met opnemen van integraties van externe ontwikkelaars"
- },
- "https://tweakers.net/nieuws/255176": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / IT Pro / Economie en maatschappij",
-  "comments": "https://tweakers.net/nieuws/255176/liberty-global-heeft-zendmasten-van-vodafoneziggo-en-telenet-volledig-verkocht.html#reacties",
-  "description": "VodafoneZiggo's moederbedrijf Liberty Global heeft de zendmasten van de provider definitief verkocht aan een aantal investeringsmaatschappijen. Liberty maakte eerder dit jaar al bekend dat te willen doen om geld op te halen voor het afstoten van Ziggo Group. De verkoop is nu afgerond.",
-  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
-  "guid": "https://tweakers.net/nieuws/255176",
-  "link": "https://tweakers.net/nieuws/255176/liberty-global-heeft-zendmasten-van-vodafoneziggo-en-telenet-volledig-verkocht.html",
-  "pubDate": "Wed, 02 Dec 2026 11:50:56 +0100",
-  "title": "Liberty Global heeft zendmasten van VodafoneZiggo en Telenet volledig verkocht"
- },
- "https://tweakers.net/nieuws/255178": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / Computers / Beveiliging en antivirus",
-  "comments": "https://tweakers.net/nieuws/255178/hack-op-veelgebruikt-restaurantreserveringsplatform-zorgt-voor-phishingaanvallen.html#reacties",
-  "description": "Een veelgebruikt platform voor restaurantreserveringen is gehackt. Slachtoffers ontvangen daarbij via WhatsApp berichten van criminelen die zich voordoen als restauranteigenaren. Die proberen zo via aanbetalingen geld van slachtoffers te stelen.",
-  "first": "Wed, 02 Dec 2026 12:16:03 +0000",
-  "guid": "https://tweakers.net/nieuws/255178",
-  "link": "https://tweakers.net/nieuws/255178/hack-op-veelgebruikt-restaurantreserveringsplatform-zorgt-voor-phishingaanvallen.html",
-  "pubDate": "Wed, 02 Dec 2026 13:01:40 +0100",
-  "title": "Hack op veelgebruikt restaurantreserveringsplatform zorgt voor phishingaanvallen"
- },
- "https://tweakers.net/nieuws/255182": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / IT Pro / Privacy",
-  "comments": "https://tweakers.net/nieuws/255182/activisten-maken-alle-bekende-snowden-documenten-in-een-archief-beschikbaar.html#reacties",
-  "description": "Een groep anonieme activisten heeft een nieuw archief opgezet waarin alle eerder gepubliceerde NSA-documenten van Edward Snowden te vinden zijn. Er bestaan al meerdere van zulke archieven, maar dertien jaar na de onthullingen van de NSA-klokkenluider verdwijnen die langzaam van internet. Ze zijn bovendien minder goed doorzoekbaar. Snowchive is dat wél en gebruikers kunnen het bovendien zelf hosten.",
-  "first": "Wed, 02 Dec 2026 11:45:59 +0000",
-  "guid": "https://tweakers.net/nieuws/255182",
-  "link": "https://tweakers.net/nieuws/255182/activisten-maken-alle-bekende-snowden-documenten-in-een-archief-beschikbaar.html",
-  "pubDate": "Wed, 02 Dec 2026 12:27:25 +0100",
-  "title": "Activisten maken alle bekende Snowden-documenten in een archief beschikbaar"
- },
- "https://tweakers.net/nieuws/255184": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / Computers / Browsers",
-  "comments": "https://tweakers.net/nieuws/255184/google-dicht-229-lekken-in-chrome-waarvan-21-kritiek.html#reacties",
-  "description": "Google heeft opnieuw veel in Chrome gerepareerd. De recentste beveiligingsupdate bevat 229 patches, waarvan 21 voor lekken met de classificatie Kritiek. Het merendeel van de bugs bestaat uit use-after-freebugs die door onderzoekers van Anthropic zijn ontdekt.",
-  "first": "Wed, 02 Dec 2026 13:16:09 +0000",
-  "guid": "https://tweakers.net/nieuws/255184",
-  "link": "https://tweakers.net/nieuws/255184/google-dicht-229-lekken-in-chrome-waarvan-21-kritiek.html",
-  "pubDate": "Wed, 02 Dec 2026 14:02:59 +0100",
-  "title": "Google dicht 229 lekken in Chrome, waarvan 21 Kritiek"
- },
- "https://tweakers.net/nieuws/255186": {
-  "author": "Hayte Hugo",
-  "category": "Nieuws / IT Pro / Politiek en recht",
-  "comments": "https://tweakers.net/nieuws/255186/icecat-sleept-openai-voor-de-rechter-in-eerste-nederlandse-scrapingzaak.html#reacties",
-  "description": "Een Nederlands bedrijf heeft voor zover bekend voor het eerst OpenAI aangeklaagd wegens het scrapen van een database en inbreuk op het auteursrecht. Het gaat om Icecat, een bedrijf dat productinformatie verkoopt aan bijvoorbeeld webwinkels. Icecat eist onder meer 155 miljoen euro van OpenAI.",
-  "first": "Wed, 02 Dec 2026 14:01:16 +0000",
-  "guid": "https://tweakers.net/nieuws/255186",
-  "link": "https://tweakers.net/nieuws/255186/icecat-sleept-openai-voor-de-rechter-in-eerste-nederlandse-scrapingzaak.html",
-  "pubDate": "Wed, 02 Dec 2026 14:49:13 +0100",
-  "title": "Icecat sleept OpenAI voor de rechter in eerste Nederlandse scrapingzaak"
- },
- "https://tweakers.net/nieuws/255188": {
-  "author": "Tijs Hofmans",
-  "category": "Nieuws / Gaming / Games",
-  "comments": "https://tweakers.net/nieuws/255188/take-two-laat-ruim-7800-github-repos-met-pc-ports-van-gta-vi-offline-halen.html#reacties",
-  "description": "Take-Two heeft meer dan 7800 GitHub-repo's offline laten halen die pc-ports voor GTA VI aanboden. Vibecoders boeken sinds de consolerelease snel vooruitgang met illegale, maar wel werkende pc-ports. Uitgever Take-Two en Rockstar proberen die geest nu met verzoeken op grond van de DMCA terug in de fles te krijgen.",
-  "first": "Wed, 02 Dec 2026 15:01:26 +0000",
-  "guid": "https://tweakers.net/nieuws/255188",
-  "link": "https://tweakers.net/nieuws/255188/take-two-laat-ruim-7800-github-repos-met-pc-ports-van-gta-vi-offline-halen.html",
-  "pubDate": "Wed, 02 Dec 2026 15:47:51 +0100",
-  "title": "Take-Two laat ruim 7800 GitHub-repo's met pc-ports van GTA VI offline halen"
- },
- "https://tweakers.net/nieuws/255190": {
-  "author": "Hayte Hugo",
-  "category": "Nieuws / Computers / Beveiliging en antivirus",
-  "comments": "https://tweakers.net/nieuws/255190/oud-marechaussee-krijgt-celstraf-voor-cryptodiefstal-met-code-uit-politiesysteem.html#reacties",
-  "description": "Een voormalig opsporingsambtenaar van de Koninklijke Marechaussee moet zes maanden de cel in omdat hij ruim 6000 euro aan cryptovaluta had gestolen van een reiziger op Schiphol. De voormalige medewerker vond de herstelcode van de cryptowallet in de politiesystemen. Het Openbaar Ministerie eiste eerder al een half jaar celstraf.",
-  "first": "Wed, 02 Dec 2026 14:31:20 +0000",
-  "guid": "https://tweakers.net/nieuws/255190",
-  "link": "https://tweakers.net/nieuws/255190/oud-marechaussee-krijgt-celstraf-voor-cryptodiefstal-met-code-uit-politiesysteem.html",
-  "pubDate": "Wed, 02 Dec 2026 15:21:36 +0100",
-  "title": "Oud-marechaussee krijgt celstraf voor cryptodiefstal met code uit politiesysteem"
- },
- "https://tweakers.net/nieuws/255196": {
-  "author": "Hayte Hugo",
-  "category": "Nieuws / Computers / Beveiliging en antivirus",
-  "comments": "https://tweakers.net/nieuws/255196/rekenkamer-nederlandse-overheid-beschermt-data-van-burgers-niet-goed-genoeg.html#reacties",
-  "description": "Belangrijke overheidsregisters zijn onvoldoende beveiligd en niet goed voorbereid op crisissituaties. Burgers en bedrijven kunnen er daardoor niet op vertrouwen dat hun data veilig is. Dat zegt de Algemene Rekenkamer in een rapport.",
-  "first": "Wed, 02 Dec 2026 16:01:32 +0000",
-  "guid": "https://tweakers.net/nieuws/255196",
-  "link": "https://tweakers.net/nieuws/255196/rekenkamer-nederlandse-overheid-beschermt-data-van-burgers-niet-goed-genoeg.html",
-  "pubDate": "Wed, 02 Dec 2026 16:46:52 +0100",
-  "title": "Rekenkamer: Nederlandse overheid beschermt data van burgers niet goed genoeg"
- },
- "https://tweakers.net/nieuws/255200": {
-  "author": "Hayte Hugo",
-  "category": "Nieuws / Gaming / Games",
-  "comments": "https://tweakers.net/nieuws/255200/epic-games-brengt-fortnite-uit-voor-linux-maar-niet-voor-steam-deck.html#reacties",
-  "description": "Epic Games heeft een bètaversie van Fortnite uitgebracht voor Linux. Deze werkt in elk geval op distro's als Bazzite, CachyOS, Fedora, Omarchy en Ubuntu. De game werkt niet op SteamOS, maar dat ligt volgens Epic aan Valve.",
-  "first": "Wed, 02 Dec 2026 16:31:37 +0000",
-  "guid": "https://tweakers.net/nieuws/255200",
-  "link": "https://tweakers.net/nieuws/255200/epic-games-brengt-fortnite-uit-voor-linux-maar-niet-voor-steam-deck.html",
-  "pubDate": "Wed, 02 Dec 2026 17:19:31 +0100",
-  "title": "Epic Games brengt Fortnite uit voor Linux, maar niet voor Steam Deck"
- },
- "https://tweakers.net/nieuws/255202": {
-  "author": "Hayte Hugo",
-  "category": "Nieuws / IT Pro / Internet",
-  "comments": "https://tweakers.net/nieuws/255202/honderdduizenden-proximus-mailboxen-kunnen-geen-mails-sturen-of-ontvangen.html#reacties",
-  "description": "Gebruikers van Proximus-mailboxen kunnen geen e-mails sturen of ontvangen door een storing. Die storing begon woensdagmiddag en ligt aan een leverancier. De Belgische provider verwacht niet dat mails verloren gaan door de storing.",
-  "first": "Thu, 03 Dec 2026 13:35:54 +0000",
-  "guid": "https://tweakers.net/nieuws/255202",
-  "link": "https://tweakers.net/nieuws/255202/honderdduizenden-proximus-mailboxen-kunnen-geen-mails-sturen-of-ontvangen.html",
-  "pubDate": "Wed, 02 Dec 2026 18:03:45 +0100",
-  "title": "Honderdduizenden Proximus-mailboxen kunnen geen mails sturen of ontvangen"
- },
  "https://tweakers.net/nieuws/255204": {
   "author": "Hayte Hugo",
   "category": "Nieuws / Gaming / Games",
@@ -3797,6 +3676,16 @@
   "pubDate": "Thu, 31 Dec 2026 17:19:02 +0100",
   "title": "Ook Ayvens, een verzekeraar en leasebedrijf zijn slachtoffer van Serrala-datalek"
  },
+ "https://tweakers.net/nieuws/256048": {
+  "author": "Hayte Hugo",
+  "category": "Nieuws / IT Pro / Politiek en recht",
+  "comments": "https://tweakers.net/nieuws/256048/eu-verplicht-optie-voor-pinbetalingen-bij-snelladers-langs-belangrijke-snelwegen.html#reacties",
+  "description": "EV-rijders moeten vanaf vrijdag 1 januari kunnen betalen met een pinpas of creditcard bij snelladers langs belangrijke Europese snelwegen. Deze regel gold al voor nieuwe snelladers, maar vanaf 1 januari moeten bestaande snelladers ook eraan voldoen. De regel is vooral praktisch voor ongeplande, korte laadstops.",
+  "guid": "https://tweakers.net/nieuws/256048",
+  "link": "https://tweakers.net/nieuws/256048/eu-verplicht-optie-voor-pinbetalingen-bij-snelladers-langs-belangrijke-snelwegen.html",
+  "pubDate": "Fri, 01 Jan 2027 13:10:17 +0100",
+  "title": "EU verplicht optie voor pinbetalingen bij snelladers langs belangrijke snelwegen"
+ },
  "https://tweakers.net/nieuws/256050": {
   "author": "Hayte Hugo",
   "category": "Nieuws / IT Pro / Politiek en recht",
@@ -3816,6 +3705,16 @@
   "link": "https://tweakers.net/nieuws/256056/rabobank-klanten-kunnen-om-cyberdreiging-geen-spaarrekeningen-openen-of-sluiten.html",
   "pubDate": "Fri, 01 Jan 2027 10:26:49 +0100",
   "title": "Rabobank-klanten kunnen om cyberdreiging geen spaarrekeningen openen of sluiten"
+ },
+ "https://tweakers.net/nieuws/256058": {
+  "author": "Hayte Hugo",
+  "category": "Nieuws / Computers / Beveiliging en antivirus",
+  "comments": "https://tweakers.net/nieuws/256058/ap-in-2026-zeker-twee-keer-zoveel-datalekken-door-cyberaanvallen-als-in-2025.html#reacties",
+  "description": "In 2026 waren er zeker twee keer zoveel datalekken door cyberaanvallen als in 2025. Dat zegt de Autoriteit Persoonsgegevens op basis van een grove analyse. Het werkelijke aantal kan hoger liggen. Volgens de toezichthouder speelt AI bij veel van die datalekken een rol.",
+  "guid": "https://tweakers.net/nieuws/256058",
+  "link": "https://tweakers.net/nieuws/256058/ap-in-2026-zeker-twee-keer-zoveel-datalekken-door-cyberaanvallen-als-in-2025.html",
+  "pubDate": "Fri, 01 Jan 2027 12:25:13 +0100",
+  "title": "AP: In 2026 zeker twee keer zoveel datalekken door cyberaanvallen als in 2025"
  },
  "https://tweakers.net/reviews/15398": {
   "author": "Tijs Hofmans",

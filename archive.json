@@ -41,28 +41,6 @@
   "pubDate": "Fri, 04 Dec 2026 17:00:00 +0100",
   "title": "Lebara onderzoekt mogelijk datalek nadat klanten spammails ontvingen"
  },
- "https://tweakers.net/nieuws/255164": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / IT Pro / Netwerk en systeembeheer",
-  "comments": "https://tweakers.net/nieuws/255164/365-storing-kan-microsoft-tot-een-half-miljard-dollar-aan-compensatie-kosten.html#reacties",
-  "description": "De grote cloudstoring die in november Microsoft 365-diensten als Outlook en Teams raakte, kan Microsoft bijna 500 miljoen dollar aan verloren omzet kosten. Het gaat om cloudtegoed waarop zakelijke klanten recht hebben omdat Microsoft het contractueel verplichte serviceniveau niet haalde.",
-  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
-  "guid": "https://tweakers.net/nieuws/255164",
-  "link": "https://tweakers.net/nieuws/255164/365-storing-kan-microsoft-tot-een-half-miljard-dollar-aan-compensatie-kosten.html",
-  "pubDate": "Wed, 02 Dec 2026 08:03:12 +0100",
-  "title": "365-storing kan Microsoft tot een half miljard dollar aan compensatie kosten"
- },
- "https://tweakers.net/nieuws/255166": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / IT Pro / Bedrijfsnieuws",
-  "comments": "https://tweakers.net/nieuws/255166/onbekende-partij-biedt-10-miljoen-dollar-voor-chatdata-character-punt-ai-gebruikers.html#reacties",
-  "description": "Een anonieme bieder wil via een tussenpartij 10 miljoen dollar betalen voor de gebruikersdata van Character.AI. Dat AI-bedrijf vroeg in oktober faillissement aan en zocht een koper. Het bedrijf lijkt geen koper te hebben gevonden, maar er is wel interesse in de data van zijn 21 miljoen Amerikaanse gebruikersaccounts.",
-  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
-  "guid": "https://tweakers.net/nieuws/255166",
-  "link": "https://tweakers.net/nieuws/255166/onbekende-partij-biedt-10-miljoen-dollar-voor-chatdata-character-punt-ai-gebruikers.html",
-  "pubDate": "Wed, 02 Dec 2026 10:13:43 +0100",
-  "title": "Onbekende partij biedt 10 miljoen dollar voor chatdata Character.AI-gebruikers"
- },
  "https://tweakers.net/nieuws/255170": {
   "author": "Tijs Hofmans",
   "category": "Nieuws / Beeld en geluid / Smarthome",
@@ -73,17 +51,6 @@
   "link": "https://tweakers.net/nieuws/255170/home-assistant-stopt-met-opnemen-van-integraties-van-externe-ontwikkelaars.html",
   "pubDate": "Wed, 02 Dec 2026 11:34:38 +0100",
   "title": "Home Assistant stopt met opnemen van integraties van externe ontwikkelaars"
- },
- "https://tweakers.net/nieuws/255174": {
-  "author": "Yannick Spinner",
-  "category": "Nieuws / Computers / Processors",
-  "comments": "https://tweakers.net/nieuws/255174/huang-geeft-onder-ede-toch-toe-dat-er-nvidia-chips-naar-china-zijn-doorgesluisd.html#reacties",
-  "description": "Jensen Huang geeft onder ede tegenover het Amerikaanse Congres toch toe dat er Nvidia-chips naar China zijn doorgesluisd. In zijn openingsstatement zei hij nog dat dit 'naar mijn beste weten' niet gebeurde. De Nvidia-ceo moet zich verantwoorden omdat het bedrijf mogelijk Amerikaanse exportrestricties heeft geschonden.",
-  "first": "Wed, 02 Dec 2026 11:15:56 +0000",
-  "guid": "https://tweakers.net/nieuws/255174",
-  "link": "https://tweakers.net/nieuws/255174/huang-geeft-onder-ede-toch-toe-dat-er-nvidia-chips-naar-china-zijn-doorgesluisd.html",
-  "pubDate": "Wed, 02 Dec 2026 09:57:48 +0100",
-  "title": "Huang geeft onder ede toch toe dat er Nvidia-chips naar China zijn doorgesluisd"
  },
  "https://tweakers.net/nieuws/255176": {
   "author": "Tijs Hofmans",
@@ -3830,6 +3797,26 @@
   "pubDate": "Thu, 31 Dec 2026 17:19:02 +0100",
   "title": "Ook Ayvens, een verzekeraar en leasebedrijf zijn slachtoffer van Serrala-datalek"
  },
+ "https://tweakers.net/nieuws/256050": {
+  "author": "Hayte Hugo",
+  "category": "Nieuws / IT Pro / Politiek en recht",
+  "comments": "https://tweakers.net/nieuws/256050/wethouder-almelo-over-copilot-bijstand-dit-had-absoluut-anders-gemoeten.html#reacties",
+  "description": "De gemeente Almelo had in gesprek moeten gaan met een man die om leenbijstand vroeg en had niet enkel af moeten gaan op wat Copilot zei. Dat erkent wethouder Margreet Overmeen-Bakhuis. De rechtbank tikte de gemeente vorige maand op de vingers vanwege het gebruik van AI.",
+  "guid": "https://tweakers.net/nieuws/256050",
+  "link": "https://tweakers.net/nieuws/256050/wethouder-almelo-over-copilot-bijstand-dit-had-absoluut-anders-gemoeten.html",
+  "pubDate": "Fri, 01 Jan 2027 09:47:30 +0100",
+  "title": "Wethouder Almelo over Copilot-bijstand: 'Dit had absoluut anders gemoeten'"
+ },
+ "https://tweakers.net/nieuws/256056": {
+  "author": "Hayte Hugo",
+  "category": "Nieuws / Computers / Beveiliging en antivirus",
+  "comments": "https://tweakers.net/nieuws/256056/rabobank-klanten-kunnen-om-cyberdreiging-geen-spaarrekeningen-openen-of-sluiten.html#reacties",
+  "description": "Rabobank staat tijdelijk niet toe dat klanten spaarrekeningen openen, aanpassen of sluiten. De maatregel geldt voor zowel bestaande als nieuwe klanten. Het gaat om voorzorgsmaatregelen 'vanwege de aanhoudende cyberdreiging'. ASN Bank nam eerder een vergelijkbare maatregel. Andere banken haalden websites en apps helemaal offline.",
+  "guid": "https://tweakers.net/nieuws/256056",
+  "link": "https://tweakers.net/nieuws/256056/rabobank-klanten-kunnen-om-cyberdreiging-geen-spaarrekeningen-openen-of-sluiten.html",
+  "pubDate": "Fri, 01 Jan 2027 10:26:49 +0100",
+  "title": "Rabobank-klanten kunnen om cyberdreiging geen spaarrekeningen openen of sluiten"
+ },
  "https://tweakers.net/reviews/15398": {
   "author": "Tijs Hofmans",
   "category": "Interview / Gaming / Games",
@@ -3900,15 +3887,15 @@
   "pubDate": "Fri, 11 Dec 2026 06:00:00 +0100",
   "title": "Achtergrond - Europese overheden willen af van Microsoft, maar overstappen blijkt lastig"
  },
- "https://tweakers.net/reviews/15646": {
-  "author": "Jelle Stuip",
-  "category": "Quicktest / Computers / Laptops",
-  "comments": "https://tweakers.net/reviews/15646/lenovo-legion-5-goede-instapgaming-voor-een-stevige-duit.html#reacties",
-  "description": "Voor een laptop met een RTX 5060-videokaart is de Legion best aan de prijs, maar maakt dat hem ook beter?",
-  "guid": "https://tweakers.net/reviews/15646",
-  "link": "https://tweakers.net/reviews/15646/lenovo-legion-5-goede-instapgaming-voor-een-stevige-duit.html",
-  "pubDate": "Wed, 02 Dec 2026 06:00:00 +0100",
-  "title": "Quicktest - Lenovo Legion 5 - Goede instapgaming voor een stevige duit"
+ "https://tweakers.net/reviews/15624": {
+  "author": "Willem de Moor",
+  "category": "Achtergrond / Beeld en geluid / Zonnepanelen en toebehoren",
+  "comments": "https://tweakers.net/reviews/15624/hoe-salderen-het-slachtoffer-werd-van-zijn-eigen-succes.html#reacties",
+  "description": "Per 1 januari 2027 is de salderingsregeling ten einde. Dit artikel gaat over de lange historie van de regeling, waarom die nu weg moet en wat huishoudens kunnen doen.",
+  "guid": "https://tweakers.net/reviews/15624",
+  "link": "https://tweakers.net/reviews/15624/hoe-salderen-het-slachtoffer-werd-van-zijn-eigen-succes.html",
+  "pubDate": "Fri, 01 Jan 2027 06:00:00 +0100",
+  "title": "Achtergrond - Hoe salderen het slachtoffer werd van zijn eigen succes"
  },
  "https://tweakers.net/reviews/15664": {
   "author": "Jelle Stuip",

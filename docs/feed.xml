@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Fri, 01 Jan 2027 02:04:44 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 09:41:25 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,36 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Rabobank-klanten kunnen om cyberdreiging geen spaarrekeningen openen of sluiten</title>
+    <link>https://tweakers.net/nieuws/256056/rabobank-klanten-kunnen-om-cyberdreiging-geen-spaarrekeningen-openen-of-sluiten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/256056</guid>
+    <pubDate>Fri, 01 Jan 2027 10:26:49 +0100</pubDate>
+    <description>Rabobank staat tijdelijk niet toe dat klanten spaarrekeningen openen, aanpassen of sluiten. De maatregel geldt voor zowel bestaande als nieuwe klanten. Het gaat om voorzorgsmaatregelen 'vanwege de aanhoudende cyberdreiging'. ASN Bank nam eerder een vergelijkbare maatregel. Andere banken haalden websites en apps helemaal offline.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / Computers / Beveiliging en antivirus</category>
+    <comments>https://tweakers.net/nieuws/256056/rabobank-klanten-kunnen-om-cyberdreiging-geen-spaarrekeningen-openen-of-sluiten.html#reacties</comments>
+  </item>
+  <item>
+    <title>Wethouder Almelo over Copilot-bijstand: 'Dit had absoluut anders gemoeten'</title>
+    <link>https://tweakers.net/nieuws/256050/wethouder-almelo-over-copilot-bijstand-dit-had-absoluut-anders-gemoeten.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/256050</guid>
+    <pubDate>Fri, 01 Jan 2027 09:47:30 +0100</pubDate>
+    <description>De gemeente Almelo had in gesprek moeten gaan met een man die om leenbijstand vroeg en had niet enkel af moeten gaan op wat Copilot zei. Dat erkent wethouder Margreet Overmeen-Bakhuis. De rechtbank tikte de gemeente vorige maand op de vingers vanwege het gebruik van AI.</description>
+    <dc:creator>Hayte Hugo</dc:creator>
+    <category>Nieuws / IT Pro / Politiek en recht</category>
+    <comments>https://tweakers.net/nieuws/256050/wethouder-almelo-over-copilot-bijstand-dit-had-absoluut-anders-gemoeten.html#reacties</comments>
+  </item>
+  <item>
+    <title>Achtergrond - Hoe salderen het slachtoffer werd van zijn eigen succes</title>
+    <link>https://tweakers.net/reviews/15624/hoe-salderen-het-slachtoffer-werd-van-zijn-eigen-succes.html</link>
+    <guid isPermaLink="false">https://tweakers.net/reviews/15624</guid>
+    <pubDate>Fri, 01 Jan 2027 06:00:00 +0100</pubDate>
+    <description>Per 1 januari 2027 is de salderingsregeling ten einde. Dit artikel gaat over de lange historie van de regeling, waarom die nu weg moet en wat huishoudens kunnen doen.</description>
+    <dc:creator>Willem de Moor</dc:creator>
+    <category>Achtergrond / Beeld en geluid / Zonnepanelen en toebehoren</category>
+    <comments>https://tweakers.net/reviews/15624/hoe-salderen-het-slachtoffer-werd-van-zijn-eigen-succes.html#reacties</comments>
+  </item>
   <item>
     <title>Achtergrond - Gelukkig nieuwjaar! Dit waren de cijfers van 2026</title>
     <link>https://tweakers.net/reviews/15768/gelukkig-nieuwjaar-dit-waren-de-cijfers-van-2026.html</link>
@@ -4055,46 +4085,6 @@
     <dc:creator>Tijs Hofmans</dc:creator>
     <category>Nieuws / Beeld en geluid / Smarthome</category>
     <comments>https://tweakers.net/nieuws/255170/home-assistant-stopt-met-opnemen-van-integraties-van-externe-ontwikkelaars.html#reacties</comments>
-  </item>
-  <item>
-    <title>Onbekende partij biedt 10 miljoen dollar voor chatdata Character.AI-gebruikers</title>
-    <link>https://tweakers.net/nieuws/255166/onbekende-partij-biedt-10-miljoen-dollar-voor-chatdata-character-punt-ai-gebruikers.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255166</guid>
-    <pubDate>Wed, 02 Dec 2026 10:13:43 +0100</pubDate>
-    <description>Een anonieme bieder wil via een tussenpartij 10 miljoen dollar betalen voor de gebruikersdata van Character.AI. Dat AI-bedrijf vroeg in oktober faillissement aan en zocht een koper. Het bedrijf lijkt geen koper te hebben gevonden, maar er is wel interesse in de data van zijn 21 miljoen Amerikaanse gebruikersaccounts.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/255166/onbekende-partij-biedt-10-miljoen-dollar-voor-chatdata-character-punt-ai-gebruikers.html#reacties</comments>
-  </item>
-  <item>
-    <title>Huang geeft onder ede toch toe dat er Nvidia-chips naar China zijn doorgesluisd</title>
-    <link>https://tweakers.net/nieuws/255174/huang-geeft-onder-ede-toch-toe-dat-er-nvidia-chips-naar-china-zijn-doorgesluisd.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255174</guid>
-    <pubDate>Wed, 02 Dec 2026 09:57:48 +0100</pubDate>
-    <description>Jensen Huang geeft onder ede tegenover het Amerikaanse Congres toch toe dat er Nvidia-chips naar China zijn doorgesluisd. In zijn openingsstatement zei hij nog dat dit 'naar mijn beste weten' niet gebeurde. De Nvidia-ceo moet zich verantwoorden omdat het bedrijf mogelijk Amerikaanse exportrestricties heeft geschonden.</description>
-    <dc:creator>Yannick Spinner</dc:creator>
-    <category>Nieuws / Computers / Processors</category>
-    <comments>https://tweakers.net/nieuws/255174/huang-geeft-onder-ede-toch-toe-dat-er-nvidia-chips-naar-china-zijn-doorgesluisd.html#reacties</comments>
-  </item>
-  <item>
-    <title>365-storing kan Microsoft tot een half miljard dollar aan compensatie kosten</title>
-    <link>https://tweakers.net/nieuws/255164/365-storing-kan-microsoft-tot-een-half-miljard-dollar-aan-compensatie-kosten.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255164</guid>
-    <pubDate>Wed, 02 Dec 2026 08:03:12 +0100</pubDate>
-    <description>De grote cloudstoring die in november Microsoft 365-diensten als Outlook en Teams raakte, kan Microsoft bijna 500 miljoen dollar aan verloren omzet kosten. Het gaat om cloudtegoed waarop zakelijke klanten recht hebben omdat Microsoft het contractueel verplichte serviceniveau niet haalde.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Netwerk en systeembeheer</category>
-    <comments>https://tweakers.net/nieuws/255164/365-storing-kan-microsoft-tot-een-half-miljard-dollar-aan-compensatie-kosten.html#reacties</comments>
-  </item>
-  <item>
-    <title>Quicktest - Lenovo Legion 5 - Goede instapgaming voor een stevige duit</title>
-    <link>https://tweakers.net/reviews/15646/lenovo-legion-5-goede-instapgaming-voor-een-stevige-duit.html</link>
-    <guid isPermaLink="false">https://tweakers.net/reviews/15646</guid>
-    <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
-    <description>Voor een laptop met een RTX 5060-videokaart is de Legion best aan de prijs, maar maakt dat hem ook beter?</description>
-    <dc:creator>Jelle Stuip</dc:creator>
-    <category>Quicktest / Computers / Laptops</category>
-    <comments>https://tweakers.net/reviews/15646/lenovo-legion-5-goede-instapgaming-voor-een-stevige-duit.html#reacties</comments>
   </item>
 </channel>
 </rss>

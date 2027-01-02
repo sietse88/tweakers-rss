@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 02 Jan 2027 10:46:10 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 17:10:12 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -15,6 +15,26 @@
     <width>192</width>
     <height>192</height>
   </image>
+  <item>
+    <title>Bsn's van miljoenen Litouwers liggen op straat na aanval op overheidsplatform</title>
+    <link>https://tweakers.net/nieuws/256066/bsns-van-miljoenen-litouwers-liggen-op-straat-na-aanval-op-overheidsplatform.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/256066</guid>
+    <pubDate>Sat, 02 Jan 2027 13:10:18 +0100</pubDate>
+    <description>Een hacker heeft op 31 december toegang gekregen tot het Litouwse overheidsportaal VIISP. Daarbij zijn de gegevens van 2,9 miljoen burgers en bedrijven gestolen. Het gaat onder meer om voor- en achternaam, geboortedata en asmens kodus, vergelijkbaar met Nederlandse bsn's of Belgische rijksregisternummers.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / IT Pro / Internet</category>
+    <comments>https://tweakers.net/nieuws/256066/bsns-van-miljoenen-litouwers-liggen-op-straat-na-aanval-op-overheidsplatform.html#reacties</comments>
+  </item>
+  <item>
+    <title>'DDR5-contractprijzen zijn met bijna 10 procent gedaald door afgenomen vraag'</title>
+    <link>https://tweakers.net/nieuws/256064/ddr5-contractprijzen-zijn-met-bijna-10-procent-gedaald-door-afgenomen-vraag.html</link>
+    <guid isPermaLink="false">https://tweakers.net/nieuws/256064</guid>
+    <pubDate>Sat, 02 Jan 2027 12:03:47 +0100</pubDate>
+    <description>De contractprijzen van DDR5-geheugen zijn in december 2026 met 9,8 procent gedaald, meldt onderzoeksbureau TrendForce. Ook de prijzen van nandflashgeheugen, dat wordt gebruikt in onder meer USB-sticks en ssd's, daalden de afgelopen twee maanden.</description>
+    <dc:creator>Imre Himmelbauer</dc:creator>
+    <category>Nieuws / Computers / USB-sticks</category>
+    <comments>https://tweakers.net/nieuws/256064/ddr5-contractprijzen-zijn-met-bijna-10-procent-gedaald-door-afgenomen-vraag.html#reacties</comments>
+  </item>
   <item>
     <title>Google verhoogt prijzen Pixel 11-serie met maximaal 310 euro</title>
     <link>https://tweakers.net/nieuws/256062/google-verhoogt-prijzen-pixel-11-serie-met-maximaal-310-euro.html</link>
@@ -3855,86 +3875,6 @@
     <dc:creator>Kevin Krikhaar</dc:creator>
     <category>Nieuws / Computers / Processors</category>
     <comments>https://tweakers.net/nieuws/255244/rapidus-stelt-massaproductie-van-geavanceerdste-2nm-chips-uit-tot-2028-of-later.html#reacties</comments>
-  </item>
-  <item>
-    <title>EA's Iron Man-game laat spelers in 2027 vrijuit rondvliegen door Chicago</title>
-    <link>https://tweakers.net/nieuws/255242/eas-iron-man-game-laat-spelers-in-2027-vrijuit-rondvliegen-door-chicago.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255242</guid>
-    <pubDate>Thu, 03 Dec 2026 17:31:16 +0100</pubDate>
-    <description>Electronic Arts heeft de eerste beelden getoond van zijn Iron Man-game. Het gaat om een thirdperson-singleplayergame waarin spelers vrijuit door Chicago kunnen rondvliegen als de Marvel-held. Iron Man moet volgend jaar verschijnen.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/255242/eas-iron-man-game-laat-spelers-in-2027-vrijuit-rondvliegen-door-chicago.html#reacties</comments>
-  </item>
-  <item>
-    <title>Delta verhoogt prijzen van glasvezelabonnementen per 1 februari 2027</title>
-    <link>https://tweakers.net/nieuws/255240/delta-verhoogt-prijzen-van-glasvezelabonnementen-per-1-februari-2027.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255240</guid>
-    <pubDate>Thu, 03 Dec 2026 16:55:26 +0100</pubDate>
-    <description>Delta verhoogt per 1 februari 2027 de prijzen van zijn abonnementen. Het gaat om een inflatiecorrectie van 2,9 procent. De prijswijzigingen gelden voor alle klanten van de provider, behalve voor sommige klanten met een actietarief.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Internettoegang</category>
-    <comments>https://tweakers.net/nieuws/255240/delta-verhoogt-prijzen-van-glasvezelabonnementen-per-1-februari-2027.html#reacties</comments>
-  </item>
-  <item>
-    <title>Apple heeft niet genoeg onderdelen om gebroken iPhone Duo-schermen te vervangen</title>
-    <link>https://tweakers.net/nieuws/255238/apple-heeft-niet-genoeg-onderdelen-om-gebroken-iphone-duo-schermen-te-vervangen.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255238</guid>
-    <pubDate>Thu, 03 Dec 2026 16:18:43 +0100</pubDate>
-    <description>Apple heeft niet voldoende vervangende onderdelen van de iPhone Duo om alle defecte toestellen te kunnen repareren. Dat meldt Bloomberg. Er zijn vooral veel klachten over gebroken schermen.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Tablets en telefoons / Smartphones</category>
-    <comments>https://tweakers.net/nieuws/255238/apple-heeft-niet-genoeg-onderdelen-om-gebroken-iphone-duo-schermen-te-vervangen.html#reacties</comments>
-  </item>
-  <item>
-    <title>Voor het eerst gebruikt meer dan helft van Nederlanders generatieve AI</title>
-    <link>https://tweakers.net/nieuws/255236/voor-het-eerst-gebruikt-meer-dan-helft-van-nederlanders-generatieve-ai.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255236</guid>
-    <pubDate>Thu, 03 Dec 2026 15:07:24 +0100</pubDate>
-    <description>Meer dan de helft van de Nederlanders van tenminste 12 jaar oud heeft in 2026 generatieve AI gebruikt, meldt het CBS. Dat is meer dan in vorige jaren. In 2025 ging het bijvoorbeeld nog om 41 procent. De adoptie is het grootst in de leeftijdsgroep 18 tot 25 jaar.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Economie en maatschappij</category>
-    <comments>https://tweakers.net/nieuws/255236/voor-het-eerst-gebruikt-meer-dan-helft-van-nederlanders-generatieve-ai.html#reacties</comments>
-  </item>
-  <item>
-    <title>Fritz! vindt met AI vijfduizend mogelijke kwetsbaarheden in zijn routerfirmware</title>
-    <link>https://tweakers.net/nieuws/255210/fritz-vindt-met-ai-vijfduizend-mogelijke-kwetsbaarheden-in-zijn-routerfirmware.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255210</guid>
-    <pubDate>Thu, 03 Dec 2026 14:44:42 +0100</pubDate>
-    <description>De Duitse routerfabrikant Fritz! heeft de firmware van zijn netwerkapparaten geanalyseerd met AI en daarbij vijfduizend mogelijke kwetsbaarheden gevonden. Een deel daarvan is bevestigd en gefixt in de recent verschenen versie 8.50, maar het bedrijf zegt nog maanden uitzoekwerk te hebben aan de bugs.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Software development</category>
-    <comments>https://tweakers.net/nieuws/255210/fritz-vindt-met-ai-vijfduizend-mogelijke-kwetsbaarheden-in-zijn-routerfirmware.html#reacties</comments>
-  </item>
-  <item>
-    <title>EC: Meta moet meer doen om gebruikers te beschermen tegen frauduleuze ads</title>
-    <link>https://tweakers.net/nieuws/255234/ec-meta-moet-meer-doen-om-gebruikers-te-beschermen-tegen-frauduleuze-ads.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255234</guid>
-    <pubDate>Thu, 03 Dec 2026 14:13:02 +0100</pubDate>
-    <description>Meta beschermt gebruikers mogelijk niet goed genoeg tegen frauduleuze advertenties. De Europese Commissie vermoedt dat het bedrijf daarmee de Digital Services Act (DSA) schendt. Dit is lang niet de eerste keer dat het bedrijf in overtreding zou zijn van deze Europese consumentenwet.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Politiek en recht</category>
-    <comments>https://tweakers.net/nieuws/255234/ec-meta-moet-meer-doen-om-gebruikers-te-beschermen-tegen-frauduleuze-ads.html#reacties</comments>
-  </item>
-  <item>
-    <title>NSA, CISA, NCSC en techreuzen roepen op tot overstap naar postquantumencryptie</title>
-    <link>https://tweakers.net/nieuws/255232/nsa-cisa-ncsc-en-techreuzen-roepen-op-tot-overstap-naar-postquantumencryptie.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255232</guid>
-    <pubDate>Thu, 03 Dec 2026 12:44:14 +0100</pubDate>
-    <description>Grote techbedrijven, AI-aanbieders, de Amerikaanse inlichtingendienst NSA en het Britse cybersecurityorgaan NCSC roepen op tot een versnelde overgang naar postquantumencryptie. Sommige bestaande encryptiemethodes zouden op relatief korte termijn door AI niet meer veilig genoeg zijn.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Marktontwikkelingen</category>
-    <comments>https://tweakers.net/nieuws/255232/nsa-cisa-ncsc-en-techreuzen-roepen-op-tot-overstap-naar-postquantumencryptie.html#reacties</comments>
-  </item>
-  <item>
-    <title>YouTube slaat Nederland en België over bij jaaroverzicht Terugblik 2026</title>
-    <link>https://tweakers.net/nieuws/255230/youtube-slaat-nederland-en-belgie-over-bij-jaaroverzicht-terugblik-2026.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255230</guid>
-    <pubDate>Thu, 03 Dec 2026 11:47:58 +0100</pubDate>
-    <description>YouTube onthult zijn Terugblik 2026, maar biedt die 'op dit moment' niet aan gebruikers in diverse Europese landen waaronder Nederland en België. Het is niet bekend of het dochterbedrijf van Google het jaaroverzicht voor gebruikers van zijn videoplatform later alsnog biedt in deze landen.</description>
-    <dc:creator>Jasper Bakker</dc:creator>
-    <category>Nieuws / IT Pro / Bedrijfsnieuws</category>
-    <comments>https://tweakers.net/nieuws/255230/youtube-slaat-nederland-en-belgie-over-bij-jaaroverzicht-terugblik-2026.html#reacties</comments>
   </item>
 </channel>
 </rss>

@@ -9,16 +9,6 @@
   "pubDate": "Fri, 04 Dec 2026 06:00:00 +0100",
   "title": "Best Buy Guide - Beste thuisserver"
  },
- "https://tweakers.net/best-buy-guide/netwerken/beste-accesspoints": {
-  "author": "Olaf Weijers",
-  "category": "Best Buy Guide / Computers / Accesspoints",
-  "comments": "https://tweakers.net/best-buy-guide/netwerken/beste-accesspoints#reacties",
-  "description": "In deze Wifi Best Buy Guide bekijken we de beste accesspoints met een controller. Welke zijn de allerbeste?",
-  "guid": "https://tweakers.net/best-buy-guide/netwerken/beste-accesspoints",
-  "link": "https://tweakers.net/best-buy-guide/netwerken/beste-accesspoints",
-  "pubDate": "Thu, 03 Dec 2026 06:00:00 +0100",
-  "title": "Best Buy Guide - Beste accesspoints"
- },
  "https://tweakers.net/nieuws/254608": {
   "author": "Imre Himmelbauer",
   "category": "Nieuws / Tablets en telefoons / Mobiele besturingssystemen",
@@ -51,50 +41,6 @@
   "link": "https://tweakers.net/nieuws/255210/fritz-vindt-met-ai-vijfduizend-mogelijke-kwetsbaarheden-in-zijn-routerfirmware.html",
   "pubDate": "Thu, 03 Dec 2026 14:44:42 +0100",
   "title": "Fritz! vindt met AI vijfduizend mogelijke kwetsbaarheden in zijn routerfirmware"
- },
- "https://tweakers.net/nieuws/255212": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / IT Pro / Software development",
-  "comments": "https://tweakers.net/nieuws/255212/openai-levert-toch-ai-modellen-aan-cursor-vertrouwt-koper-spacex-na-nieuwe-deal.html#reacties",
-  "description": "OpenAI komt terug op zijn eerdere besluit om niet langer AI-modellen te leveren aan het door SpaceX overgenomen Cursor. OpenAI en SpaceX hebben een nieuwe overeenkomst gesloten, met betere waarborgen voor AI-gebruik. OpenAI blijft dus AI-modellen leveren voor Cursor, dat nu Grok Build heet.",
-  "first": "Thu, 03 Dec 2026 13:35:54 +0000",
-  "guid": "https://tweakers.net/nieuws/255212",
-  "link": "https://tweakers.net/nieuws/255212/openai-levert-toch-ai-modellen-aan-cursor-vertrouwt-koper-spacex-na-nieuwe-deal.html",
-  "pubDate": "Thu, 03 Dec 2026 08:04:16 +0100",
-  "title": "OpenAI levert toch AI-modellen aan Cursor, vertrouwt koper SpaceX na nieuwe deal"
- },
- "https://tweakers.net/nieuws/255214": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / IT Pro / Bedrijfsnieuws",
-  "comments": "https://tweakers.net/nieuws/255214/nvidia-hoofdjurist-alice-huang-vroeg-nvidia-ceo-om-baan-bij-zijn-bedrijf.html#reacties",
-  "description": "De hoofdjurist van Nvidia, Tim Teter, zou in zijn hoorzitting voor het Amerikaanse Congres hebben verklaard dat Alice Huang Nvidia-ceo Jensen Huang om een baan vroeg bij de Amerikaanse maker van AI-chips. De twee zijn geen familie, hadden een affaire en de vrouw zou een Chinese spion zijn.",
-  "first": "Thu, 03 Dec 2026 13:35:54 +0000",
-  "guid": "https://tweakers.net/nieuws/255214",
-  "link": "https://tweakers.net/nieuws/255214/nvidia-hoofdjurist-alice-huang-vroeg-nvidia-ceo-om-baan-bij-zijn-bedrijf.html",
-  "pubDate": "Thu, 03 Dec 2026 08:46:24 +0100",
-  "title": "'Nvidia-hoofdjurist: Alice Huang vroeg Nvidia-ceo om baan bij zijn bedrijf'"
- },
- "https://tweakers.net/nieuws/255220": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / Computers / Processors",
-  "comments": "https://tweakers.net/nieuws/255220/tweede-kamer-vraagt-amerikaans-congres-om-tegen-asml-exportwet-te-stemmen.html#reacties",
-  "description": "De Tweede Kamer verzoekt het Amerikaanse Congres om tegen de Match Act te stemmen, die de export van ASML's chipproductiemachines naar China aan banden zou leggen. Het wetsvoorstel zou de samenwerking tussen de VS en Nederland omzetten in een dwangrelatie, aldus de Tweede Kamer.",
-  "first": "Thu, 03 Dec 2026 13:35:54 +0000",
-  "guid": "https://tweakers.net/nieuws/255220",
-  "link": "https://tweakers.net/nieuws/255220/tweede-kamer-vraagt-amerikaans-congres-om-tegen-asml-exportwet-te-stemmen.html",
-  "pubDate": "Thu, 03 Dec 2026 09:51:31 +0100",
-  "title": "Tweede Kamer vraagt Amerikaans Congres om tegen ASML-exportwet te stemmen"
- },
- "https://tweakers.net/nieuws/255224": {
-  "author": "Jasper Bakker",
-  "category": "Nieuws / IT Pro / Bedrijfsnieuws",
-  "comments": "https://tweakers.net/nieuws/255224/anker-mag-door-patentzaak-philips-diverse-draadloze-laders-niet-meer-verkopen.html#reacties",
-  "description": "Anker mag in acht Europese landen, waaronder Nederland en Duitsland, diverse draadloze laders niet meer verkopen. Dit bepaalt de Duitse afdeling van het Unified Patent Court (UPC) in een rechtszaak van Philips. Het gaat om de draadlooslaadtechnieken Qi 1.2, Qi 1.3, Qi2 en Apples MagSafe.",
-  "first": "Thu, 03 Dec 2026 13:35:54 +0000",
-  "guid": "https://tweakers.net/nieuws/255224",
-  "link": "https://tweakers.net/nieuws/255224/anker-mag-door-patentzaak-philips-diverse-draadloze-laders-niet-meer-verkopen.html",
-  "pubDate": "Thu, 03 Dec 2026 10:59:37 +0100",
-  "title": "Anker mag door patentzaak Philips diverse draadloze laders niet meer verkopen"
  },
  "https://tweakers.net/nieuws/255230": {
   "author": "Jasper Bakker",
@@ -3683,6 +3629,26 @@
   "pubDate": "Fri, 01 Jan 2027 12:25:13 +0100",
   "title": "AP: In 2026 zeker twee keer zoveel datalekken door cyberaanvallen als in 2025"
  },
+ "https://tweakers.net/nieuws/256060": {
+  "author": "Imre Himmelbauer",
+  "category": "Nieuws / IT Pro / Internettoegang",
+  "comments": "https://tweakers.net/nieuws/256060/internet-in-iran-ligt-vrijwel-volledig-plat-na-amerikaans-israelische-aanvallen.html#reacties",
+  "description": "Het internet in Iran ligt bijna volledig plat na de nieuwe aanvallen van de Verenigde Staten en Israël, melden verschillende organisaties. Volgens NetBlocks, een organisatie die internetconnectiviteit monitort, gaat het om een 'bijna volledige internetblackout'.",
+  "guid": "https://tweakers.net/nieuws/256060",
+  "link": "https://tweakers.net/nieuws/256060/internet-in-iran-ligt-vrijwel-volledig-plat-na-amerikaans-israelische-aanvallen.html",
+  "pubDate": "Sat, 02 Jan 2027 09:42:02 +0100",
+  "title": "Internet in Iran ligt vrijwel volledig plat na Amerikaans-Israëlische aanvallen"
+ },
+ "https://tweakers.net/nieuws/256062": {
+  "author": "Imre Himmelbauer",
+  "category": "Nieuws / Tablets en telefoons / Smartphones",
+  "comments": "https://tweakers.net/nieuws/256062/google-verhoogt-prijzen-pixel-11-serie-met-maximaal-310-euro.html#reacties",
+  "description": "Google heeft de prijzen van vrijwel alle Pixel 11-telefoons wereldwijd verhoogd. De verhogingen lijken de Pixel 11 Pro-serie het meest te treffen. Zo is de Pixel 11 Pro met 1TB opslagruimte nu 1899 euro, 310 euro duurder dan bij de introductie. Google heeft nog geen officiële verklaring gegeven voor de prijsverhoging.",
+  "guid": "https://tweakers.net/nieuws/256062",
+  "link": "https://tweakers.net/nieuws/256062/google-verhoogt-prijzen-pixel-11-serie-met-maximaal-310-euro.html",
+  "pubDate": "Sat, 02 Jan 2027 10:52:42 +0100",
+  "title": "Google verhoogt prijzen Pixel 11-serie met maximaal 310 euro"
+ },
  "https://tweakers.net/reviews/15398": {
   "author": "Tijs Hofmans",
   "category": "Interview / Gaming / Games",
@@ -3853,16 +3819,6 @@
   "pubDate": "Sun, 13 Dec 2026 06:00:00 +0100",
   "title": "Review - Kindle en Paperwhite Signature Edition - Verleiden met metaal en pogopins"
  },
- "https://tweakers.net/reviews/15706": {
-  "author": "Arnoud Wokke",
-  "category": "Achtergrond / Tablets en telefoons / Mobiele netwerken",
-  "comments": "https://tweakers.net/reviews/15706/waarom-twee-nederlandse-netbeheerders-een-eigen-4g-netwerk-bouwen.html#reacties",
-  "description": "Netbeheerders Alliander en Stedin leggen een eigen 4G-netwerk aan. Hoe is dat gegaan? En waarom eigenlijk?",
-  "guid": "https://tweakers.net/reviews/15706",
-  "link": "https://tweakers.net/reviews/15706/waarom-twee-nederlandse-netbeheerders-een-eigen-4g-netwerk-bouwen.html",
-  "pubDate": "Thu, 03 Dec 2026 10:30:00 +0100",
-  "title": "Achtergrond - Waarom twee Nederlandse netbeheerders een eigen 4G-netwerk bouwen"
- },
  "https://tweakers.net/reviews/15712": {
   "author": "Kevin Krikhaar",
   "category": "Achtergrond / IT Pro / Wetenschap",
@@ -3952,6 +3908,16 @@
   "link": "https://tweakers.net/reviews/15736/digitaal-betalen-zonder-internet-de-digitale-euro-komt-eraan.html",
   "pubDate": "Thu, 10 Dec 2026 16:45:00 +0100",
   "title": "Achtergrond - Digitaal betalen zonder internet: de digitale euro komt eraan"
+ },
+ "https://tweakers.net/reviews/15738": {
+  "author": "Willem de Moor",
+  "category": "Achtergrond / Computers / Processors",
+  "comments": "https://tweakers.net/reviews/15738/het-rampjaar-is-voorbij-deze-hardware-verwachten-we-in-2027.html#reacties",
+  "description": "Wat brengt 2027 ons? Welke hardware mogen we verwachten en wat gaan die verschrikkelijke prijzen doen?",
+  "guid": "https://tweakers.net/reviews/15738",
+  "link": "https://tweakers.net/reviews/15738/het-rampjaar-is-voorbij-deze-hardware-verwachten-we-in-2027.html",
+  "pubDate": "Sat, 02 Jan 2027 06:00:00 +0100",
+  "title": "Achtergrond - Het ram(p)jaar is voorbij: deze hardware verwachten we in 2027"
  },
  "https://tweakers.net/reviews/15740": {
   "author": "Friso Weijers",

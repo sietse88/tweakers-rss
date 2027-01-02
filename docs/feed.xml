@@ -6,7 +6,7 @@
   <atom:link href="https://sietse88.github.io/tweakers-rss/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Tweakers nieuws en reviews, met de artikelen van de afgelopen 30 dagen.</description>
   <language>nl-NL</language>
-  <lastBuildDate>Sat, 02 Jan 2027 17:10:12 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 21:43:10 +0000</lastBuildDate>
   <ttl>60</ttl>
   <image>
     <url>https://tweakers.net/icon-192.png</url>
@@ -3835,46 +3835,6 @@
     <dc:creator>Tomas Hochstenbach</dc:creator>
     <category>Best Buy Guide / Computers / Singleboardcomputers</category>
     <comments>https://tweakers.net/best-buy-guide/desktops/beste-thuisserver#reacties</comments>
-  </item>
-  <item>
-    <title>Google brengt tool uit voor het maken van games met Gemini 4</title>
-    <link>https://tweakers.net/nieuws/255252/google-brengt-tool-uit-voor-het-maken-van-games-met-gemini-4.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255252</guid>
-    <pubDate>Thu, 03 Dec 2026 21:33:17 +0100</pubDate>
-    <description>Google heeft een tool uitgebracht voor het maken van games met Gemini 4. Daarbij kunnen gebruikers niet alleen via tekstprompts, maar ook met krabbels op het scherm om aanpassingen vragen.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Gaming / Gameontwikkeling</category>
-    <comments>https://tweakers.net/nieuws/255252/google-brengt-tool-uit-voor-het-maken-van-games-met-gemini-4.html#reacties</comments>
-  </item>
-  <item>
-    <title>Consortium met SURF en TU/e geeft eerste taalmodel Prelude 9B vrij</title>
-    <link>https://tweakers.net/nieuws/255250/consortium-met-surf-en-tu-e-geeft-eerste-taalmodel-prelude-9b-vrij.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255250</guid>
-    <pubDate>Thu, 03 Dec 2026 20:46:58 +0100</pubDate>
-    <description>Het Europese consortium OpenEuroLLM, bestaande uit onder meer ict-coöperatie SURF en de Technische Universiteit Eindhoven, heeft zijn eerste volledige taalmodel uitgebracht: Prelude 9B. Het model wordt onder een opensourcelicentie vrijgegeven.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / IT Pro / Wetenschap</category>
-    <comments>https://tweakers.net/nieuws/255250/consortium-met-surf-en-tu-e-geeft-eerste-taalmodel-prelude-9b-vrij.html#reacties</comments>
-  </item>
-  <item>
-    <title>Activision neemt nieuwe studio over om volgende Halo-game te maken</title>
-    <link>https://tweakers.net/nieuws/255246/activision-neemt-nieuwe-studio-over-om-volgende-halo-game-te-maken.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255246</guid>
-    <pubDate>Thu, 03 Dec 2026 19:43:45 +0100</pubDate>
-    <description>XBOX-dochterbedrijf Activision heeft Methodical Games overgenomen om aan Halo te werken. Deze kersverse gamestudio is opgericht door oudgedienden van onder meer Epic Games, Respawn en Infinity Ward. Het overnamebedrag is niet bekend.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Gaming / Games</category>
-    <comments>https://tweakers.net/nieuws/255246/activision-neemt-nieuwe-studio-over-om-volgende-halo-game-te-maken.html#reacties</comments>
-  </item>
-  <item>
-    <title>Rapidus stelt massaproductie van geavanceerdste 2nm-chips uit tot 2028 of later</title>
-    <link>https://tweakers.net/nieuws/255244/rapidus-stelt-massaproductie-van-geavanceerdste-2nm-chips-uit-tot-2028-of-later.html</link>
-    <guid isPermaLink="false">https://tweakers.net/nieuws/255244</guid>
-    <pubDate>Thu, 03 Dec 2026 18:52:43 +0100</pubDate>
-    <description>Rapidus stelt de start van de massaproductie van sommige 2nm-chips uit. De massaproductie van zijn geavanceerdste 2nm-chips begint nu pas op zijn vroegst in het boekjaar 2028. Eerder was het de bedoeling om in boekjaar 2027 te beginnen met de volledige 2nm-productie.</description>
-    <dc:creator>Kevin Krikhaar</dc:creator>
-    <category>Nieuws / Computers / Processors</category>
-    <comments>https://tweakers.net/nieuws/255244/rapidus-stelt-massaproductie-van-geavanceerdste-2nm-chips-uit-tot-2028-of-later.html#reacties</comments>
   </item>
 </channel>
 </rss>
